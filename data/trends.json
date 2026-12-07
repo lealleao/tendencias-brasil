@@ -1,0 +1,197 @@
+{
+ "atualizado": "2026-12-07T12:00:00+00:00",
+ "amostra": true,
+ "nomes": {
+  "BR": "Brasil",
+  "AC": "Acre",
+  "AL": "Alagoas",
+  "AP": "Amapá",
+  "AM": "Amazonas",
+  "BA": "Bahia",
+  "CE": "Ceará",
+  "DF": "Distrito Federal",
+  "ES": "Espírito Santo",
+  "GO": "Goiás",
+  "MA": "Maranhão",
+  "MT": "Mato Grosso",
+  "MS": "Mato Grosso do Sul",
+  "MG": "Minas Gerais",
+  "PA": "Pará",
+  "PB": "Paraíba",
+  "PR": "Paraná",
+  "PE": "Pernambuco",
+  "PI": "Piauí",
+  "RJ": "Rio de Janeiro",
+  "RN": "Rio Grande do Norte",
+  "RS": "Rio Grande do Sul",
+  "RO": "Rondônia",
+  "RR": "Roraima",
+  "SC": "Santa Catarina",
+  "SP": "São Paulo",
+  "SE": "Sergipe",
+  "TO": "Tocantins"
+ },
+ "estados": {
+  "BR": [],
+  "AC": [],
+  "AL": [],
+  "AP": [],
+  "AM": [],
+  "BA": [],
+  "CE": [],
+  "DF": [],
+  "ES": [
+   {
+    "termo": "leandro",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T11:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Herdeiros de Leandro, da dupla com Leonardo, iniciam batalha na Justiça contra empresas do mercado fonográfico",
+      "fonte": "O GLOBO",
+      "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/herdeiros-de-leandro-da-dupla-com-leonardo-iniciam-batalha-na-justica-contra-empresas-do-mercado-fonografico.ghtml"
+     }
+    ]
+   },
+   {
+    "termo": "greve de ônibus em vitória es",
+    "trafego": "2000+",
+    "volume": 2000,
+    "quando": "2026-12-07T10:10:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Atividades acadêmicas e administrativas do turno da manhã estão suspensas nesta segunda, 7, nos campi de Vitória",
+      "fonte": "Universidade Federal do Espírito Santo",
+      "url": "https://ufes.br/conteudo/atividades-academicas-e-administrativas-do-turno-da-manha-estao-suspensas-nesta-segunda-7"
+     }
+    ]
+   },
+   {
+    "termo": "club de regatas vasco da gama",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T08:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Vasco define data de apresentação para temporada 2027; entenda planejamento",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/07/vasco-define-data-de-apresentacao-para-temporada-2027-entenda-planejamento.ghtml"
+     }
+    ]
+   },
+   {
+    "termo": "evair de melo",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-07T07:30:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Após decisão da Justiça no ES, projeto de Evair avança na Câmara para aliviar cobrança de água no campo",
+      "fonte": "Jornal Espírito Santo Notícias",
+      "url": "https://espiritosantonoticias.com.br/projeto-de-evair-abre-caminho-para-reduzir-ou-isentar-agricultores-familiares-da-cobranca-pelo-uso-da-agua-nas-atividades-produtivas/"
+     }
+    ]
+   },
+   {
+    "termo": "8 de dezembro",
+    "trafego": "500+",
+    "volume": 500,
+    "quando": "2026-12-07T02:00:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Dia 8 de dezembro é feriado? Veja quais capitais terão folga na terça-feira",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/dia-8-de-dezembro-e-feriado-veja-quais-capitais-terao-folga.ghtml"
+     }
+    ]
+   },
+   {
+    "termo": "rosario x boca juniors",
+    "trafego": "1000+",
+    "volume": 1000,
+    "quando": "2026-12-07T01:10:00+00:00",
+    "noticias": [
+     {
+      "titulo": "A Boca no le entró ni la de Valencia y chau 2026",
+      "fonte": "Página|12",
+      "url": "https://www.pagina12.com.ar/2026/12/07/a-boca-no-le-entro-ni-la-de-valencia-y-chau-2026-2/"
+     }
+    ]
+   },
+   {
+    "termo": "thunder x lakers",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-07T01:10:00+00:00",
+    "noticias": [
+     {
+      "titulo": "A pior defesa de três da NBA espera o Lakers em Oklahoma City",
+      "fonte": "Lakers Brasil",
+      "url": "https://lakersbrasil.com/thunder/thunder-pior-defesa-bola-de-tres-nba-lakers-doncic/"
+     }
+    ]
+   },
+   {
+    "termo": "river plate x independiente",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-06T23:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Campeão mundial faz quatro gols e dá ao River Plate última chance de vaga na Libertadores; veja gols",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/06/campeao-mundial-faz-quatro-gols-e-da-ao-river-plate-ultima-chance-de-vaga-na-libertadores.ghtml"
+     }
+    ]
+   },
+   {
+    "termo": "classificações de atlético madrid x betis",
+    "trafego": "1000+",
+    "volume": 1000,
+    "quando": "2026-12-06T22:20:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Em jogo incrível, Betis marca aos 55 da etapa final e bate Atlético de Madrid por 6 a 5; veja gols",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/06/betis-marca-aos-55-do-segundo-tempo-e-vence-atletico-de-madrid-por-6-a-5.ghtml"
+     }
+    ]
+   },
+   {
+    "termo": "paulinho massariol",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-06T21:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Morre Paulinho Massariol, ex-Vasco e Palmeiras e artilheiro do Brasileirão de 1978",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/06/morre-paulinho-massariol-ex-vasco-e-palmeiras-e-artilheiro-do-brasileirao-de-1978.ghtml"
+     }
+    ]
+   }
+  ],
+  "GO": [],
+  "MA": [],
+  "MT": [],
+  "MS": [],
+  "MG": [],
+  "PA": [],
+  "PB": [],
+  "PR": [],
+  "PE": [],
+  "PI": [],
+  "RJ": [],
+  "RN": [],
+  "RS": [],
+  "RO": [],
+  "RR": [],
+  "SC": [],
+  "SP": [],
+  "SE": [],
+  "TO": []
+ },
+ "youtube": null,
+ "erros": []
+}

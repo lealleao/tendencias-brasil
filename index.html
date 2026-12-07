@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tendências do Brasil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: mesa de gráficos de jornal — direto, factual, atualizado.
+   IDEA: o "placar" de uma redação: mapa do país em quadrinhos + lista do estado.
+   PICTURE: mapa-mosaico dos 27 estados, cor = volume de buscas em alta.
+   COLOUR/TYPE: branco, tinta, ultramar #1d2bd8; Spectral nos títulos, Inter no texto.
+   LAYOUT: mapa e lista lado a lado; abaixo, assuntos em vários estados e YouTube. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#6b6f7b,#9a9db0);--line:light-dark(#e4e5ea,#262838);--acc:light-dark(#1d2bd8,#7f8bff);--soft:light-dark(#eef0fd,#1a1d3a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.mute{color:var(--mute);font-size:14px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.top h1{font-size:clamp(32px,5vw,48px)}
+.aviso{margin-top:14px;padding:10px 14px;background:var(--soft);border-radius:8px;font-size:14px}
+.aviso:empty{display:none}
+</style>
+<header class="band" style="padding-bottom:0">
+  <div class="top">
+    <h1>O que o Brasil está pesquisando</h1>
+    <div class="mute" id="stamp">Carregando…</div>
+  </div>
+  <div class="aviso" id="aviso"></div>
+</header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start}
+.map{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;max-width:420px}
+.tile{aspect-ratio:1;border:0;border-radius:7px;cursor:pointer;display:grid;place-items:center;font-weight:600;font-size:clamp(12px,2.6vw,16px);background:var(--line);color:var(--ink);transition:transform .15s}
+.tile:hover{transform:scale(1.06)}
+.tile[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}
+.tile.vazio{opacity:.45}
+.br{margin:0 0 12px;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.br[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.leg{display:flex;align-items:center;gap:8px;margin-top:12px}
+.leg i{display:block;width:90px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--line),var(--acc))}
+.lista h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:4px}
+.busca{width:100%;min-height:44px;font:16px Inter,sans-serif;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin:12px 0 4px}
+ol.tr{list-style:none;margin:0;padding:0}
+ol.tr li{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.n{font-family:Spectral,serif;font-size:20px;color:var(--mute)}
+.termo{font-weight:600;font-size:17px}
+.vol{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.bar{grid-column:2/4;height:4px;background:var(--line);border-radius:2px}
+.bar span{display:block;height:100%;background:var(--acc);border-radius:2px}
+.nt{grid-column:2/4;font-size:14px;color:var(--mute)}
+.nt a{text-decoration:none}.nt a:hover{text-decoration:underline}
+.vazio-msg{padding:28px 0;color:var(--mute)}
+@media(max-width:760px){.main{grid-template-columns:minmax(0,1fr)}.map{max-width:none}}
+</style>
+<section class="band main">
+  <div>
+    <button class="br" id="btnBR" aria-pressed="false">Brasil inteiro</button>
+    <div class="map" id="map" role="group" aria-label="Escolha um estado"></div>
+    <div class="leg mute"><span>menos</span><i></i><span>mais buscas em alta</span></div>
+  </div>
+  <div class="lista">
+    <h2 id="titulo">—</h2>
+    <div class="mute" id="resumo"></div>
+    <input class="busca" id="filtro" type="search" placeholder="Filtrar termos…" aria-label="Filtrar termos">
+    <ol class="tr" id="lista"></ol>
+  </div>
+</section>
+
+<style>
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px);border-top:1px solid var(--line)}
+.dois h2{font-size:28px;margin-bottom:6px}
+.multi li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.multi b{font-size:16px}
+.ufs{font-size:13px;color:var(--mute)}
+.qt{margin-left:auto;font-weight:600;color:var(--acc);white-space:nowrap}
+.yt{list-style:none;margin:0;padding:0}
+.yt li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.yt img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--line)}
+.yt a{color:var(--ink);text-decoration:none;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:760px){.dois{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dois">
+  <div>
+    <h2>Em alta em vários estados</h2>
+    <p class="mute" style="margin-top:0">Assuntos que aparecem na lista de mais de um estado agora.</p>
+    <ol class="multi" style="list-style:none;padding:0;margin:0" id="multi"></ol>
+  </div>
+  <div>
+    <h2>Em alta no YouTube</h2>
+    <p class="mute" style="margin-top:0">Vídeos populares no Brasil. O YouTube não divulga ranking por estado.</p>
+    <ul class="yt" id="yt"></ul>
+  </div>
+</section>
+
+<footer class="band mute" style="border-top:1px solid var(--line)">
+  Fonte: Google Trends (“Em alta agora”, por estado) e YouTube Data API. O tráfego é aproximado (ex.: 2000+ buscas). Atualizado a cada hora pelo GitHub Actions; a página recarrega sozinha a cada 10 minutos.
+</footer>
+
+<script>
+{
+const LAYOUT={RR:[2,0],AP:[3,0],AM:[1,1],PA:[2,1],MA:[3,1],CE:[4,1],RN:[5,1],AC:[0,2],RO:[1,2],TO:[2,2],PI:[3,2],PE:[4,2],PB:[5,2],MT:[1,3],DF:[2,3],BA:[3,3],SE:[4,3],AL:[5,3],MS:[1,4],GO:[2,4],MG:[3,4],ES:[4,4],PR:[1,5],SP:[2,5],RJ:[3,5],SC:[1,6],RS:[1,7]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https?:\/\//i.test(u||'')?u:'';
+const num=n=>n.toLocaleString('pt-BR');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').trim();
+let D=null,sel=null;
+try{sel=localStorage.getItem('uf')}catch(e){}
+
+function atras(iso){
+  if(!iso)return'';
+  const m=Math.round((Date.now()-new Date(iso))/60000);
+  if(m<60)return`há ${Math.max(m,1)} min`;
+  const h=Math.round(m/60);return h<48?`há ${h} h`:`há ${Math.round(h/24)} dias`;
+}
+function soma(uf){return(D.estados[uf]||[]).reduce((a,t)=>a+t.volume,0)}
+
+function mapa(){
+  const ufs=Object.keys(LAYOUT),max=Math.max(1,...ufs.map(soma));
+  $('map').innerHTML=Array.from({length:8*6},(_,i)=>{
+    const c=i%6,r=Math.floor(i/6),uf=ufs.find(u=>LAYOUT[u][0]===c&&LAYOUT[u][1]===r);
+    if(!uf)return'<span></span>';
+    const v=soma(uf),p=Math.round(15+85*Math.sqrt(v/max)),cor=v?`color-mix(in srgb,var(--acc) ${p}%,var(--line))`:'';
+    const claro=v&&p>55;
+    return`<button class="tile${v?'':' vazio'}" data-uf="${uf}" aria-pressed="${uf===sel}" title="${esc(D.nomes[uf])}: ${num(v)}+ buscas" style="${cor?`background:${cor};`:''}${claro?'color:#fff':''}">${uf}</button>`;
+  }).join('');
+  $('btnBR').setAttribute('aria-pressed',sel==='BR');
+}
+
+function lista(){
+  const itens=(D.estados[sel]||[]).slice().sort((a,b)=>b.volume-a.volume);
+  const f=norm($('filtro').value),vis=itens.filter(t=>!f||norm(t.termo).includes(f));
+  const max=Math.max(1,...itens.map(t=>t.volume));
+  $('titulo').textContent=D.nomes[sel]||sel;
+  $('resumo').textContent=itens.length?`${itens.length} assuntos em alta · cerca de ${num(soma(sel))} buscas somadas`:'';
+  $('lista').innerHTML=vis.length?vis.map((t,i)=>{
+    const n=t.noticias?.[0],u=safe(n?.url);
+    return`<li><span class="n">${i+1}</span><span class="termo">${esc(t.termo)}</span><span class="vol">${esc(t.trafego)}</span>
+    <div class="bar"><span style="width:${(100*t.volume/max).toFixed(1)}%"></span></div>
+    <div class="nt">${atras(t.quando)}${n?` · ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>`:esc(n.titulo)} <span>(${esc(n.fonte)})</span>`:''}</div></li>`;
+  }).join(''):`<li class="vazio-msg">${itens.length?'Nenhum termo com esse filtro.':'Ainda sem dados para este estado. Eles chegam na próxima atualização automática.'}</li>`;
+}
+
+function multi(){
+  const m=new Map();
+  for(const uf of Object.keys(LAYOUT))for(const t of D.estados[uf]||[]){
+    const k=norm(t.termo);if(!m.has(k))m.set(k,{termo:t.termo,ufs:new Set(),vol:0});
+    const o=m.get(k);o.ufs.add(uf);o.vol+=t.volume;
+  }
+  const top=[...m.values()].filter(o=>o.ufs.size>1).sort((a,b)=>b.ufs.size-a.ufs.size||b.vol-a.vol).slice(0,12);
+  $('multi').innerHTML=top.length?top.map(o=>`<li><b>${esc(o.termo)}</b><span class="qt">${o.ufs.size} estados</span><span class="ufs" style="flex-basis:100%">${[...o.ufs].sort().join(' · ')}</span></li>`).join('')
+    :'<li class="vazio-msg">Aparece quando houver dados de vários estados.</li>';
+}
+
+function yt(){
+  const v=D.youtube;
+  $('yt').innerHTML=v&&v.length?v.slice(0,10).map(x=>{const id=encodeURIComponent(x.id);return`<li><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg">
+    <div><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">${esc(x.titulo)}</a><div class="mute">${esc(x.canal)} · ${num(x.views)} visualizações</div></div></li>`}).join('')
+    :'<li class="vazio-msg" style="display:block">Para ativar, cadastre a chave YT_API_KEY no repositório (veja o README).</li>';
+}
+
+function tudo(){
+  if(!sel||!D.estados[sel])sel=(D.estados.BR||[]).length?'BR':(Object.keys(LAYOUT).find(u=>(D.estados[u]||[]).length)||'BR');
+  mapa();lista();multi();yt();
+  const dt=new Date(D.atualizado);
+  $('stamp').textContent=`Atualizado ${dt.toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})} (${atras(D.atualizado)})`;
+  $('aviso').textContent=D.amostra?'Dados iniciais: só o Espírito Santo está preenchido. Os demais estados aparecem após a primeira execução do robô de atualização.':(D.erros?.length?`Alguns estados não atualizaram na última rodada: ${D.erros.map(e=>e.split(':')[0]).join(', ')}.`:'');
+}
+
+function escolher(uf){sel=uf;try{localStorage.setItem('uf',uf)}catch(e){}mapa();lista()}
+$('map').addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)escolher(b.dataset.uf)});
+$('btnBR').addEventListener('click',()=>escolher('BR'));
+$('filtro').addEventListener('input',lista);
+
+async function carregar(){
+  try{
+    const r=await fetch('data/trends.json?t='+Date.now(),{cache:'no-store'});
+    D=await r.json();tudo();
+  }catch(e){$('stamp').textContent='Não foi possível carregar os dados.'}
+}
+carregar();setInterval(carregar,10*60*1000);
+}
+</script>
+</body>
+</html>
