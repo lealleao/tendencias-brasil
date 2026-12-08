@@ -19,6 +19,7 @@ import email.utils
 import io
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -242,12 +243,42 @@ def netflix():
 
 
 # ---------- Mercado Livre ----------
+# Lê a página pública tendencias.mercadolivre.com.br, que traz as listas
+# "mais cresceram", "mais desejados" e "mais populares" dentro do código da página.
+# Não precisa de chave. Se a página mudar, tenta a API oficial (ML_CLIENT_ID/ML_CLIENT_SECRET).
+
+LISTAS_ML = {"most_growth": "cresceram", "most_desired": "desejados", "most_popular": "populares"}
+
+
+def _ml_link(termo):
+    return "https://lista.mercadolivre.com.br/" + urllib.parse.quote(re.sub(r"\s+", "-", termo.strip()))
+
 
 def mercado_livre():
+    html = baixar("https://tendencias.mercadolivre.com.br/",
+                  headers={"Accept": "text/html", "Accept-Language": "pt-BR,pt;q=0.9"}).decode("utf-8", "replace")
+    html = html.replace('\\"', '"')
+    saida = {}
+    for chave, nome in LISTAS_ML.items():
+        m = re.search(r'"%s"\s*:\s*(\[.*?\])' % chave, html, re.S)
+        if not m:
+            continue
+        try:
+            itens = json.loads(m.group(1))
+        except ValueError:
+            continue
+        termos = [i["keyword"] for i in itens if isinstance(i, dict) and i.get("keyword")]
+        saida[nome] = [{"termo": t, "url": _ml_link(t)} for t in termos[:20]]
+    if saida:
+        return saida
+    return mercado_livre_api()
+
+
+def mercado_livre_api():
     cid = os.environ.get("ML_CLIENT_ID", "").strip()
     seg = os.environ.get("ML_CLIENT_SECRET", "").strip()
     if not (cid and seg):
-        return None
+        raise RuntimeError("página de tendências sem listas e sem chave da API")
     corpo = urllib.parse.urlencode({"grant_type": "client_credentials",
                                     "client_id": cid, "client_secret": seg}).encode()
     token = baixar_json("https://api.mercadolibre.com/oauth/token", data=corpo,
@@ -255,7 +286,7 @@ def mercado_livre():
                                  "Accept": "application/json"})["access_token"]
     dados = baixar_json("https://api.mercadolibre.com/trends/MLB",
                         headers={"Authorization": f"Bearer {token}"})
-    return [{"termo": d["keyword"], "url": d.get("url", "")} for d in dados[:30]]
+    return {"populares": [{"termo": d["keyword"], "url": d.get("url") or _ml_link(d["keyword"])} for d in dados[:20]]}
 
 
 # ---------- Twitch ----------

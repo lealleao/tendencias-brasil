@@ -146,6 +146,7 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .tab{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;cursor:pointer;font-weight:600;font-size:14px}
 .tab[aria-selected=true]{background:var(--cya);color:#14061f;border-color:var(--cya)}
+#mlTabs .tab[aria-selected=true]{background:#ffe600;border-color:#ffe600}
 .news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;list-style:none;margin:0;padding:0}
 .news li{padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--cya)}
 .news a{color:var(--ink);text-decoration:none;font-weight:600;line-height:1.35}
@@ -227,7 +228,8 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 </style>
 <section class="band sec" id="mercadolivre">
   <h2>O que o Brasil quer comprar</h2>
-  <p class="mute">Os termos mais buscados no Mercado Livre na semana.</p>
+  <p class="mute">Os termos em alta no Mercado Livre: os mais buscados, os mais desejados e os que mais cresceram na semana.</p>
+  <div class="tabs" id="mlTabs" role="tablist"></div>
   <div class="ml" id="ml"></div>
 </section>
 
@@ -371,10 +373,15 @@ function netflix(){
   $('nfFilmes').innerHTML=ls(n?.filmes);$('nfSeries').innerHTML=ls(n?.series);
 }
 
+const ML_ABAS={populares:'Mais populares',desejados:'Mais desejados',cresceram:'Mais cresceram'};
+let mlAba='populares';
 function ml(){
-  const m=F('mercadolivre');
-  $('ml').innerHTML=m&&m.length?m.map((x,i)=>{const u=safe(x.url);return`<a href="${esc(u||'https://www.mercadolivre.com.br')}" target="_blank" rel="noopener"><small>${i+1}</small>${esc(x.termo)}</a>`}).join('')
-    :falta('Para ativar, cadastre as chaves ML_CLIENT_ID e ML_CLIENT_SECRET no repositório (veja o README).');
+  let m=F('mercadolivre');
+  if(Array.isArray(m))m={populares:m};
+  if(!m||!Object.values(m).some(l=>l?.length)){$('mlTabs').innerHTML='';$('ml').innerHTML=falta('Os termos do Mercado Livre chegam na próxima atualização.');return}
+  if(!m[mlAba]?.length)mlAba=Object.keys(ML_ABAS).find(k=>m[k]?.length);
+  $('mlTabs').innerHTML=Object.keys(ML_ABAS).filter(k=>m[k]?.length).map(k=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${k===mlAba}">${ML_ABAS[k]}</button>`).join('');
+  $('ml').innerHTML=m[mlAba].map((x,i)=>{const u=safe(x.url);return`<a href="${esc(u||'https://www.mercadolivre.com.br')}" target="_blank" rel="noopener"><small>${i+1}</small>${esc(x.termo)}</a>`}).join('');
 }
 
 function tw(){
@@ -398,6 +405,7 @@ function escolher(uf){sel=uf;try{localStorage.setItem('uf',uf)}catch(e){}mapa();
 $('map').addEventListener('click',e=>{const b=e.target.closest('.hx');if(b)escolher(b.dataset.uf)});
 $('btnBR').addEventListener('click',()=>escolher('BR'));
 $('filtro').addEventListener('input',lista);
+$('mlTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;mlAba=b.dataset.t;ml()});
 $('newsTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;tema=b.dataset.t;try{localStorage.setItem('tema',tema)}catch(x){}manchetes()});
 const passo=d=>$('yt').scrollBy({left:d*($('yt').clientWidth*.8),behavior:'smooth'});
 $('ytPrev').addEventListener('click',()=>passo(-1));

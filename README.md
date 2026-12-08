@@ -21,7 +21,9 @@ Se o passo 4 der erro de permissão, vá em **Settings → Actions → General �
 
 O YouTube só divulga o ranking do país inteiro, não por estado.
 
-## Mercado Livre (opcional, gratuito)
+## Mercado Livre (automático; chave só como reserva)
+
+O robô lê a página pública tendencias.mercadolivre.com.br, sem precisar de chave. A chave da API abaixo só é usada se essa página mudar de formato.
 
 1. Entre em developers.mercadolivre.com.br com sua conta do Mercado Livre e vá em **Minhas aplicações → Criar aplicação**.
 2. Preencha nome e descrição. Em **URI de redirect**, use `https://lealleao.github.io/tendencias-brasil/`. Não precisa marcar nenhuma permissão especial.
