@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:05:01+00:00",
+ "atualizado": "2026-12-08T00:06:31+00:00",
  "nomes": {
   "BR": "Brasil",
   "AC": "Acre",
@@ -184,9 +184,9 @@
     "quando": "2026-12-07T23:10:00+00:00",
     "noticias": [
      {
-      "titulo": "Miami Heat x Indiana Pacers: onde assistir ao vivo e horário do jogo da NBA",
-      "fonte": "Revista Oeste",
-      "url": "https://revistaoeste.com/esporte/miami-heat-indiana-pacers-onde-assistir-nba-07-12-2026/"
+      "titulo": "Indiana Pacers x Miami Heat: onde assistir, horário e campanha na NBA",
+      "fonte": "365Scores",
+      "url": "https://www.365scores.com/pt-br/news/magazine/indiana-pacers-miami-heat-onde-assistir-horario/"
      },
      {
       "titulo": "Transmissão ao vivo: onde assistir Indiana Pacers x Miami Heat hoje",
@@ -194,9 +194,9 @@
       "url": "https://www.gazetaweb.com/noticias/esportes/internacional/transmissao-ao-vivo-onde-assistir-indiana-pacers-x-miami-heat-hoje-953349"
      },
      {
-      "titulo": "Indiana Pacers x Miami Heat: onde assistir, horário e campanha na NBA",
-      "fonte": "شبكة تواصل الإخبارية",
-      "url": "https://twaslnews1.twaslnews.com/9071707/"
+      "titulo": "Miami Heat x Indiana Pacers: onde assistir ao vivo e horário do jogo da NBA",
+      "fonte": "Revista Oeste",
+      "url": "https://revistaoeste.com/esporte/miami-heat-indiana-pacers-onde-assistir-nba-07-12-2026/"
      }
     ]
    },
@@ -250,25 +250,48 @@
   "AC": [],
   "AL": [
    {
+    "termo": "clima para amanhã",
+    "trafego": "2000+",
+    "volume": 2000,
+    "quando": "2026-12-07T23:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "VÍDEO: Nuvem prateleira cobre parte de Porto Alegre e Defesa Civil emite alerta para granizo e risco de destelhamento",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/defesa-civil-alerta-porto-alegre.ghtml"
+     },
+     {
+      "titulo": "Ciclone deve provocar temporais e ventos de 70 km/h; veja onde vai chover",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/previsao-do-tempo/ciclone-deve-provocar-temporais-e-ventos-de-70-km-h-veja-onde-vai-chover/"
+     },
+     {
+      "titulo": "Sul entra na rota de temporais severos, e frentes frias levam chuva a outras regiões",
+      "fonte": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432570-sul-entra-na-rota-de-temporais-severos-e-frentes-frias-levam-chuva-a-outras-regioes.html"
+     }
+    ]
+   },
+   {
     "termo": "2027",
     "trafego": "100+",
     "volume": 100,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
-      "titulo": "Pacote fiscal anunciado pelo governo é insuficiente, avaliam economistas",
-      "fonte": "UOL Economia",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/07/economistas-pacote-fiscal.htm"
+      "titulo": "INSS divulga calendário de pagamentos a aposentados e demais beneficiários em 2027; confira as datas",
+      "fonte": "Extra online",
+      "url": "https://extra.globo.com/economia/noticia/2026/12/inss-divulga-calendario-de-pagamentos-a-aposentados-e-pensionistas-em-2027-confira-as-datas.ghtml"
      },
      {
-      "titulo": "Governo Lula aposta em tramitação célere do novo pacote de ajuste fiscal no Congresso",
-      "fonte": "Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml"
+      "titulo": "INSS finaliza hoje pagamentos de novembro",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/inss-finaliza-pagamentos-de-novembro"
      },
      {
-      "titulo": "Qual é a avaliação de analistas sobre a nova etapa do ajuste fiscal do governo?",
-      "fonte": "Estadão",
-      "url": "https://www.estadao.com.br/economia/avaliacao-analistas-ajuste-fiscal/"
+      "titulo": "BPC pago em janeiro ainda será de R$1.621; veja quando começa o reajuste",
+      "fonte": "Costa Norte",
+      "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
      }
     ]
    },
@@ -592,9 +615,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -681,9 +704,9 @@
       "url": "https://veja.abril.com.br/saude/casos-de-covid-19-passam-de-200-mil-saiba-principais-sintomas-e-regioes-mais-afetadas/"
      },
      {
-      "titulo": "Novos casos de COVID-19 no Brasil: entenda as medidas de prevenção",
-      "fonte": "Estado de Minas",
-      "url": "https://www.em.com.br/bem-viver/2026/12/7550334-novos-casos-de-covid-19-no-brasil-entenda-as-medidas-de-prevencao.html"
+      "titulo": "Covid em alta no Brasil: o que mostram os dados",
+      "fonte": "Nexo Jornal",
+      "url": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
      },
      {
       "titulo": "Casos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz",
@@ -755,9 +778,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
-      "fonte": "Jornal de Brasília",
-      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
+      "titulo": "Fiuk choca ao anunciar parceria com criadora de conteúdo adulto",
+      "fonte": "iG Gente",
+      "url": "https://gente.ig.com.br/celebridades/2026-12-07/fiuk-anuncia-video-em-parceria-com-criadora-de-conteudo-adulto-apos-crise-financeira.html"
      }
     ]
    },
@@ -847,9 +870,9 @@
       "url": "https://www.eurogamer.pt/erro-na-playstation-store-oferece-shovel-knight-pocket-dungeon"
      },
      {
-      "titulo": "Erro na PlayStation Store libera jogo de R$ 114,90 de graça no PS4 e PS5; entenda",
-      "fonte": "Quero Bolsa",
-      "url": "https://querobolsa.com.br/revista/erro-na-playstation-store-libera-jogo-de-r-11490-de-graca-no-ps4-e-ps5-entenda"
+      "titulo": "PlayStation Store apresenta falha e libera jogo de graça",
+      "fonte": "THMais",
+      "url": "https://thmais.com.br/noticias/playstation-store-apresenta-falha-e-libera-jogo-de-graca/"
      }
     ]
    },
@@ -1097,9 +1120,9 @@
       "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/06/morre-paulinho-massariol-ex-vasco-e-palmeiras-e-artilheiro-do-brasileirao-de-1978.ghtml"
      },
      {
-      "titulo": "Morre Paulinho Massariol, artilheiro do Brasileirão de 1978, aos 68 anos",
-      "fonte": "VEJA",
-      "url": "https://veja.abril.com.br/esporte/morre-paulinho-massariol-artilheiro-do-brasileirao-de-1978-aos-68-anos/"
+      "titulo": "Paulinho Massariol: o que aconteceu com o artilheiro do Brasileirão, morto aos 68 anos",
+      "fonte": "Assine Abril",
+      "url": "https://saude.abril.com.br/medicina/paulinho-massariol-morte/"
      },
      {
       "titulo": "Paulinho Massariol, artilheiro do Brasileirão de 1978 pelo Vasco, morre aos 68 anos",
@@ -1125,9 +1148,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    }
@@ -1242,9 +1265,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -1395,9 +1418,9 @@
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
-      "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
-      "fonte": "G1",
-      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
+      "fonte": "GZH",
+      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
      },
      {
       "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
@@ -1405,9 +1428,9 @@
       "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-chuva-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b14dd00b8320"
      },
      {
-      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
+      "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
      }
     ]
    },
@@ -1584,14 +1607,14 @@
       "url": "https://www.netvasco.com.br/n/397921/vasco-tenta-a-contratacao-do-meia-venezuelano-telasco-segovia-do-inter-miami"
      },
      {
+      "titulo": "FB TV: Como joga Telasco Segovia, venezuelano na mira do Vasco",
+      "fonte": "SuperVasco",
+      "url": "https://www.supervasco.com/noticias/fb-tv-como-joga-telasco-segovia-venezuelano-na-mira-do-vasco-461435.html"
+     },
+     {
       "titulo": "Quem é o companheiro de Messi que está na mira do Vasco?",
       "fonte": "iG Esportes",
       "url": "https://esporte.ig.com.br/futebol/2026-12-07/quem-e-companheiro-messi-alvo-vasco.html"
-     },
-     {
-      "titulo": "Veja vídeo com lances de Telasco Segovia, meia especulado no Vasco",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397922/veja-video-com-lances-de-telasco-segovia-meia-especulado-no-vasco"
      }
     ]
    }
@@ -1747,9 +1770,9 @@
       "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/06/morre-paulinho-massariol-ex-vasco-e-palmeiras-e-artilheiro-do-brasileirao-de-1978.ghtml"
      },
      {
-      "titulo": "Morre Paulinho Massariol, artilheiro do Brasileirão de 1978, aos 68 anos",
-      "fonte": "VEJA",
-      "url": "https://veja.abril.com.br/esporte/morre-paulinho-massariol-artilheiro-do-brasileirao-de-1978-aos-68-anos/"
+      "titulo": "Paulinho Massariol: o que aconteceu com o artilheiro do Brasileirão, morto aos 68 anos",
+      "fonte": "Assine Abril",
+      "url": "https://saude.abril.com.br/medicina/paulinho-massariol-morte/"
      },
      {
       "titulo": "Paulinho Massariol, artilheiro do Brasileirão de 1978 pelo Vasco, morre aos 68 anos",
@@ -1821,14 +1844,37 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    }
   ],
   "MA": [
+   {
+    "termo": "benefício",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-07T23:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "INSS: segurado que solicita benefício por incapacidade passa a ter segunda chance de conseguir o benefício",
+      "fonte": "Extra online",
+      "url": "https://extra.globo.com/blogs/aposenta-ai/post/2026/12/inss-segurado-que-solicita-beneficio-por-incapacidade-passa-a-ter-segunda-chance-de-conseguir-o-beneficio.ghtml"
+     },
+     {
+      "titulo": "INSS permite reanálise de benefício por incapacidade negado",
+      "fonte": "Portal Contabeis",
+      "url": "https://www.contabeis.com.br/noticias/81519/inss-permite-reanalise-de-beneficio-por-incapacidade-negado/"
+     },
+     {
+      "titulo": "INSS libera segunda chance para quem teve benefício por incapacidade negado; como pedir",
+      "fonte": "meutudo",
+      "url": "https://meutudo.com.br/blog/noticias/2026/12/07/inss-libera-segunda-chance-para-quem-teve-beneficio-por-incapacidade-negado-como-pedir/"
+     }
+    ]
+   },
    {
     "termo": "2027",
     "trafego": "200+",
@@ -1836,19 +1882,19 @@
     "quando": "2026-12-07T22:50:00+00:00",
     "noticias": [
      {
-      "titulo": "Pacote fiscal anunciado pelo governo é insuficiente, avaliam economistas",
-      "fonte": "UOL Economia",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/07/economistas-pacote-fiscal.htm"
+      "titulo": "INSS divulga calendário de pagamentos a aposentados e demais beneficiários em 2027; confira as datas",
+      "fonte": "Extra online",
+      "url": "https://extra.globo.com/economia/noticia/2026/12/inss-divulga-calendario-de-pagamentos-a-aposentados-e-pensionistas-em-2027-confira-as-datas.ghtml"
      },
      {
-      "titulo": "Governo Lula aposta em tramitação célere do novo pacote de ajuste fiscal no Congresso",
-      "fonte": "Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml"
+      "titulo": "INSS finaliza hoje pagamentos de novembro",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/inss-finaliza-pagamentos-de-novembro"
      },
      {
-      "titulo": "Qual é a avaliação de analistas sobre a nova etapa do ajuste fiscal do governo?",
-      "fonte": "Estadão",
-      "url": "https://www.estadao.com.br/economia/avaliacao-analistas-ajuste-fiscal/"
+      "titulo": "BPC pago em janeiro ainda será de R$1.621; veja quando começa o reajuste",
+      "fonte": "Costa Norte",
+      "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
      }
     ]
    },
@@ -2078,9 +2124,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -2213,14 +2259,14 @@
       "url": "https://www.rotajuridica.com.br/regra-de-transicao-idosos-podem-ter-direito-a-aposentadoria-com-menos-de-15-anos-de-contribuicao-ao-inss/"
      },
      {
-      "titulo": "Regra do INSS possibilita aposentadoria por idade com menos de 15 anos de contribuição; entenda",
-      "fonte": "Farol da Bahia",
-      "url": "https://www.faroldabahia.com.br/noticia/regra-do-inss-possibilita-aposentadoria-por-idade-com-menos-de-15-anos-de-contribuicao-entenda"
+      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição; veja quem tem direito",
+      "fonte": "Jornal Correio",
+      "url": "https://www.correio24horas.com.br/brasil/brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-veja-quem-tem-direito-1226"
      },
      {
-      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição com regra de transição",
-      "fonte": "www.jornalcruzeiro.com.br",
-      "url": "https://www.jornalcruzeiro.com.br/trends/2026/12/769268-brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-com-regra-de-transicao.html"
+      "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
+      "fonte": "DOL",
+      "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
      }
     ]
    },
@@ -2399,9 +2445,9 @@
       "url": "https://veja.abril.com.br/saude/casos-de-covid-19-passam-de-200-mil-saiba-principais-sintomas-e-regioes-mais-afetadas/"
      },
      {
-      "titulo": "Covid em alta no Brasil: o que mostram os dados",
-      "fonte": "Nexo Jornal",
-      "url": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
+      "titulo": "Novos casos de COVID-19 no Brasil: entenda as medidas de prevenção",
+      "fonte": "Estado de Minas",
+      "url": "https://www.em.com.br/bem-viver/2026/12/7550334-novos-casos-de-covid-19-no-brasil-entenda-as-medidas-de-prevencao.html"
      },
      {
       "titulo": "Casos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz",
@@ -2542,9 +2588,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk choca ao anunciar parceria com criadora de conteúdo adulto",
-      "fonte": "iG Gente",
-      "url": "https://gente.ig.com.br/celebridades/2026-12-07/fiuk-anuncia-video-em-parceria-com-criadora-de-conteudo-adulto-apos-crise-financeira.html"
+      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
+      "fonte": "Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
      }
     ]
    },
@@ -2815,9 +2861,9 @@
       "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/06/morre-paulinho-massariol-ex-vasco-e-palmeiras-e-artilheiro-do-brasileirao-de-1978.ghtml"
      },
      {
-      "titulo": "Paulinho Massariol: o que aconteceu com o artilheiro do Brasileirão, morto aos 68 anos",
-      "fonte": "Assine Abril",
-      "url": "https://saude.abril.com.br/medicina/paulinho-massariol-morte/"
+      "titulo": "Morre Paulinho Massariol, artilheiro do Brasileirão de 1978, aos 68 anos",
+      "fonte": "VEJA",
+      "url": "https://veja.abril.com.br/esporte/morre-paulinho-massariol-artilheiro-do-brasileirao-de-1978-aos-68-anos/"
      },
      {
       "titulo": "Paulinho Massariol, artilheiro do Brasileirão de 1978 pelo Vasco, morre aos 68 anos",
@@ -2835,19 +2881,19 @@
     "quando": "2026-12-07T23:20:00+00:00",
     "noticias": [
      {
-      "titulo": "Pacote fiscal anunciado pelo governo é insuficiente, avaliam economistas",
-      "fonte": "UOL Economia",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/07/economistas-pacote-fiscal.htm"
+      "titulo": "INSS divulga calendário de pagamentos a aposentados e demais beneficiários em 2027; confira as datas",
+      "fonte": "Extra online",
+      "url": "https://extra.globo.com/economia/noticia/2026/12/inss-divulga-calendario-de-pagamentos-a-aposentados-e-pensionistas-em-2027-confira-as-datas.ghtml"
      },
      {
-      "titulo": "Governo Lula aposta em tramitação célere do novo pacote de ajuste fiscal no Congresso",
-      "fonte": "Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml"
+      "titulo": "INSS finaliza hoje pagamentos de novembro",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/inss-finaliza-pagamentos-de-novembro"
      },
      {
-      "titulo": "Qual é a avaliação de analistas sobre a nova etapa do ajuste fiscal do governo?",
-      "fonte": "Estadão",
-      "url": "https://www.estadao.com.br/economia/avaliacao-analistas-ajuste-fiscal/"
+      "titulo": "BPC pago em janeiro ainda será de R$1.621; veja quando começa o reajuste",
+      "fonte": "Costa Norte",
+      "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
      }
     ]
    },
@@ -2914,9 +2960,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -3610,9 +3656,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -3688,6 +3734,29 @@
     ]
    },
    {
+    "termo": "sabesp",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T23:20:00+00:00",
+    "noticias": [
+     {
+      "titulo": "'Bebe se você é homem': manifestante encosta garrafa no peito de Tarcísio e o desafia a tomar suposta água da Sabesp; VÍDEO",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/06/bebe-se-voce-e-homem-manifestante-encosta-garrafa-no-peito-de-tarcisio-e-o-desafia-a-tomar-suposta-agua-da-sabesp-video.ghtml"
+     },
+     {
+      "titulo": "Manifestantes são detidos após oferecerem água da Sabesp para Tarcísio beber",
+      "fonte": "ICL Notícias",
+      "url": "https://iclnoticias.com.br/manifestantes-agua-da-sabesp-para-tarcisio/"
+     },
+     {
+      "titulo": "'Bebe se é homem': manifestante desafia Tarcísio com suposta água da Sabesp",
+      "fonte": "UOL Notícias",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/bebe-se-voce-e-homem-homem-desafia-tarcisio-com-suposta-agua-da-sabesp.ghtm"
+     }
+    ]
+   },
+   {
     "termo": "covid-19",
     "trafego": "500+",
     "volume": 500,
@@ -3699,9 +3768,9 @@
       "url": "https://veja.abril.com.br/saude/casos-de-covid-19-passam-de-200-mil-saiba-principais-sintomas-e-regioes-mais-afetadas/"
      },
      {
-      "titulo": "Novos casos de COVID-19 no Brasil: entenda as medidas de prevenção",
-      "fonte": "Estado de Minas",
-      "url": "https://www.em.com.br/bem-viver/2026/12/7550334-novos-casos-de-covid-19-no-brasil-entenda-as-medidas-de-prevencao.html"
+      "titulo": "Covid em alta no Brasil: o que mostram os dados",
+      "fonte": "Nexo Jornal",
+      "url": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
      },
      {
       "titulo": "Casos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz",
@@ -3717,14 +3786,14 @@
     "quando": "2026-12-07T22:40:00+00:00",
     "noticias": [
      {
-      "titulo": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre novo pacote fiscal",
-      "fonte": "G1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml"
-     },
-     {
       "titulo": "Não há crise fiscal estrita no Brasil, diz Felipe Salto, cotado para equipe de Trabuco na Fazenda",
       "fonte": "Folha de S.Paulo",
       "url": "https://www1.folha.uol.com.br/mercado/2026/12/nao-ha-crise-fiscal-estrita-no-brasil-diz-felipe-salto-cotado-para-equipe-de-trabuco-na-fazenda.shtml"
+     },
+     {
+      "titulo": "Indicação de Trabuco para a Fazenda torna perspectiva econômica ‘menos negativa’, diz Verde",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/financas/noticia/2026/12/07/indicacao-de-trabuco-para-a-fazenda-torna-perspectiva-economica-menos-negativa-diz-verde.ghtml"
      },
      {
       "titulo": "Bolsa perde força após anúncio de pacote fiscal e mercado reage às falas de Trabuco",
@@ -3819,9 +3888,9 @@
       "url": "https://ge.globo.com/volei/noticia/2026/12/03/flamengo-vence-pinheiros-por-3-a-0-e-mantem-lideranca-da-superliga.ghtml"
      },
      {
-      "titulo": "Karina celebra retorno ao time titular do Sesc após lesão",
-      "fonte": "Web Vôlei",
-      "url": "https://webvolei.com.br/karina-celebra-retorno-ao-time-titular-do-sesc-apos-lesao/"
+      "titulo": "Sesc RJ Flamengo visita o Minas pela Superliga; veja onde assistir",
+      "fonte": "Olimpíada Todo Dia",
+      "url": "https://www.olimpiadatododia.com.br/volei/777425-sesc-rj-flamengo-visita-minas-superliga-feminina/"
      }
     ]
    },
@@ -3865,32 +3934,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
-      "fonte": "Jornal de Brasília",
-      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
-     }
-    ]
-   },
-   {
-    "termo": "vincent bolloré",
-    "trafego": "100+",
-    "volume": 100,
-    "quando": "2026-12-07T21:10:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
-      "fonte": "Le Monde.fr",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html"
-     },
-     {
-      "titulo": "Journal 17h TU (07.12.2026)",
-      "fonte": "DW.com",
-      "url": "https://www.dw.com/fr/journal-proces-bollore-togo-corruption-guinee-mariage-precoce-focus-rdc/audio-80162687"
-     },
-     {
-      "titulo": "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo, une enquête ouverte",
-      "fonte": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html"
+      "titulo": "Fiuk choca ao anunciar parceria com criadora de conteúdo adulto",
+      "fonte": "iG Gente",
+      "url": "https://gente.ig.com.br/celebridades/2026-12-07/fiuk-anuncia-video-em-parceria-com-criadora-de-conteudo-adulto-apos-crise-financeira.html"
      }
     ]
    }
@@ -4106,9 +4152,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
-      "fonte": "Jornal de Brasília",
-      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
+      "titulo": "Fiuk choca ao anunciar parceria com criadora de conteúdo adulto",
+      "fonte": "iG Gente",
+      "url": "https://gente.ig.com.br/celebridades/2026-12-07/fiuk-anuncia-video-em-parceria-com-criadora-de-conteudo-adulto-apos-crise-financeira.html"
      }
     ]
    },
@@ -4124,9 +4170,9 @@
       "url": "https://veja.abril.com.br/saude/casos-de-covid-19-passam-de-200-mil-saiba-principais-sintomas-e-regioes-mais-afetadas/"
      },
      {
-      "titulo": "Novos casos de COVID-19 no Brasil: entenda as medidas de prevenção",
-      "fonte": "Estado de Minas",
-      "url": "https://www.em.com.br/bem-viver/2026/12/7550334-novos-casos-de-covid-19-no-brasil-entenda-as-medidas-de-prevencao.html"
+      "titulo": "Covid em alta no Brasil: o que mostram os dados",
+      "fonte": "Nexo Jornal",
+      "url": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
      },
      {
       "titulo": "Casos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz",
@@ -4315,9 +4361,9 @@
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
      },
      {
-      "titulo": "Breno Sales e Rodrigo Jr. são titulares da Seleção Brasileira no jogo contra a Itália pela Copa do Mundo Sub-17",
-      "fonte": "NETVASCO",
-      "url": "https://www.netvasco.com.br/n/397910/breno-sales-e-rodrigo-jr-sao-titulares-da-selecao-brasileira-no-jogo-contra-a-italia-pela-copa-do-mundo-sub-17"
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -4618,9 +4664,9 @@
       "url": "https://www.eurogamer.pt/erro-na-playstation-store-oferece-shovel-knight-pocket-dungeon"
      },
      {
-      "titulo": "Erro na PlayStation Store libera jogo de R$ 114,90 de graça no PS4 e PS5; entenda",
-      "fonte": "Quero Bolsa",
-      "url": "https://querobolsa.com.br/revista/erro-na-playstation-store-libera-jogo-de-r-11490-de-graca-no-ps4-e-ps5-entenda"
+      "titulo": "PlayStation Store apresenta falha e libera jogo de graça",
+      "fonte": "THMais",
+      "url": "https://thmais.com.br/noticias/playstation-store-apresenta-falha-e-libera-jogo-de-graca/"
      }
     ]
    }
@@ -5004,6 +5050,182 @@
    }
   ]
  },
- "youtube": null,
+ "youtube": [
+  {
+   "id": "AfpA5X9vwC8",
+   "titulo": "100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 | Louvor e Adoração, Fé, Poder de Deus",
+   "canal": "Hinos de Adoração",
+   "views": 88906,
+   "publicado": "2026-12-07T20:27:25Z"
+  },
+  {
+   "id": "GBmLNRQM9xs",
+   "titulo": "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+   "canal": "Sony Pictures Brasil",
+   "views": 523830,
+   "publicado": "2026-12-07T15:08:23Z"
+  },
+  {
+   "id": "1l7SEsXat2U",
+   "titulo": "É HORA DE ENFRENTAR O PROTÓTIPO! Poppy Playtime #5",
+   "canal": "Felipe Neto Joga",
+   "views": 644271,
+   "publicado": "2026-12-07T15:00:31Z"
+  },
+  {
+   "id": "93ZYshEXzak",
+   "titulo": "Simaria - Problema (Ao Vivo)",
+   "canal": "Simaria",
+   "views": 245047,
+   "publicado": "2026-12-07T14:00:23Z"
+  },
+  {
+   "id": "OHL_fhyJGQk",
+   "titulo": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
+   "canal": "Warner Bros.",
+   "views": 780882,
+   "publicado": "2026-12-07T18:00:20Z"
+  },
+  {
+   "id": "q7fn-0QZ2OQ",
+   "titulo": "Sobrevivi na Civilização do Morph no Minecraft!",
+   "canal": "ProbIems",
+   "views": 510504,
+   "publicado": "2026-12-07T13:00:16Z"
+  },
+  {
+   "id": "GMazzWfC26k",
+   "titulo": "Netto Brito, Luan Pereira - Mega Hair (Ao Vivo) [Letra]",
+   "canal": "Nós Cantamos",
+   "views": 9388,
+   "publicado": "2026-12-07T17:00:29Z"
+  },
+  {
+   "id": "_UAOqFFMjC8",
+   "titulo": "VINGADORES DOOMSDAY COM TOBEY HOMEM-ARANHA EM NOVO TEASER",
+   "canal": "Miguel Lokia",
+   "views": 7536,
+   "publicado": "2026-12-07T22:15:03Z"
+  },
+  {
+   "id": "jddHF6wpja8",
+   "titulo": "Adoptado por FAMILIA SONIC REALISTA en Minecraft!",
+   "canal": "Dagar",
+   "views": 764031,
+   "publicado": "2026-12-07T19:04:42Z"
+  },
+  {
+   "id": "0YUf_KhU1-U",
+   "titulo": "Bruno Rosa - Primeiro De Abril / A Culpa É Sua (DVD Moda Que Não Sai De Moda)",
+   "canal": "Bruno Rosa Oficial",
+   "views": 257938,
+   "publicado": "2026-12-04T14:59:13Z"
+  },
+  {
+   "id": "XMTacD4ggPg",
+   "titulo": "[NOVAS IMAGENS] Steve, Thor, Coisa e Ciclope | Vingadores: Doomsday",
+   "canal": "Minha Sessão | Filmes, Séries e Cultura Pop Nerd",
+   "views": 58822,
+   "publicado": "2026-12-07T16:17:24Z"
+  },
+  {
+   "id": "bQIdLb_jJFw",
+   "titulo": "MENINOS VS MENINAS: QUEM SERÁ QUE GANHOU? 😱👗",
+   "canal": "Mundo Torajo Jovem",
+   "views": 115346,
+   "publicado": "2026-12-07T21:30:36Z"
+  },
+  {
+   "id": "IL9Lc-pz8dI",
+   "titulo": "JULLIANY SOUZA - DEUS TANTO NOS AMOU (AO VIVO)",
+   "canal": "Julliany Souza",
+   "views": 74061,
+   "publicado": "2026-12-07T15:00:08Z"
+  },
+  {
+   "id": "Bnu44JxKfbw",
+   "titulo": "Matador de Aluguel 2 | Teaser Oficial | Prime Video",
+   "canal": "Prime Video Brasil",
+   "views": 72318,
+   "publicado": "2026-12-07T14:00:08Z"
+  },
+  {
+   "id": "X6Z4O1tTuq8",
+   "titulo": "EU ABRI UM LOJA DE PLANTAS, MAS EU ACHO QUE ELAS QUEREM ME MATAR!",
+   "canal": "Jazzghost",
+   "views": 2420397,
+   "publicado": "2026-12-06T15:00:02Z"
+  },
+  {
+   "id": "0eEKka7Vx-U",
+   "titulo": "♪ Enjin (Gachiakuta) - PASSA O RODO | AniRap e @ishidaoficial",
+   "canal": "AniRap",
+   "views": 366589,
+   "publicado": "2026-12-06T21:00:08Z"
+  },
+  {
+   "id": "1Vm-_Ywu5gw",
+   "titulo": "VOUGHT RISING: A verdadeira origem dos monstros de The Boys — Trailer 2 Explicado",
+   "canal": "Gustavo Cunha",
+   "views": 23521,
+   "publicado": "2026-12-07T17:40:53Z"
+  },
+  {
+   "id": "QD3VoEsr2o4",
+   "titulo": "GTA 6 - Desci uma CACHOEIRA no MUNDO ABERTO!",
+   "canal": "LipaoGamer",
+   "views": 217407,
+   "publicado": "2026-12-07T14:00:25Z"
+  },
+  {
+   "id": "wTHUgnLf4WY",
+   "titulo": "Basara - Bakayaro, Konoyaro! | Killer Bee (Naruto Shippuden)",
+   "canal": "Basara",
+   "views": 23648,
+   "publicado": "2026-12-07T21:00:09Z"
+  },
+  {
+   "id": "aOFKtvY62eE",
+   "titulo": "MATADOR DE ALUGUEL 2 Trailer Dublado Oficial (2027) Jake Gyllenhaal",
+   "canal": "Boxoffice Trailers em Português",
+   "views": 39489,
+   "publicado": "2026-12-07T14:09:28Z"
+  },
+  {
+   "id": "YMZuyPV4nI8",
+   "titulo": "JOGOS SINISTROS! - HANDS OVER COM OS AMIGOS",
+   "canal": "alanzoka",
+   "views": 335139,
+   "publicado": "2026-12-07T15:00:42Z"
+  },
+  {
+   "id": "jKcV-vKQHBg",
+   "titulo": "Dois Lados (Remix)",
+   "canal": "Davi Motta - Topic",
+   "views": 55014,
+   "publicado": "2026-12-04T15:51:50Z"
+  },
+  {
+   "id": "WJd4WJZ39gw",
+   "titulo": "Season 6: Chasing Shadows Launch Trailer | Overwatch",
+   "canal": "PlayOverwatch",
+   "views": 399633,
+   "publicado": "2026-12-07T19:00:04Z"
+  },
+  {
+   "id": "U22wAjekqUM",
+   "titulo": "Minha CRUSH é FAMOSA em SEGREDO e DESCOBRI sua IDENTIDADE 😳💗 | Animação de Roblox",
+   "canal": "Custki",
+   "views": 77966,
+   "publicado": "2026-12-07T19:05:37Z"
+  },
+  {
+   "id": "Wf2Pwu41Ms0",
+   "titulo": "M4rkim - GTA VI (Jason e Lucia)",
+   "canal": "M4rkim",
+   "views": 317611,
+   "publicado": "2026-12-06T21:00:10Z"
+  }
+ ],
  "erros": []
 }
