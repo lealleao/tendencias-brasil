@@ -1,16 +1,29 @@
-"""Coleta as tendências de pesquisa do Google Trends (Brasil e cada estado)
-e, opcionalmente, os vídeos em alta do YouTube no Brasil.
-Grava tudo em data/trends.json. Só usa a biblioteca padrão do Python."""
+"""Coleta tendências para o painel e grava tudo em data/trends.json.
 
+Fontes:
+- Google Trends "Em alta agora": Brasil e cada estado (a cada execução)
+- YouTube: vídeos em alta no Brasil (precisa do segredo YT_API_KEY)
+- Google Notícias: manchetes do Brasil e por tema
+- Wikipédia em português: artigos mais lidos do dia anterior
+- Apple Music e Apple Podcasts: mais tocados no Brasil
+- Netflix Top 10: filmes e séries mais vistos no Brasil na semana
+- Mercado Livre: mais buscados (precisa de ML_CLIENT_ID e ML_CLIENT_SECRET)
+- Twitch: jogos e lives mais vistos em português (precisa de TWITCH_CLIENT_ID e TWITCH_CLIENT_SECRET)
+
+Cada fonte é independente: se uma falhar, o painel mantém o último dado bom dela.
+Só usa a biblioteca padrão do Python.
+"""
+
+import csv
 import email.utils
+import io
 import json
 import os
-import re
 import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 UFS = {
     "BR": "Brasil", "AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas",
@@ -21,13 +34,22 @@ UFS = {
     "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima", "SC": "Santa Catarina",
     "SP": "São Paulo", "SE": "Sergipe", "TO": "Tocantins",
 }
-UA = {"User-Agent": "Mozilla/5.0 (painel tendencias-brasil)"}
+UA = "Mozilla/5.0 (painel tendencias-brasil; github.com/lealleao/tendencias-brasil)"
+AGORA = datetime.now(timezone.utc)
 
 
-def baixar(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as r:
+# ---------- utilidades ----------
+
+def baixar(url, headers=None, data=None, timeout=30):
+    h = {"User-Agent": UA}
+    h.update(headers or {})
+    req = urllib.request.Request(url, headers=h, data=data)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
+
+
+def baixar_json(url, headers=None, data=None):
+    return json.loads(baixar(url, headers, data))
 
 
 def tag(el):
@@ -39,6 +61,13 @@ def filho(el, nome):
         if tag(c) == nome:
             return (c.text or "").strip()
     return ""
+
+
+def iso(data_rss):
+    try:
+        return email.utils.parsedate_to_datetime(data_rss).astimezone(timezone.utc).isoformat()
+    except Exception:
+        return None
 
 
 def trafego(txt):
@@ -55,36 +84,39 @@ def trafego(txt):
         return 0
 
 
+def idade_horas(fonte):
+    """Horas desde a última coleta boa de uma fonte (para não baixar à toa o que muda pouco)."""
+    try:
+        return (AGORA - datetime.fromisoformat(fonte["em"])).total_seconds() / 3600
+    except Exception:
+        return 1e9
+
+
+# ---------- Google Trends ----------
+
 def tendencias(uf):
     geo = "BR" if uf == "BR" else f"BR-{uf}"
-    xml = baixar(f"https://trends.google.com/trending/rss?geo={geo}")
-    raiz = ET.fromstring(xml)
+    raiz = ET.fromstring(baixar(f"https://trends.google.com/trending/rss?geo={geo}"))
     itens = []
     for it in raiz.iter():
         if tag(it) != "item":
             continue
-        noticias = []
-        for n in it:
-            if tag(n) == "news_item":
-                noticias.append({
-                    "titulo": filho(n, "news_item_title"),
-                    "fonte": filho(n, "news_item_source"),
-                    "url": filho(n, "news_item_url"),
-                })
-        data = filho(it, "pubDate")
-        try:
-            quando = email.utils.parsedate_to_datetime(data).astimezone(timezone.utc).isoformat()
-        except Exception:
-            quando = None
+        noticias = [{
+            "titulo": filho(n, "news_item_title"),
+            "fonte": filho(n, "news_item_source"),
+            "url": filho(n, "news_item_url"),
+        } for n in it if tag(n) == "news_item"]
         itens.append({
             "termo": filho(it, "title"),
             "trafego": filho(it, "approx_traffic"),
             "volume": trafego(filho(it, "approx_traffic")),
-            "quando": quando,
+            "quando": iso(filho(it, "pubDate")),
             "noticias": noticias[:3],
         })
     return itens
 
+
+# ---------- YouTube ----------
 
 def youtube():
     chave = os.environ.get("YT_API_KEY", "").strip()
@@ -94,7 +126,7 @@ def youtube():
         "part": "snippet,statistics", "chart": "mostPopular",
         "regionCode": "BR", "maxResults": 25, "key": chave,
     })
-    dados = json.loads(baixar(f"https://www.googleapis.com/youtube/v3/videos?{q}"))
+    dados = baixar_json(f"https://www.googleapis.com/youtube/v3/videos?{q}")
     return [{
         "id": v["id"],
         "titulo": v["snippet"]["title"],
@@ -104,6 +136,158 @@ def youtube():
     } for v in dados.get("items", [])]
 
 
+# ---------- Google Notícias ----------
+
+TEMAS = {
+    "destaques": None,
+    "esportes": "SPORTS",
+    "entretenimento": "ENTERTAINMENT",
+    "economia": "BUSINESS",
+    "tecnologia": "TECHNOLOGY",
+}
+
+
+def noticias():
+    base = "hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    saida = {}
+    for nome, tema in TEMAS.items():
+        url = (f"https://news.google.com/rss?{base}" if tema is None
+               else f"https://news.google.com/rss/headlines/section/topic/{tema}?{base}")
+        raiz = ET.fromstring(baixar(url))
+        itens = []
+        for it in raiz.iter():
+            if tag(it) != "item":
+                continue
+            titulo, fonte = filho(it, "title"), filho(it, "source")
+            if fonte and titulo.endswith(" - " + fonte):
+                titulo = titulo[: -len(fonte) - 3]
+            itens.append({"titulo": titulo, "fonte": fonte, "url": filho(it, "link"),
+                          "quando": iso(filho(it, "pubDate"))})
+            if len(itens) >= 12:
+                break
+        saida[nome] = itens
+        time.sleep(1)
+    return saida
+
+
+# ---------- Wikipédia ----------
+
+IGNORAR_WIKI = ("Especial:", "Special:", "Wikipédia:", "Ajuda:", "Portal:", "Ficheiro:",
+                "Arquivo:", "Categoria:", "Predefinição:", "Usuário:", "Utilizador:")
+
+
+def wikipedia():
+    for dias in (1, 2, 3):
+        d = AGORA - timedelta(days=dias)
+        url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/top/pt.wikipedia/"
+               f"all-access/{d:%Y/%m/%d}")
+        try:
+            dados = baixar_json(url)
+        except Exception:
+            continue
+        artigos = []
+        for a in dados["items"][0]["articles"]:
+            nome = a["article"]
+            if nome in ("Wikipédia:Página_principal", "-", "Main_Page") or nome.startswith(IGNORAR_WIKI):
+                continue
+            artigos.append({
+                "titulo": nome.replace("_", " "),
+                "views": a["views"],
+                "url": "https://pt.wikipedia.org/wiki/" + urllib.parse.quote(nome),
+            })
+            if len(artigos) >= 20:
+                break
+        return {"dia": f"{d:%Y-%m-%d}", "artigos": artigos}
+    raise RuntimeError("sem dados dos últimos 3 dias")
+
+
+# ---------- Apple Music e Apple Podcasts ----------
+
+def apple(caminho):
+    for host in ("rss.marketingtools.apple.com", "rss.applemarketingtools.com"):
+        try:
+            feed = baixar_json(f"https://{host}/api/v2/br/{caminho}")["feed"]
+            break
+        except Exception:
+            feed = None
+    if not feed:
+        raise RuntimeError("feed da Apple indisponível")
+    return [{
+        "nome": r["name"],
+        "artista": r.get("artistName", ""),
+        "url": r.get("url", ""),
+        "capa": r.get("artworkUrl100", "").replace("100x100", "200x200"),
+    } for r in feed.get("results", [])[:20]]
+
+
+# ---------- Netflix Top 10 ----------
+
+def netflix():
+    bruto = baixar("https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv", timeout=120)
+    linhas = [l for l in csv.DictReader(io.StringIO(bruto.decode("utf-8")), delimiter="\t")
+              if l.get("country_iso2") == "BR"]
+    if not linhas:
+        raise RuntimeError("sem linhas do Brasil")
+    semana = max(l["week"] for l in linhas)
+    saida = {"semana": semana, "filmes": [], "series": []}
+    for l in sorted((l for l in linhas if l["week"] == semana), key=lambda l: int(l["weekly_rank"])):
+        item = {
+            "posicao": int(l["weekly_rank"]),
+            "titulo": l["show_title"],
+            "temporada": l.get("season_title") or "",
+            "semanas": int(l.get("cumulative_weeks_in_top_10") or 0),
+        }
+        (saida["filmes"] if l["category"].lower().startswith("film") else saida["series"]).append(item)
+    return saida
+
+
+# ---------- Mercado Livre ----------
+
+def mercado_livre():
+    cid = os.environ.get("ML_CLIENT_ID", "").strip()
+    seg = os.environ.get("ML_CLIENT_SECRET", "").strip()
+    if not (cid and seg):
+        return None
+    corpo = urllib.parse.urlencode({"grant_type": "client_credentials",
+                                    "client_id": cid, "client_secret": seg}).encode()
+    token = baixar_json("https://api.mercadolibre.com/oauth/token", data=corpo,
+                        headers={"Content-Type": "application/x-www-form-urlencoded",
+                                 "Accept": "application/json"})["access_token"]
+    dados = baixar_json("https://api.mercadolibre.com/trends/MLB",
+                        headers={"Authorization": f"Bearer {token}"})
+    return [{"termo": d["keyword"], "url": d.get("url", "")} for d in dados[:30]]
+
+
+# ---------- Twitch ----------
+
+def twitch():
+    cid = os.environ.get("TWITCH_CLIENT_ID", "").strip()
+    seg = os.environ.get("TWITCH_CLIENT_SECRET", "").strip()
+    if not (cid and seg):
+        return None
+    corpo = urllib.parse.urlencode({"client_id": cid, "client_secret": seg,
+                                    "grant_type": "client_credentials"}).encode()
+    token = baixar_json("https://id.twitch.tv/oauth2/token", data=corpo)["access_token"]
+    cab = {"Client-Id": cid, "Authorization": f"Bearer {token}"}
+    lives = baixar_json("https://api.twitch.tv/helix/streams?language=pt&first=100", headers=cab)["data"]
+    jogos = {}
+    for s in lives:
+        j = s.get("game_name") or "Sem categoria"
+        jogos.setdefault(j, {"jogo": j, "espectadores": 0, "lives": 0})
+        jogos[j]["espectadores"] += s["viewer_count"]
+        jogos[j]["lives"] += 1
+    return {
+        "jogos": sorted(jogos.values(), key=lambda x: -x["espectadores"])[:12],
+        "lives": [{
+            "canal": s["user_name"], "login": s["user_login"], "titulo": s["title"],
+            "jogo": s.get("game_name", ""), "espectadores": s["viewer_count"],
+            "capa": s["thumbnail_url"].replace("{width}", "440").replace("{height}", "248"),
+        } for s in lives[:15]],
+    }
+
+
+# ---------- principal ----------
+
 def main():
     destino = os.path.join(os.path.dirname(__file__), "..", "data", "trends.json")
     try:
@@ -111,32 +295,55 @@ def main():
             anterior = json.load(f)
     except Exception:
         anterior = {}
+    fontes_ant = anterior.get("fontes", {})
+    erros = []
 
-    estados, erros = {}, []
+    # Google Trends por estado
+    estados = {}
     for uf in UFS:
         try:
             estados[uf] = tendencias(uf)
-        except Exception as e:  # mantém o último dado bom desse estado
+        except Exception as e:
             erros.append(f"{uf}: {e}")
             estados[uf] = anterior.get("estados", {}).get(uf, [])
         time.sleep(1.5)
 
-    try:
-        yt = youtube()
-    except Exception as e:
-        erros.append(f"YouTube: {e}")
-        yt = anterior.get("youtube")
+    # Demais fontes: (nome, função, de quantas em quantas horas buscar de novo)
+    plano = [
+        ("youtube", youtube, 0),
+        ("noticias", noticias, 0),
+        ("wikipedia", wikipedia, 3),
+        ("musica", lambda: apple("music/most-played/25/songs.json"), 3),
+        ("podcasts", lambda: apple("podcasts/top/25/podcasts.json"), 3),
+        ("netflix", netflix, 12),
+        ("mercadolivre", mercado_livre, 6),
+        ("twitch", twitch, 0),
+    ]
+    fontes = {}
+    for nome, func, intervalo in plano:
+        velho = fontes_ant.get(nome)
+        if velho and velho.get("dados") is not None and idade_horas(velho) < intervalo:
+            fontes[nome] = velho
+            continue
+        try:
+            dados = func()
+            fontes[nome] = {"em": AGORA.isoformat(timespec="seconds"), "dados": dados}
+        except Exception as e:
+            erros.append(f"{nome}: {e}")
+            fontes[nome] = velho or {"em": None, "dados": None}
 
     saida = {
-        "atualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "atualizado": AGORA.isoformat(timespec="seconds"),
         "nomes": UFS,
         "estados": estados,
-        "youtube": yt,
+        "youtube": fontes["youtube"]["dados"],  # mantido no topo por compatibilidade
+        "fontes": fontes,
         "erros": erros,
     }
     with open(destino, "w", encoding="utf-8") as f:
         json.dump(saida, f, ensure_ascii=False, indent=1)
-    print(f"OK: {sum(len(v) for v in estados.values())} tendências; erros: {erros}")
+    resumo = {k: (None if v["dados"] is None else "ok") for k, v in fontes.items()}
+    print(f"Tendências: {sum(len(v) for v in estados.values())} | fontes: {resumo} | erros: {erros}")
 
 
 if __name__ == "__main__":
