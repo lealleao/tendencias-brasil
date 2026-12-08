@@ -317,6 +317,37 @@ def twitch():
     }
 
 
+# ---------- Clima nas capitais (Open-Meteo, sem chave) ----------
+
+CAPITAIS = {
+    "AC": ("Rio Branco", -9.97, -67.81), "AL": ("Maceió", -9.67, -35.74), "AP": ("Macapá", 0.03, -51.07),
+    "AM": ("Manaus", -3.12, -60.02), "BA": ("Salvador", -12.97, -38.50), "CE": ("Fortaleza", -3.73, -38.53),
+    "DF": ("Brasília", -15.79, -47.88), "ES": ("Vitória", -20.32, -40.34), "GO": ("Goiânia", -16.69, -49.26),
+    "MA": ("São Luís", -2.53, -44.30), "MT": ("Cuiabá", -15.60, -56.10), "MS": ("Campo Grande", -20.47, -54.62),
+    "MG": ("Belo Horizonte", -19.92, -43.94), "PA": ("Belém", -1.46, -48.49), "PB": ("João Pessoa", -7.12, -34.86),
+    "PR": ("Curitiba", -25.43, -49.27), "PE": ("Recife", -8.05, -34.88), "PI": ("Teresina", -5.09, -42.80),
+    "RJ": ("Rio de Janeiro", -22.91, -43.17), "RN": ("Natal", -5.79, -35.21), "RS": ("Porto Alegre", -30.03, -51.23),
+    "RO": ("Porto Velho", -8.76, -63.90), "RR": ("Boa Vista", 2.82, -60.67), "SC": ("Florianópolis", -27.60, -48.55),
+    "SP": ("São Paulo", -23.55, -46.63), "SE": ("Aracaju", -10.91, -37.07), "TO": ("Palmas", -10.18, -48.33),
+}
+
+
+def clima():
+    ufs = list(CAPITAIS)
+    q = urllib.parse.urlencode({
+        "latitude": ",".join(str(CAPITAIS[u][1]) for u in ufs),
+        "longitude": ",".join(str(CAPITAIS[u][2]) for u in ufs),
+        "current": "temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code,is_day",
+        "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max",
+        "timezone": "auto", "forecast_days": 3,
+    })
+    dados = baixar_json(f"https://api.open-meteo.com/v1/forecast?{q}")
+    if isinstance(dados, dict):
+        dados = [dados]
+    return {uf: {"cidade": CAPITAIS[uf][0], "atual": d.get("current"), "diario": d.get("daily")}
+            for uf, d in zip(ufs, dados)}
+
+
 # ---------- principal ----------
 
 def main():
@@ -349,6 +380,7 @@ def main():
         ("netflix", netflix, 12),
         ("mercadolivre", mercado_livre, 6),
         ("twitch", twitch, 0),
+        ("clima", clima, 0),
     ]
     fontes = {}
     for nome, func, intervalo in plano:

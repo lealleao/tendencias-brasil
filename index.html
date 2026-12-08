@@ -72,7 +72,7 @@ button{font:inherit;color:inherit}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 </style>
 <nav class="menu" aria-label="Seções"><div class="scroll">
-  <a href="#estados">Estados</a><a href="#varios">Vários estados</a><a href="#manchetes">Manchetes</a><a href="#wikipedia">Wikipédia</a><a href="#youtube">YouTube</a><a href="#musica">Música</a><a href="#netflix">Netflix</a><a href="#mercadolivre">Mercado Livre</a><a href="#twitch">Twitch</a>
+  <a href="#estados">Estados</a><a href="#varios">Vários estados</a><a href="#manchetes">Manchetes</a><a href="#wikipedia">Wikipédia</a><a href="#youtube">YouTube</a><a href="#musica">Música</a><a href="#netflix">Netflix</a><a href="#mercadolivre">Mercado Livre</a><a href="#clima">Clima</a><a href="#twitch">Twitch</a>
 </div></nav>
 
 <style>
@@ -85,6 +85,21 @@ html{scroll-padding-top:70px;scroll-behavior:smooth}
 .hx:hover{transform:scale(1.1);filter:brightness(1.2);z-index:2}
 .hx.vazio{color:rgba(255,255,255,.35)}
 .hx[aria-pressed=true]{background:#fff!important;color:#14061f;transform:scale(1.12);z-index:3}
+.modo{display:inline-flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:3px;gap:2px}
+.modo button{min-height:38px;padding:0 14px;border:0;border-radius:999px;background:transparent;cursor:pointer;font-weight:600;font-size:14px;color:var(--mute)}
+.modo button[aria-pressed=true]{background:var(--cya);color:#14061f}
+.leg i.frio{background:linear-gradient(90deg,#3b6cff,#22e1ff,#c6ff3d,#ff9a1f,#ff2e88)}
+.tempo{margin-top:14px}
+.tempo:empty{display:none}
+.tc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 18px;border-radius:20px;background:linear-gradient(135deg,rgba(34,225,255,.16),rgba(59,108,255,.14));border:1px solid rgba(34,225,255,.35)}
+.tc svg{width:58px;height:58px}
+.tc .g{font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(34px,5vw,44px);line-height:1;white-space:nowrap}
+.tc .c b{display:block;font-size:17px}
+.tc .d{grid-column:1/4;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute)}
+.tc .p{grid-column:1/4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.tc .p div{padding:8px;border-radius:12px;background:rgba(255,255,255,.06);text-align:center;font-size:13px}
+.tc .p svg{width:28px;height:28px;display:block;margin:2px auto}
+.tc .p b{white-space:nowrap}
 .leg{display:flex;align-items:center;gap:10px;margin-top:18px}
 .leg i{display:block;width:120px;height:10px;border-radius:5px;background:linear-gradient(90deg,#2a1445,var(--mag),var(--tan),var(--lim))}
 .lista h2{font-size:clamp(24px,3.4vw,34px);font-weight:700}
@@ -105,13 +120,14 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 </style>
 <section class="band main" id="estados">
   <div>
-    <div class="chips"><button class="br" id="btnBR" aria-pressed="false">Brasil inteiro</button></div>
+    <div class="chips"><button class="br" id="btnBR" aria-pressed="false">Brasil inteiro</button><span class="modo" role="group" aria-label="Cor do mapa"><button id="mBusca" aria-pressed="true">Buscas</button><button id="mTemp" aria-pressed="false">Temperatura</button></span></div>
     <div class="hex" id="map" role="group" aria-label="Escolha um estado"></div>
-    <div class="leg mute"><span>frio</span><i></i><span>pegando fogo</span></div>
+    <div class="leg mute" id="leg"><span>frio</span><i></i><span>pegando fogo</span></div>
   </div>
   <div class="lista">
     <h2 id="titulo">—</h2>
     <div class="mute" id="resumo"></div>
+    <div class="tempo" id="tempo"></div>
     <input class="busca" id="filtro" type="search" placeholder="Filtrar termos…" aria-label="Filtrar termos">
     <ol class="tr" id="lista"></ol>
   </div>
@@ -234,6 +250,24 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 </section>
 
 <style>
+.cap{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
+.cap button{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:2px 10px;align-items:center;text-align:left;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line);cursor:pointer;min-height:64px}
+.cap button:hover{border-color:var(--cya)}
+.cap svg{width:40px;height:40px;grid-row:1/3}
+.cap b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cap .t{grid-row:1/3;grid-column:3;font-family:Unbounded,sans-serif;font-weight:700;font-size:20px;white-space:nowrap}
+.cap small{color:var(--mute);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.extremos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.extremos span{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px}
+</style>
+<section class="band sec" id="clima">
+  <h2>Clima nas capitais</h2>
+  <p class="mute" id="climaSub">Tempo agora nas 27 capitais. Toque numa capital para ver o estado.</p>
+  <div class="extremos" id="extremos"></div>
+  <div class="cap" id="cap"></div>
+</section>
+
+<style>
 .tw{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start}
 .jg{list-style:none;margin:0;padding:0}
 .jg li{padding:8px 0;border-bottom:1px solid var(--line)}
@@ -250,7 +284,7 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 </section>
 
 <footer class="band mute" style="border-top:1px solid var(--line)">
-  Fontes: Google Trends (“Em alta agora”, por estado), YouTube, Google Notícias, Wikipédia, Apple Music, Apple Podcasts, Netflix Top 10, Mercado Livre e Twitch. O volume é aproximado (ex.: 2000+ buscas). Os dados se atualizam a cada hora, e a página recarrega sozinha a cada 10 minutos.
+  Fontes: Google Trends (“Em alta agora”, por estado), YouTube, Google Notícias, Wikipédia, Apple Music, Apple Podcasts, Netflix Top 10, Mercado Livre, Twitch e Open-Meteo (clima). O volume é aproximado (ex.: 2000+ buscas). Os dados se atualizam a cada hora, e a página recarrega sozinha a cada 10 minutos.
 </footer>
 
 <script>
@@ -289,15 +323,18 @@ function topo(){
 }
 
 function mapa(){
-  const ufs=Object.keys(LAYOUT),max=Math.max(1,...ufs.map(soma));
+  const ufs=Object.keys(LAYOUT),max=Math.max(1,...ufs.map(soma)),temp=modo==='temp'&&CLIMA;
   const ord=ufs.slice().sort((a,b)=>LAYOUT[a][1]-LAYOUT[b][1]||LAYOUT[a][0]-LAYOUT[b][0]);
   $('map').innerHTML=ord.map(uf=>{
-    const[c,r]=LAYOUT[uf],v=soma(uf),p=Math.sqrt(v/max);
-    const bg=v?calor(.15+.85*p):'',glow=v?`;box-shadow:0 0 24px ${calor(p)}`:'';
-    const escuro=v&&p>.75;
-    return`<button class="hx${v?'':' vazio'}" data-uf="${uf}" aria-pressed="${uf===sel}" title="${esc(D.nomes[uf])}: ${num(v)}+ buscas" style="grid-column-start:${2*c+(r%2)+1};grid-row:${r+1};${bg?`background:${bg};`:''}${escuro?'color:#14061f':''}${glow}">${uf}</button>`;
+    const[c,r]=LAYOUT[uf],v=soma(uf),p=Math.sqrt(v/max),t=CLIMA?.[uf]?.atual?.temperature_2m;
+    let bg='',glow='',escuro=false,txt=uf,tit=`${D.nomes[uf]}: ${num(v)}+ buscas`;
+    if(temp&&t!=null){bg=corTemp(t);glow=`;box-shadow:0 0 22px ${bg}`;escuro=t>=19&&t<=31;txt=`${uf}<br>${Math.round(t)}°`;tit=`${CAP[uf][0]}: ${deg(t)}`}
+    else if(!temp&&v){bg=calor(.15+.85*p);glow=`;box-shadow:0 0 24px ${calor(p)}`;escuro=p>.75}
+    return`<button class="hx${(temp?t!=null:v)?'':' vazio'}" data-uf="${uf}" aria-pressed="${uf===sel}" title="${esc(tit)}" style="grid-column-start:${2*c+(r%2)+1};grid-row:${r+1};line-height:1.1;text-align:center;${bg?`background:${bg};`:''}${escuro?'color:#14061f':''}${glow}">${txt}</button>`;
   }).join('');
   $('btnBR').setAttribute('aria-pressed',sel==='BR');
+  $('mBusca').setAttribute('aria-pressed',!temp);$('mTemp').setAttribute('aria-pressed',!!temp);
+  $('leg').innerHTML=temp?'<span>12°</span><i class="frio"></i><span>36°+</span>':'<span>frio</span><i></i><span>pegando fogo</span>';
 }
 
 function lista(){
@@ -394,16 +431,78 @@ function tw(){
 
 function fontes(){manchetes();wiki();apLista('musicas',F('musica'),'As músicas chegam na próxima atualização.');apLista('pods',F('podcasts'),'Os podcasts chegam na próxima atualização.');netflix();ml();tw()}
 
+const CAP={AC:['Rio Branco',-9.97,-67.81],AL:['Maceió',-9.67,-35.74],AP:['Macapá',0.03,-51.07],AM:['Manaus',-3.12,-60.02],BA:['Salvador',-12.97,-38.50],CE:['Fortaleza',-3.73,-38.53],DF:['Brasília',-15.79,-47.88],ES:['Vitória',-20.32,-40.34],GO:['Goiânia',-16.69,-49.26],MA:['São Luís',-2.53,-44.30],MT:['Cuiabá',-15.60,-56.10],MS:['Campo Grande',-20.47,-54.62],MG:['Belo Horizonte',-19.92,-43.94],PA:['Belém',-1.46,-48.49],PB:['João Pessoa',-7.12,-34.86],PR:['Curitiba',-25.43,-49.27],PE:['Recife',-8.05,-34.88],PI:['Teresina',-5.09,-42.80],RJ:['Rio de Janeiro',-22.91,-43.17],RN:['Natal',-5.79,-35.21],RS:['Porto Alegre',-30.03,-51.23],RO:['Porto Velho',-8.76,-63.90],RR:['Boa Vista',2.82,-60.67],SC:['Florianópolis',-27.60,-48.55],SP:['São Paulo',-23.55,-46.63],SE:['Aracaju',-10.91,-37.07],TO:['Palmas',-10.18,-48.33]};
+let CLIMA=null,modo='busca';
+try{modo=localStorage.getItem('modo')||modo}catch(e){}
+
+function wmo(c){
+  if(c===0)return['Céu limpo','sol'];if(c===1)return['Quase limpo','sol'];if(c===2)return['Parcialmente nublado','solnuvem'];if(c===3)return['Nublado','nuvem'];
+  if(c===45||c===48)return['Neblina','neblina'];if(c>=51&&c<=57)return['Garoa','chuva'];
+  if(c===61||c===80)return['Chuva fraca','chuva'];if(c===63||c===81)return['Chuva','chuva'];if(c===65||c===82||c===66||c===67)return['Chuva forte','chuva'];
+  if(c>=71&&c<=77||c===85||c===86)return['Neve','neve'];if(c>=95)return['Trovoadas','raio'];return['—','nuvem'];
+}
+function icone(tipo,dia=true){
+  const sol=`<circle cx="24" cy="24" r="9" fill="#ffc83d"/><g stroke="#ffc83d" stroke-width="3" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>{const r=a*Math.PI/180;return`<line x1="${24+14*Math.cos(r)}" y1="${24+14*Math.sin(r)}" x2="${24+19*Math.cos(r)}" y2="${24+19*Math.sin(r)}"/>`}).join('')}</g>`;
+  const lua=`<path d="M30 10a13 13 0 1 0 8 22a11 11 0 0 1-8-22z" fill="#e8dcff"/>`;
+  const nuvem=(y=0,cor='#e9e4f5')=>`<path d="M14 ${36+y}h22a8 8 0 0 0 0-16a11 11 0 0 0-21-2a7 7 0 0 0-1 18z" fill="${cor}"/>`;
+  const gotas=`<g stroke="#22e1ff" stroke-width="3" stroke-linecap="round"><line x1="17" y1="40" x2="15" y2="45"/><line x1="25" y1="40" x2="23" y2="45"/><line x1="33" y1="40" x2="31" y2="45"/></g>`;
+  const astro=dia?sol:lua;
+  const m={sol:astro,solnuvem:`<g transform="translate(-6,-6) scale(.85)">${astro}</g>`+nuvem(2),nuvem:nuvem(0,'#cfc6e3'),chuva:nuvem(-4,'#b9b0d4')+gotas,
+    raio:nuvem(-4,'#a49ac4')+`<path d="M25 33l-6 9h6l-3 7l9-11h-6l3-5z" fill="#ffc83d"/>`,neblina:`<g stroke="#cfc6e3" stroke-width="3" stroke-linecap="round"><line x1="9" y1="18" x2="39" y2="18"/><line x1="6" y1="26" x2="42" y2="26"/><line x1="9" y1="34" x2="39" y2="34"/></g>`,
+    neve:nuvem(-4)+`<g fill="#fff"><circle cx="17" cy="43" r="2"/><circle cx="25" cy="45" r="2"/><circle cx="33" cy="43" r="2"/></g>`};
+  return`<svg viewBox="0 0 48 48" aria-hidden="true">${m[tipo]||m.nuvem}</svg>`;
+}
+const corTemp=t=>{const p=Math.max(0,Math.min(1,(t-12)/24));const st=[[59,108,255],[34,225,255],[198,255,61],[255,154,31],[255,46,136]];const x=p*(st.length-1),i=Math.min(st.length-2,Math.floor(x)),f=x-i;return`rgb(${st[i].map((v,k)=>Math.round(v+(st[i+1][k]-v)*f)).join(',')})`};
+const DIAS=['dom','seg','ter','qua','qui','sex','sáb'];
+const deg=v=>v==null?'—':`${Math.round(v)}°`;
+
+async function carregarClima(){
+  const u=Object.keys(CAP);
+  const q=new URLSearchParams({latitude:u.map(k=>CAP[k][1]).join(','),longitude:u.map(k=>CAP[k][2]).join(','),current:'temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code,is_day',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',timezone:'auto',forecast_days:'3'});
+  try{
+    const r=await fetch('https://api.open-meteo.com/v1/forecast?'+q);if(!r.ok)throw 0;
+    let d=await r.json();if(!Array.isArray(d))d=[d];
+    CLIMA={};u.forEach((k,i)=>CLIMA[k]={cidade:CAP[k][0],atual:d[i]?.current,diario:d[i]?.daily});
+  }catch(e){CLIMA=F('clima')}
+  if(D){tempo();capitais();mapa()}
+}
+
+function tempo(){
+  const uf=sel==='BR'?'DF':sel,c=CLIMA?.[uf];
+  if(!c?.atual){$('tempo').innerHTML='';return}
+  const a=c.atual,[txt,tipo]=wmo(a.weather_code),dd=c.diario||{};
+  const prox=(dd.time||[]).slice(0,3).map((t,i)=>{const[tx,tp]=wmo(dd.weather_code[i]);const dt=new Date(t+'T12:00');
+    return`<div title="${tx}">${i===0?'hoje':DIAS[dt.getDay()]}${icone(tp)}<b>${deg(dd.temperature_2m_max[i])}</b> <span class="mute">${deg(dd.temperature_2m_min[i])}</span>${dd.precipitation_probability_max?.[i]!=null?`<span class="mute" style="display:block">chuva ${dd.precipitation_probability_max[i]}%</span>`:''}</div>`}).join('');
+  $('tempo').innerHTML=`<div class="tc">${icone(tipo,a.is_day!==0)}<div class="c"><b>${esc(c.cidade)}${sel==='BR'?' (capital federal)':''}</b><span class="mute">${txt}</span></div><div class="g">${deg(a.temperature_2m)}</div>
+    <div class="d"><span>Sensação ${deg(a.apparent_temperature)}</span><span>Umidade ${a.relative_humidity_2m??'—'}%</span><span>Vento ${a.wind_speed_10m!=null?Math.round(a.wind_speed_10m):'—'} km/h</span></div><div class="p">${prox}</div></div>`;
+}
+
+function capitais(){
+  if(!CLIMA){$('cap').innerHTML=falta('O clima não carregou agora. Tente recarregar a página.');return}
+  const u=Object.keys(CAP).filter(k=>CLIMA[k]?.atual).sort((a,b)=>CAP[a][0].localeCompare(CAP[b][0],'pt'));
+  if(!u.length){$('cap').innerHTML=falta('O clima não carregou agora.');return}
+  const quente=u.reduce((a,b)=>CLIMA[b].atual.temperature_2m>CLIMA[a].atual.temperature_2m?b:a),frio=u.reduce((a,b)=>CLIMA[b].atual.temperature_2m<CLIMA[a].atual.temperature_2m?b:a);
+  const chuva=u.filter(k=>{const c=CLIMA[k].atual.weather_code;return c>=51&&c<=99});
+  $('extremos').innerHTML=`<span>Mais quente: <b>${esc(CAP[quente][0])}</b> ${deg(CLIMA[quente].atual.temperature_2m)}</span><span>Mais fria: <b>${esc(CAP[frio][0])}</b> ${deg(CLIMA[frio].atual.temperature_2m)}</span><span>Chovendo agora: <b>${chuva.length}</b> ${chuva.length===1?'capital':'capitais'}</span>`;
+  $('cap').innerHTML=u.map(k=>{const a=CLIMA[k].atual,dd=CLIMA[k].diario||{},[txt,tipo]=wmo(a.weather_code);
+    return`<button data-uf="${k}" title="${esc(CAP[k][0])}: ${txt}">${icone(tipo,a.is_day!==0)}<b>${esc(CAP[k][0])}</b><span class="t" style="color:${corTemp(a.temperature_2m)}">${deg(a.temperature_2m)}</span><small>${k} · ${txt} · ${deg(dd.temperature_2m_max?.[0])}/${deg(dd.temperature_2m_min?.[0])}</small></button>`}).join('');
+}
+
+function trocarModo(m){modo=m;try{localStorage.setItem('modo',m)}catch(e){}mapa()}
+
 function tudo(){
   if(!sel||!D.estados[sel])sel=(D.estados.BR||[]).length?'BR':(Object.keys(LAYOUT).find(u=>(D.estados[u]||[]).length)||'BR');
-  topo();mapa();lista();multi();yt();fontes();
+  if(!CLIMA&&F('clima'))CLIMA=F('clima');topo();mapa();lista();multi();yt();fontes();tempo();capitais();
   $('stamp').textContent=`ao vivo · atualizado ${atras(D.atualizado)}`;
   $('aviso').textContent=D.amostra?'Dados iniciais parciais. Os demais estados aparecem após a primeira atualização automática.':(D.erros?.length?`Alguns estados não atualizaram na última rodada: ${D.erros.map(e=>e.split(':')[0]).join(', ')}.`:'');
 }
 
-function escolher(uf){sel=uf;try{localStorage.setItem('uf',uf)}catch(e){}mapa();lista()}
+function escolher(uf){sel=uf;try{localStorage.setItem('uf',uf)}catch(e){}mapa();lista();tempo()}
 $('map').addEventListener('click',e=>{const b=e.target.closest('.hx');if(b)escolher(b.dataset.uf)});
 $('btnBR').addEventListener('click',()=>escolher('BR'));
+$('mBusca').addEventListener('click',()=>trocarModo('busca'));
+$('mTemp').addEventListener('click',()=>trocarModo('temp'));
+$('cap').addEventListener('click',e=>{const b=e.target.closest('button[data-uf]');if(!b)return;escolher(b.dataset.uf);document.getElementById('estados').scrollIntoView({behavior:'smooth'})});
 $('filtro').addEventListener('input',lista);
 $('mlTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;mlAba=b.dataset.t;ml()});
 $('newsTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;tema=b.dataset.t;try{localStorage.setItem('tema',tema)}catch(x){}manchetes()});
@@ -417,7 +516,7 @@ async function carregar(){
     D=await r.json();tudo();
   }catch(e){$('stamp').textContent='não foi possível carregar os dados'}
 }
-carregar();setInterval(carregar,10*60*1000);
+carregar().then(carregarClima);setInterval(()=>carregar().then(carregarClima),10*60*1000);
 }
 </script>
 </body>
