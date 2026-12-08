@@ -2,7 +2,7 @@ name: Atualizar tendências
 
 on:
   schedule:
-    - cron: "17 * * * *"   # a cada hora (horário UTC)
+    - cron: "23 * * * *"   # a cada hora, no minuto 23
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
