@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T00:44:37+00:00",
+ "atualizado": "2026-12-08T01:07:57+00:00",
  "nomes": {
   "BR": "Brasil",
   "AC": "Acre",
@@ -33,16 +33,80 @@
  "estados": {
   "BR": [
    {
+    "termo": "miami heat",
+    "trafego": "500+",
+    "volume": 500,
+    "quando": "2026-12-08T00:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Heat rule Antetokounmpo out vs. Pacers with toe soreness",
+      "fonte": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+     },
+     {
+      "titulo": "Injury Notes: Giannis, Curry, Grizzlies, Barrett, Giddey",
+      "fonte": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html"
+     },
+     {
+      "titulo": "GAME THREAD: Miami Heat (14-7) seek fifth straight win, visit Indiana Pacers (8-14) without Giannis Antetokounmpo",
+      "fonte": "Hot Hot Hoops",
+      "url": "https://hothothoops.com/2026/12/07/game-thread-miami-heat-14-7-seek-fifth-straight-win-visit-indiana-pacers-8-14-without-giannis-antetokounmpo/"
+     }
+    ]
+   },
+   {
+    "termo": "lotomania 3008",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-08T00:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Prêmio acumulado da Lotomania é de R$ 1,1 milhão; veja números sorteados",
+      "fonte": "UOL Notícias",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/07/lotomania-concurso-3008-sorteio-07-de-dezembro.htm"
+     },
+     {
+      "titulo": "Lotomania: confira o resultado do concurso 3008 sorteado nesta segunda-feira (7)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3008-sorteado-nesta-segunda-feira-7/"
+     },
+     {
+      "titulo": "Lotomania 3007 acumula e próximo prêmio chega a R$ 1,1 milhão",
+      "fonte": "ISTOÉ DINHEIRO",
+      "url": "https://istoedinheiro.com.br/lotomania-3007-resultado-premio-milhao"
+     }
+    ]
+   },
+   {
+    "termo": "superliga masculina",
+    "trafego": "500+",
+    "volume": 500,
+    "quando": "2026-12-08T00:30:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Praia Clube bate Cruzeiro no tie-break e vence segunda seguida na Superliga Masculina",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/07/praia-clube-bate-cruzeiro-no-tie-break-e-vence-segunda-seguida-na-superliga-masculina.ghtml"
+     },
+     {
+      "titulo": "Fora de casa, Praia Clube vence o Cruzeiro na Superliga masculina",
+      "fonte": "LANCE!",
+      "url": "https://www.lance.com.br/volei/ao-vivo-acompanhe-cruzeiro-x-praia-clube-pela-superliga-masculina.html"
+     },
+     {
+      "titulo": "Recuperado, Wallace reforça o Sada Cruzeiro no clássico contra o Praia Clube",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/sports/volei/2026/12/7/recuperado-wallace-reforca-o-sada-cruzeiro-no-classico-contra-o-praia-clube"
+     }
+    ]
+   },
+   {
     "termo": "meteorologia",
     "trafego": "5000+",
     "volume": 5000,
     "quando": "2026-12-08T00:20:00+00:00",
     "noticias": [
-     {
-      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
-     },
      {
       "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
       "fonte": "Defesa Civil do Rio Grande do Sul",
@@ -52,13 +116,18 @@
       "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
       "fonte": "G1",
       "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+     },
+     {
+      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
+      "fonte": "GZH",
+      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
      }
     ]
    },
    {
     "termo": "seahawks x cowboys",
-    "trafego": "200+",
-    "volume": 200,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-08T00:20:00+00:00",
     "noticias": [
      {
@@ -103,8 +172,8 @@
    },
    {
     "termo": "bulls x nets",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-08T00:10:00+00:00",
     "noticias": [
      {
@@ -126,19 +195,19 @@
    },
    {
     "termo": "quina 7180",
-    "trafego": "200+",
-    "volume": 200,
+    "trafego": "500+",
+    "volume": 500,
     "quando": "2026-12-08T00:10:00+00:00",
     "noticias": [
      {
-      "titulo": "Quina: Prêmio acumulado é de R$ 5,2 milhões; veja números sorteados",
-      "fonte": "UOL Notícias",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/07/quina-concurso-7180-sorteio-07-de-dezembro.htm"
+      "titulo": "Quina hoje, concurso 7180: confira o resultado sorteado nesta segunda (7)",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7180-confira-o-resultado-sorteado-nesta-segunda-7/"
      },
      {
-      "titulo": "Resultado da Quina 7180 ao vivo: confira as dezenas sorteadas nesta segunda-feira (7)",
+      "titulo": "Resultado da Quina 7179: acumulou? veja rateio e próximo prêmio",
       "fonte": "Estadão",
-      "url": "https://www.estadao.com.br/einvestidor/loterias/resultado-da-quina-7180-ao-vivo-confira-as-dezenas-sorteadas-nesta-segunda-feira-7/"
+      "url": "https://www.estadao.com.br/einvestidor/loterias/resultado-da-quina-7179-acumulou-veja-rateio-e-proximo-premio/"
      },
      {
       "titulo": "Resultado da Quina: confira os números sorteados no concurso 7179",
@@ -171,32 +240,9 @@
     ]
    },
    {
-    "termo": "cindy crawford",
-    "trafego": "100+",
-    "volume": 100,
-    "quando": "2026-12-08T00:10:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Cindy Crawford Shares Her ‘Brutal’ Grief 2 Months After Son Presley’s Death, Pleads Not to Be Asked ‘How I’m Doing’",
-      "fonte": "People.com",
-      "url": "https://people.com/cindy-crawford-brutal-grief-following-son-presley-death-12134713"
-     },
-     {
-      "titulo": "\"I feel devastated\" – Cindy Crawford spoke about how she is coping with the death of her 27-year-old son",
-      "fonte": "Українські Національні Новини (УНН)",
-      "url": "https://unn.ua/en/news/i-feel-devastated-cindy-crawford-spoke-about-how-she-is-coping-with-the-death-of-her-27-year-old-son"
-     },
-     {
-      "titulo": "Cindy Crawford Would Like Some Space to Grieve",
-      "fonte": "The Cut",
-      "url": "https://www.thecut.com/article/cindy-crawford-would-like-space-to-grieve-presley-gerber.html"
-     }
-    ]
-   },
-   {
     "termo": "3095 mega sena resultado",
-    "trafego": "5000+",
-    "volume": 5000,
+    "trafego": "2000+",
+    "volume": 2000,
     "quando": "2026-12-08T00:10:00+00:00",
     "noticias": [
      {
@@ -213,52 +259,6 @@
       "titulo": "Mega-Sena 3095: aposta de Brejo Santo ganha R$ 128,2 milhões",
       "fonte": "ISTOÉ DINHEIRO",
       "url": "https://istoedinheiro.com.br/mega-sena-3095-resultado-06-12-2026"
-     }
-    ]
-   },
-   {
-    "termo": "delcy rodríguez",
-    "trafego": "100+",
-    "volume": 100,
-    "quando": "2026-12-08T00:10:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Delcy diz que captura de Nicolás Maduro foi \"importante\" para a Venezuela",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/mundo/delcy-diz-que-captura-de-nicolas-maduro-foi-importante-para-a-venezuela"
-     },
-     {
-      "titulo": "Captura de Maduro foi 'marco importante' e economia é prioridade, diz Delcy",
-      "fonte": "UOL Notícias",
-      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/captura-de-maduro-foi-marco-e-economia-vem-primeiro-diz-delcy.ghtm"
-     },
-     {
-      "titulo": "Delcy classifica captura de Maduro como \"início de uma transformação\"",
-      "fonte": "Crusoé",
-      "url": "https://crusoe.com.br/diario/delcy-classifica-captura-de-maduro-como-inicio-de-uma-transformacao/"
-     }
-    ]
-   },
-   {
-    "termo": "sada cruzeiro",
-    "trafego": "200+",
-    "volume": 200,
-    "quando": "2026-12-08T00:10:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Cruzeiro x Praia Clube pela Superliga Masculina: onde assistir ao vivo, horário e mais",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/07/cruzeiro-x-praia-clube-pela-superliga-masculina-onde-assistir-ao-vivo-horario-e-mais.ghtml"
-     },
-     {
-      "titulo": "Recuperado, Wallace reforça o Sada Cruzeiro no clássico contra o Praia Clube",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/sports/volei/2026/12/7/recuperado-wallace-reforca-o-sada-cruzeiro-no-classico-contra-o-praia-clube"
-     },
-     {
-      "titulo": "Fora de casa, Praia Clube vence o Cruzeiro na Superliga masculina",
-      "fonte": "LANCE!",
-      "url": "https://www.lance.com.br/volei/ao-vivo-acompanhe-cruzeiro-x-praia-clube-pela-superliga-masculina.html"
      }
     ]
    }
@@ -290,8 +290,8 @@
    },
    {
     "termo": "2027",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
@@ -318,19 +318,19 @@
     "quando": "2026-12-07T15:20:00+00:00",
     "noticias": [
      {
-      "titulo": "Brasil x Itália pelo Mundial Sub-17: onde assistir ao vivo, horário e escalações",
+      "titulo": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os lances",
       "fonte": "ge",
-      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/brasil-x-italia-pelo-mundial-sub-17-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"
-     },
-     {
-      "titulo": "Brasil para em paredão nos pênaltis e cai para Itália na Copa sub-17",
-      "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/brasil-x-italia-como-foi-o-jogo-quartas-de-final-copa-sub-17.ghtm"
+      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/goleiro-do-flamengo-pega-tres-penaltis-mas-brasil-e-eliminado-no-mundial-sub-17-veja-os-lances.ghtml"
      },
      {
       "titulo": "Patetuci lamenta eliminação na Copa do Mundo Sub-17, mas destaca campanha e enaltece geração",
       "fonte": "CBF",
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
+     },
+     {
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -420,9 +420,9 @@
       "url": "https://novo2026.portaldoholanda.com.br/belo-horizonte/clima-para-amanha-em-belo-horizonte-pancadas-fortes-voltam-a-castigar-a-tarde"
      },
      {
-      "titulo": "Como fica o tempo em BH no início da semana? Defesa Civil faz alerta",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/cidades/2026/12/6/como-fica-o-tempo-em-bh-no-inicio-da-semana-defesa-civil-faz-alerta"
+      "titulo": "Chove extremamente forte no Barreiro e região tem alerta; veja previsão do tempo",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/chove-extremamente-forte-no-barreiro-e-regiao-tem-alerta-veja-previsao-do-tempo/"
      }
     ]
    },
@@ -438,14 +438,14 @@
       "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/renuncia-de-governador-de-alagoas-esta-nas-maos-de-nunes-marques-no-stf.ghtml"
      },
      {
-      "titulo": "Josias de Souza: Síndrome da sinecura infecta os tribunais de contas dos estados",
-      "fonte": "UOL Notícias",
-      "url": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/07/sindrome-da-sinecura-infecta-os-tribunais-de-contas-dos-estados.htm"
+      "titulo": "Governador de Alagoas ganha vaga no Tribunal de Contas em tramitação a jato após renúncia",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml"
      },
      {
-      "titulo": "Em sessão relâmpago, Assembleia Legislativa de Alagoas aprova Paulo Dantas para o TCE",
-      "fonte": "CartaCapital",
-      "url": "https://www.cartacapital.com.br/politica/em-sessao-relampago-assembleia-legislativa-de-alagoas-aprova-paulo-dantas-para-o-tce/"
+      "titulo": "JHC critica renúncia de Dantas: \"Manobra para permanecer no poder\"",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/jhc-critica-renuncia-de-dantas-manobra-para-permanecer-no-poder/"
      }
     ]
    },
@@ -456,19 +456,19 @@
     "quando": "2026-12-07T01:50:00+00:00",
     "noticias": [
      {
-      "titulo": "A Boca no le entró ni la de Valencia y chau 2026",
-      "fonte": "Página|12",
-      "url": "https://www.pagina12.com.ar/2026/12/07/a-boca-no-le-entro-ni-la-de-valencia-y-chau-2026-2/"
+      "titulo": "Rosario Central elimina Boca Juniors com gol de Di María e fará final do Clausura com o River",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/07/rosario-central-elimina-boca-juniors-com-gol-de-di-maria-e-fara-final-do-clausura-com-o-river.ghtml"
      },
      {
-      "titulo": "La chicana de Rosario Central contra Boca y Leo Flores: \"Si llegan, ja\"",
-      "fonte": "TyC Sports",
-      "url": "https://www.tycsports.com/boca-juniors/la-chicana-de-rosario-central-contra-boca-y-leo-flores-id774424.html"
+      "titulo": "Rosario Central x Boca Juniors – Análise, Onde Assistir, Horário e Escalações 06-12",
+      "fonte": "OneFootball",
+      "url": "https://onefootball.com/pt-br/apostas/palpites/rosario-central-vs-boca-juniors-06-12-2026"
      },
      {
-      "titulo": "Ángel Di María, picante tras eliminar a Boca: el dardo a ESPN, el fastidio porque todos hablaban de una final superclásica y una frase tremenda sobre Ángel Correa",
-      "fonte": "Clarin.com",
-      "url": "https://www.clarin.com/deportes/angel-di-maria-picante-eliminar-boca-dardo-espn-fastidio-hablaban-final-superclasica-frase-tremenda-angel-correa_0_2lnMYNSYd8.html"
+      "titulo": "Boca perde e tem 'conto de fadas' encerrado pelo Rosario, que vai a final na Argentina",
+      "fonte": "Rádio Itatiaia",
+      "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/futebol-argentino/boca-perde-e-tem-conto-de-fadas-encerrado-pelo-rosario-que-vai-a-final-na-argentina/"
      }
     ]
    }
@@ -476,8 +476,8 @@
   "AP": [
    {
     "termo": "clima para amanhã",
-    "trafego": "1000+",
-    "volume": 1000,
+    "trafego": "2000+",
+    "volume": 2000,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
@@ -501,8 +501,8 @@
   "AM": [
    {
     "termo": "benefício",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
@@ -649,9 +649,9 @@
       "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/07/ranking-de-premiacoes-palmeiras-supera-r-350-milhoes-e-soma-mais-que-o-dobro-do-valor-do-flamengo.ghtml"
      },
      {
-      "titulo": "Argentinos reagem ao prêmio milionário da Copa do Brasil: '56 vezes menos'",
+      "titulo": "Premiações do Palmeiras em 2026 pagam reforços e dinheiro ainda sobra",
       "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/argentinos-reagem-premio-milionario-copa-do-brasil.ghtm"
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/premiacoes-do-palmeiras-em-2026-paga-reforcos-do-ano-e-dinheiro-ainda-sobra.ghtm"
      },
      {
       "titulo": "Palmeiras tem R$ 273 milhões de 'lucro' em premiações orçadas para 2026 e pode 'explodir' com Intercontinental; veja valores",
@@ -682,36 +682,13 @@
       "url": "https://soubh.uai.com.br/noticias/transito/transito-em-bh-tera-interdicoes-no-feriado-veja-ruas-afetadas-e-desvios/"
      }
     ]
-   },
-   {
-    "termo": "rosario x boca juniors",
-    "trafego": "1000+",
-    "volume": 1000,
-    "quando": "2026-12-07T01:00:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Rosario Central elimina Boca Juniors com gol de Di María e fará final do Clausura com o River",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/07/rosario-central-elimina-boca-juniors-com-gol-de-di-maria-e-fara-final-do-clausura-com-o-river.ghtml"
-     },
-     {
-      "titulo": "Rosario Central x Boca Juniors – Análise, Onde Assistir, Horário e Escalações 06-12",
-      "fonte": "OneFootball",
-      "url": "https://onefootball.com/pt-br/apostas/palpites/rosario-central-vs-boca-juniors-06-12-2026"
-     },
-     {
-      "titulo": "Boca perde e tem 'conto de fadas' encerrado pelo Rosario, que vai a final na Argentina",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/futebol-argentino/boca-perde-e-tem-conto-de-fadas-encerrado-pelo-rosario-que-vai-a-final-na-argentina/"
-     }
-    ]
    }
   ],
   "BA": [
    {
     "termo": "covid-19",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
@@ -720,14 +697,14 @@
       "url": "https://veja.abril.com.br/saude/casos-de-covid-19-passam-de-200-mil-saiba-principais-sintomas-e-regioes-mais-afetadas/"
      },
      {
-      "titulo": "Covid em alta no Brasil: o que mostram os dados",
-      "fonte": "Nexo Jornal",
-      "url": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
-     },
-     {
       "titulo": "Casos graves de Covid-19 avançam em 10 estados e no DF, aponta Fiocruz",
       "fonte": "CartaCapital",
       "url": "https://www.cartacapital.com.br/saude/casos-graves-de-covid-19-avancam-em-10-estados-e-no-df-aponta-fiocruz/"
+     },
+     {
+      "titulo": "Covid em alta no Brasil: o que mostram os dados",
+      "fonte": "Nexo Jornal",
+      "url": "https://www.nexojornal.com.br/grafico/2026/12/01/covid-em-alta-dados-brasil"
      }
     ]
    },
@@ -794,9 +771,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
-      "fonte": "Jornal de Brasília",
-      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
+      "titulo": "Quanto custa o perfil de Fiuk na Privacy? Cantor prepara produção com Andressa Urach",
+      "fonte": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/07/quanto-custa-o-perfil-de-fiuk-na-privacy-cantor-prepara-producao-com-andressa-urach/"
      }
     ]
    },
@@ -807,19 +784,19 @@
     "quando": "2026-12-07T23:20:00+00:00",
     "noticias": [
      {
-      "titulo": "INSS: segurado que solicita benefício por incapacidade passa a ter segunda chance de conseguir o benefício",
-      "fonte": "Extra online",
-      "url": "https://extra.globo.com/blogs/aposenta-ai/post/2026/12/inss-segurado-que-solicita-beneficio-por-incapacidade-passa-a-ter-segunda-chance-de-conseguir-o-beneficio.ghtml"
+      "titulo": "Regra de transição: Idosos podem ter direito à aposentadoria com menos de 15 anos de contribuição ao INSS",
+      "fonte": "Rota Jurídica",
+      "url": "https://www.rotajuridica.com.br/regra-de-transicao-idosos-podem-ter-direito-a-aposentadoria-com-menos-de-15-anos-de-contribuicao-ao-inss/"
      },
      {
-      "titulo": "INSS permite reanálise de benefício por incapacidade negado",
-      "fonte": "Portal Contabeis",
-      "url": "https://www.contabeis.com.br/noticias/81519/inss-permite-reanalise-de-beneficio-por-incapacidade-negado/"
+      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição; veja quem tem direito",
+      "fonte": "Jornal Correio",
+      "url": "https://www.correio24horas.com.br/brasil/brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-veja-quem-tem-direito-1226"
      },
      {
-      "titulo": "Auxílio-doença negado? INSS permite pedir revisão com outro perito em até 10 dias corridos",
-      "fonte": "NSC Total",
-      "url": "https://www.nsctotal.com.br/economia/inss-revisao-auxilio-doenca-nova-pericia-prazo"
+      "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
+      "fonte": "DOL",
+      "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
      }
     ]
    },
@@ -881,14 +858,14 @@
       "url": "https://as.com/futbol/primera/sevilla-malaga-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/"
      },
      {
-      "titulo": "Sevilla – Málaga: Derbi andaluz con mucho más que tres puntos en juego",
-      "fonte": "OneFootball",
-      "url": "https://onefootball.com/es/noticias/sevilla-malaga-derbi-andaluz-con-mucho-mas-que-tres-puntos-en-juego-43912996"
+      "titulo": "El Sevilla no tiene piedad del colista",
+      "fonte": "MARCA",
+      "url": "https://www.marca.com/futbol/primera-division/cronica/2026/12/07/sevilla-piedad-colista.html"
      },
      {
-      "titulo": "Sevilla - Málaga: resumen, resultado y goles del partido de LaLiga EA Sports",
-      "fonte": "MARCA",
-      "url": "https://www.marca.com/futbol/laliga-ea-sports/sevilla-malaga/2026/12/07/01_0101_20261207_179_182-directo.html"
+      "titulo": "García Plaza: “Han cogido mi idea y van con ella hasta la extenuación”",
+      "fonte": "Infobae",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/07/garcia-plaza-han-cogido-mi-idea-y-van-con-ella-hasta-la-extenuacion/"
      }
     ]
    },
@@ -904,14 +881,14 @@
       "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/07-12-2026/fiorentina-cagliari-live-risultato-e-gol-in-diretta-serie-a.shtml"
      },
      {
-      "titulo": "Fiorentina - Cagliari: Pronostico, dove vederla, orario e formazioni 07-12-2026",
-      "fonte": "OneFootball",
-      "url": "https://onefootball.com/it/scommesse/pronostici/fiorentina-vs-cagliari-07-12-2026"
-     },
-     {
       "titulo": "Casa Viola La Partita del 07/12/2026",
       "fonte": "Toscana Tv",
       "url": "https://www.toscanatv.it/programmi/programmi-sport/casa-viola/casa-viola-la-partita-del-07-12-2026/"
+     },
+     {
+      "titulo": "Vanoli: \"Mai avuto dubbi sul gruppo Fiorentina\"",
+      "fonte": "Sky Sport",
+      "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/07/fiorentina-cagliari-vanoli-intervista-video-1146014"
      }
     ]
    },
@@ -1044,14 +1021,14 @@
       "url": "https://www.goal.com/br/not%C3%ADcias/inzaghi-constrange-o-al-ain-com-declaracao-polemica-e-revela-o-segredo-do-brilho-de-watkins-e-salem-al-dawsari/bltf0bd35ce02d55ec4"
      },
      {
-      "titulo": "Al-Hilal x Al Ain: Al-Dawsari busca recorde na Champions",
-      "fonte": "SpaceMoney",
-      "url": "https://www.spacemoney.com.br/esportes/al-hilal-x-al-ain-champions-asia/"
-     },
-     {
       "titulo": "Champions da Ásia: Al Hilal bate Al Ain com Rúben Neves a titular",
       "fonte": "Maisfutebol",
       "url": "https://maisfutebol.iol.pt/internacional/made-in/champions-da-asia-al-hilal-bate-al-ain-com-ruben-neves-a-titular"
+     },
+     {
+      "titulo": "Watkins aguarda decisão: sinal positivo para o Al-Hilal antes do duelo pela liderança contra o Al Ain",
+      "fonte": "Goal.com",
+      "url": "https://www.goal.com/br/not%C3%ADcias/watkins-aguarda-decisao-sinal-positivo-para-o-al-hilal-antes-do-duelo-pela-lideranca-contra-o-al-ain/blt12256b9e96150f67"
      }
     ]
    },
@@ -1080,8 +1057,8 @@
    },
    {
     "termo": "benefício",
-    "trafego": "200+",
-    "volume": 200,
+    "trafego": "500+",
+    "volume": 500,
     "quando": "2026-12-07T15:30:00+00:00",
     "noticias": [
      {
@@ -1276,14 +1253,14 @@
       "url": "https://revistaquem.globo.com/entretenimento/musica/sertanejo/noticia/2026/12/luan-santana-reune-45-mil-pessoas-em-curitiba-para-ver-registro-historico.ghtml"
      },
      {
+      "titulo": "Vai chover no show do Luan Santana? Veja a previsão do tempo para hoje em Curitiba",
+      "fonte": "Folha de Curitiba",
+      "url": "https://folhadecuritiba.com.br/previsao-tempo-show-luan-santana-curitiba/"
+     },
+     {
       "titulo": "Luan Santana retorna a Curitiba com a turnê “Registro Histórico” neste sábado (05)",
       "fonte": "Curitiba Cult",
       "url": "https://curitibacult.com.br/luan-santana-retorna-a-curitiba-com-a-turne-registro-historico-neste-sabado-05/"
-     },
-     {
-      "titulo": "Luan Santana alcança marco internacional com show esgotado em Portugal",
-      "fonte": "CARAS Brasil",
-      "url": "https://caras.com.br/musica/luan-santana-alcanca-marco-internacional-com-show-esgotado-em-portugal.phtml"
      }
     ]
    },
@@ -1294,19 +1271,19 @@
     "quando": "2026-12-07T13:50:00+00:00",
     "noticias": [
      {
-      "titulo": "Brasil x Itália pelo Mundial Sub-17: onde assistir ao vivo, horário e escalações",
+      "titulo": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os lances",
       "fonte": "ge",
-      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/brasil-x-italia-pelo-mundial-sub-17-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"
-     },
-     {
-      "titulo": "Brasil para em paredão nos pênaltis e cai para Itália na Copa sub-17",
-      "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/brasil-x-italia-como-foi-o-jogo-quartas-de-final-copa-sub-17.ghtm"
+      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/goleiro-do-flamengo-pega-tres-penaltis-mas-brasil-e-eliminado-no-mundial-sub-17-veja-os-lances.ghtml"
      },
      {
       "titulo": "Patetuci lamenta eliminação na Copa do Mundo Sub-17, mas destaca campanha e enaltece geração",
       "fonte": "CBF",
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
+     },
+     {
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -1368,9 +1345,9 @@
       "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/07/ranking-de-premiacoes-palmeiras-supera-r-350-milhoes-e-soma-mais-que-o-dobro-do-valor-do-flamengo.ghtml"
      },
      {
-      "titulo": "Argentinos reagem ao prêmio milionário da Copa do Brasil: '56 vezes menos'",
+      "titulo": "Premiações do Palmeiras em 2026 pagam reforços e dinheiro ainda sobra",
       "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/argentinos-reagem-premio-milionario-copa-do-brasil.ghtm"
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/premiacoes-do-palmeiras-em-2026-paga-reforcos-do-ano-e-dinheiro-ainda-sobra.ghtm"
      },
      {
       "titulo": "Palmeiras tem R$ 273 milhões de 'lucro' em premiações orçadas para 2026 e pode 'explodir' com Intercontinental; veja valores",
@@ -1428,29 +1405,6 @@
     ]
    },
    {
-    "termo": "meteorologia",
-    "trafego": "1000+",
-    "volume": 1000,
-    "quando": "2026-12-07T23:50:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
-     },
-     {
-      "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
-      "fonte": "Defesa Civil do Rio Grande do Sul",
-      "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-chuva-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b14dd00b8320"
-     },
-     {
-      "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
-      "fonte": "G1",
-      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
-     }
-    ]
-   },
-   {
     "termo": "benefício",
     "trafego": "200+",
     "volume": 200,
@@ -1470,6 +1424,29 @@
       "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
       "fonte": "DOL",
       "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
+     }
+    ]
+   },
+   {
+    "termo": "meteorologia",
+    "trafego": "1000+",
+    "volume": 1000,
+    "quando": "2026-12-07T23:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
+      "fonte": "Defesa Civil do Rio Grande do Sul",
+      "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-chuva-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b14dd00b8320"
+     },
+     {
+      "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+     },
+     {
+      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
+      "fonte": "GZH",
+      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
      }
     ]
    },
@@ -1638,8 +1615,8 @@
   "GO": [
    {
     "termo": "goiás esporte clube",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
@@ -1648,21 +1625,21 @@
       "url": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/07/barca-do-goias-tem-mais-de-um-time-inteiro-veja-lista.ghtml"
      },
      {
+      "titulo": "Goiás tenta acordo com Mozart antes de anunciar novo treinador",
+      "fonte": "O Popular",
+      "url": "https://opopular.com.br/esporte/goias-tenta-acordo-com-mozart-antes-de-anunciar-novo-treinador-1.3489147"
+     },
+     {
       "titulo": "Goiás acerta contratação de zagueiro que atuou as últimas quatro temporadas no CRB",
       "fonte": "Diário da Manhã",
       "url": "https://www.dm.com.br/esportes/goias-acerta-contratacao-de-zagueiro-que-atuou-as-ultimas-quatro-temporadas-no-crb/"
-     },
-     {
-      "titulo": "Goiás tenta resolver situação contratual com Mozart antes de acertar com novo técnico; entenda",
-      "fonte": "Mais Goiás",
-      "url": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/goias-esporte-clube/goias-tenta-resolver-situacao-contratual-mozart-antes-acertar-novo-tecnico-ententa/"
      }
     ]
    },
    {
     "termo": "2027",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-07T22:40:00+00:00",
     "noticias": [
      {
@@ -1740,14 +1717,14 @@
       "url": "https://www.goal.com/br/not%C3%ADcias/inzaghi-constrange-o-al-ain-com-declaracao-polemica-e-revela-o-segredo-do-brilho-de-watkins-e-salem-al-dawsari/bltf0bd35ce02d55ec4"
      },
      {
-      "titulo": "Al-Hilal x Al Ain: Al-Dawsari busca recorde na Champions",
-      "fonte": "SpaceMoney",
-      "url": "https://www.spacemoney.com.br/esportes/al-hilal-x-al-ain-champions-asia/"
-     },
-     {
       "titulo": "Champions da Ásia: Al Hilal bate Al Ain com Rúben Neves a titular",
       "fonte": "Maisfutebol",
       "url": "https://maisfutebol.iol.pt/internacional/made-in/champions-da-asia-al-hilal-bate-al-ain-com-ruben-neves-a-titular"
+     },
+     {
+      "titulo": "Watkins aguarda decisão: sinal positivo para o Al-Hilal antes do duelo pela liderança contra o Al Ain",
+      "fonte": "Goal.com",
+      "url": "https://www.goal.com/br/not%C3%ADcias/watkins-aguarda-decisao-sinal-positivo-para-o-al-hilal-antes-do-duelo-pela-lideranca-contra-o-al-ain/blt12256b9e96150f67"
      }
     ]
    },
@@ -1837,9 +1814,9 @@
       "url": "https://oglobo.globo.com/politica/noticia/2026/12/07/filha-de-oswaldo-eustaquio-e-barrada-em-aeroporto-de-salvador-ao-tentar-embarcar-para-a-espanha.ghtml"
      },
      {
-      "titulo": "Filha de Oswaldo Eustáquio é impedida de viajar à Espanha",
+      "titulo": "Moraes determina devolução de passaporte da filha de Eustáquio",
       "fonte": "Poder360",
-      "url": "https://www.poder360.com.br/poder-justica/filha-de-oswaldo-eustaquio-e-impedida-de-viajar-a-espanha/"
+      "url": "https://www.poder360.com.br/poder-justica/moraes-determina-devolucao-de-passaporte-da-filha-de-eustaquio/"
      }
     ]
    },
@@ -1850,24 +1827,47 @@
     "quando": "2026-12-07T13:30:00+00:00",
     "noticias": [
      {
-      "titulo": "Brasil x Itália pelo Mundial Sub-17: onde assistir ao vivo, horário e escalações",
+      "titulo": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os lances",
       "fonte": "ge",
-      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/brasil-x-italia-pelo-mundial-sub-17-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"
-     },
-     {
-      "titulo": "Brasil para em paredão nos pênaltis e cai para Itália na Copa sub-17",
-      "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/brasil-x-italia-como-foi-o-jogo-quartas-de-final-copa-sub-17.ghtm"
+      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/goleiro-do-flamengo-pega-tres-penaltis-mas-brasil-e-eliminado-no-mundial-sub-17-veja-os-lances.ghtml"
      },
      {
       "titulo": "Patetuci lamenta eliminação na Copa do Mundo Sub-17, mas destaca campanha e enaltece geração",
       "fonte": "CBF",
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
+     },
+     {
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    }
   ],
   "MA": [
+   {
+    "termo": "benefício",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T23:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Regra de transição: Idosos podem ter direito à aposentadoria com menos de 15 anos de contribuição ao INSS",
+      "fonte": "Rota Jurídica",
+      "url": "https://www.rotajuridica.com.br/regra-de-transicao-idosos-podem-ter-direito-a-aposentadoria-com-menos-de-15-anos-de-contribuicao-ao-inss/"
+     },
+     {
+      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição; veja quem tem direito",
+      "fonte": "Jornal Correio",
+      "url": "https://www.correio24horas.com.br/brasil/brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-veja-quem-tem-direito-1226"
+     },
+     {
+      "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
+      "fonte": "DOL",
+      "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
+     }
+    ]
+   },
    {
     "termo": "2027",
     "trafego": "500+",
@@ -2005,55 +2005,32 @@
       "url": "https://soubh.uai.com.br/noticias/transito/transito-em-bh-tera-interdicoes-no-feriado-veja-ruas-afetadas-e-desvios/"
      }
     ]
-   },
-   {
-    "termo": "rosario x boca juniors",
-    "trafego": "1000+",
-    "volume": 1000,
-    "quando": "2026-12-07T01:00:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Rosario Central elimina Boca Juniors com gol de Di María e fará final do Clausura com o River",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/07/rosario-central-elimina-boca-juniors-com-gol-de-di-maria-e-fara-final-do-clausura-com-o-river.ghtml"
-     },
-     {
-      "titulo": "Rosario Central x Boca Juniors – Análise, Onde Assistir, Horário e Escalações 06-12",
-      "fonte": "OneFootball",
-      "url": "https://onefootball.com/pt-br/apostas/palpites/rosario-central-vs-boca-juniors-06-12-2026"
-     },
-     {
-      "titulo": "Boca perde e tem 'conto de fadas' encerrado pelo Rosario, que vai a final na Argentina",
-      "fonte": "Rádio Itatiaia",
-      "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/futebol-argentino/boca-perde-e-tem-conto-de-fadas-encerrado-pelo-rosario-que-vai-a-final-na-argentina/"
-     }
-    ]
-   },
-   {
-    "termo": "once caldas independiente santa fe 06/12/2026",
-    "trafego": "100+",
-    "volume": 100,
-    "quando": "2026-12-07T00:50:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Wizards 115-112 Knicks (Dec 6, 2026) Box Score",
-      "fonte": "ESPN",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401937099"
-     },
-     {
-      "titulo": "Boise State vs. Texas (Dec 19, 2026) Live Score",
-      "fonte": "ESPN",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas"
-     },
-     {
-      "titulo": "Nuggets 115-102 Kings (Dec 6, 2026) Box Score",
-      "fonte": "ESPN",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401937102"
-     }
-    ]
    }
   ],
   "MT": [
+   {
+    "termo": "pix",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-08T00:10:00+00:00",
+    "noticias": [
+     {
+      "titulo": "PIX bate novo recorde e registra 330,5 milhões de transações em um dia",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml"
+     },
+     {
+      "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
+     },
+     {
+      "titulo": "PIX: Brasil revoluciona o sistema de pagamentos no mundo.",
+      "fonte": "Jornal do Brasil",
+      "url": "https://www.jb.com.br/economia/2026/12/1061751-pix-o-brasil-revoluciona-o-sistema-de-pagamentos-no-mundo.html"
+     }
+    ]
+   },
    {
     "termo": "benefício",
     "trafego": "200+",
@@ -2219,8 +2196,8 @@
   "MS": [
    {
     "termo": "saúde",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-08T00:00:00+00:00",
     "noticias": [
      {
@@ -2247,11 +2224,6 @@
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
-      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
-     },
-     {
       "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
       "fonte": "Defesa Civil do Rio Grande do Sul",
       "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-chuva-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b14dd00b8320"
@@ -2260,13 +2232,41 @@
       "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
       "fonte": "G1",
       "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+     },
+     {
+      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
+      "fonte": "GZH",
+      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
+     }
+    ]
+   },
+   {
+    "termo": "benefício",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T23:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Regra de transição: Idosos podem ter direito à aposentadoria com menos de 15 anos de contribuição ao INSS",
+      "fonte": "Rota Jurídica",
+      "url": "https://www.rotajuridica.com.br/regra-de-transicao-idosos-podem-ter-direito-a-aposentadoria-com-menos-de-15-anos-de-contribuicao-ao-inss/"
+     },
+     {
+      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição; veja quem tem direito",
+      "fonte": "Jornal Correio",
+      "url": "https://www.correio24horas.com.br/brasil/brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-veja-quem-tem-direito-1226"
+     },
+     {
+      "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
+      "fonte": "DOL",
+      "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
      }
     ]
    },
    {
     "termo": "2027",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-07T23:20:00+00:00",
     "noticias": [
      {
@@ -2404,9 +2404,32 @@
   ],
   "MG": [
    {
+    "termo": "pelicans x warriors",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-08T00:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "NBA tem Warriors x Pelicans e mais três jogos nesta segunda; veja onde assistir",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/sports/basquete/nba/2026/12/7/nba-tem-warriors-x-pelicans-e-mais-tres-jogos-nesta-segunda-veja-onde-assistir"
+     },
+     {
+      "titulo": "Golden State Warriors x New Orleans Pelicans: onde assistir ao vivo e horário do jogo da NBA",
+      "fonte": "Revista Oeste",
+      "url": "https://revistaoeste.com/esporte/golden-state-warriors-new-orleans-pelicans-onde-assistir-nba-07-12-2026/"
+     },
+     {
+      "titulo": "New Orleans Pelicans x Golden State Warriors: onde assistir, horário e campanha na NBA",
+      "fonte": "شبكة تواصل الإخبارية",
+      "url": "https://twaslnews1.twaslnews.com/9073240/"
+     }
+    ]
+   },
+   {
     "termo": "pacers x heat",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-08T00:30:00+00:00",
     "noticias": [
      {
@@ -2443,39 +2466,16 @@
       "url": "https://www.jornalopcao.com.br/ultimas-noticias/possivel-sequestro-em-corumbaiba-corpos-de-duas-mulheres-sao-encontrados-e-medico-segue-desaparecido-903286/"
      },
      {
-      "titulo": "Médico, esposa e enteada são sequestrados em fazenda em Corumbaíba, diz família",
+      "titulo": "Mulher e enteada de médico que estavam desaparecidas são encontradas mortas, diz PM",
       "fonte": "O Popular",
-      "url": "https://opopular.com.br/cidades/medico-esposa-e-enteada-s-o-sequestrados-em-fazenda-em-corumbaiba-diz-familia-1.3489160"
-     }
-    ]
-   },
-   {
-    "termo": "superliga masculina",
-    "trafego": "200+",
-    "volume": 200,
-    "quando": "2026-12-08T00:20:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Cruzeiro x Praia Clube pela Superliga Masculina: onde assistir ao vivo, horário e mais",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/07/cruzeiro-x-praia-clube-pela-superliga-masculina-onde-assistir-ao-vivo-horario-e-mais.ghtml"
-     },
-     {
-      "titulo": "Recuperado, Wallace reforça o Sada Cruzeiro no clássico contra o Praia Clube",
-      "fonte": "O Tempo",
-      "url": "https://www.otempo.com.br/sports/volei/2026/12/7/recuperado-wallace-reforca-o-sada-cruzeiro-no-classico-contra-o-praia-clube"
-     },
-     {
-      "titulo": "Fora de casa, Praia Clube vence o Cruzeiro na Superliga masculina",
-      "fonte": "LANCE!",
-      "url": "https://www.lance.com.br/volei/ao-vivo-acompanhe-cruzeiro-x-praia-clube-pela-superliga-masculina.html"
+      "url": "https://opopular.com.br/cidades/mulher-e-enteada-de-medico-que-estavam-desaparecidas-s-o-encontradas-mortas-diz-pm-1.3489169"
      }
     ]
    },
    {
     "termo": "vanderlei luxemburgo",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-08T00:20:00+00:00",
     "noticias": [
      {
@@ -2496,16 +2496,34 @@
     ]
    },
    {
+    "termo": "superliga masculina",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-08T00:20:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Praia Clube bate Cruzeiro no tie-break e vence segunda seguida na Superliga Masculina",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/07/praia-clube-bate-cruzeiro-no-tie-break-e-vence-segunda-seguida-na-superliga-masculina.ghtml"
+     },
+     {
+      "titulo": "Fora de casa, Praia Clube vence o Cruzeiro na Superliga masculina",
+      "fonte": "LANCE!",
+      "url": "https://www.lance.com.br/volei/ao-vivo-acompanhe-cruzeiro-x-praia-clube-pela-superliga-masculina.html"
+     },
+     {
+      "titulo": "Recuperado, Wallace reforça o Sada Cruzeiro no clássico contra o Praia Clube",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/sports/volei/2026/12/7/recuperado-wallace-reforca-o-sada-cruzeiro-no-classico-contra-o-praia-clube"
+     }
+    ]
+   },
+   {
     "termo": "meteorologia",
     "trafego": "500+",
     "volume": 500,
     "quando": "2026-12-08T00:10:00+00:00",
     "noticias": [
-     {
-      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
-     },
      {
       "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
       "fonte": "Defesa Civil do Rio Grande do Sul",
@@ -2515,13 +2533,18 @@
       "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
       "fonte": "G1",
       "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+     },
+     {
+      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
+      "fonte": "GZH",
+      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
      }
     ]
    },
    {
     "termo": "benefício",
-    "trafego": "1000+",
-    "volume": 1000,
+    "trafego": "2000+",
+    "volume": 2000,
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
@@ -2581,9 +2604,9 @@
       "url": "https://www1.folha.uol.com.br/mercado/2026/12/nao-ha-crise-fiscal-estrita-no-brasil-diz-felipe-salto-cotado-para-equipe-de-trabuco-na-fazenda.shtml"
      },
      {
-      "titulo": "Bolsa perde força após anúncio de pacote fiscal e mercado reage às falas de Trabuco",
-      "fonte": "VEJA",
-      "url": "https://veja.abril.com.br/economia/bolsa-perde-forca-apos-anuncio-de-pacote-fiscal-e-mercado-reage-as-falas-de-trabuco/"
+      "titulo": "Felipe Salto entra na transição da Fazenda e é cotado para secretaria",
+      "fonte": "Poder360",
+      "url": "https://www.poder360.com.br/poder-economia/felipe-salto-entra-na-transicao-da-fazenda-e-e-cotado-para-secretaria/"
      }
     ]
    },
@@ -2609,36 +2632,13 @@
       "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
      }
     ]
-   },
-   {
-    "termo": "katy perry",
-    "trafego": "500+",
-    "volume": 500,
-    "quando": "2026-12-07T22:10:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Katy Perry sexual assault investigation tied to Ruby Rose accusations is officially closed",
-      "fonte": "Page Six",
-      "url": "https://pagesix.com/2026/12/06/celebrity-news/katy-perry-sexual-assault-investigation-tied-to-ruby-rose-accusations-is-officially-closed/"
-     },
-     {
-      "titulo": "UNCAPTIONED: Police close investigation into Ruby Rose's sexual assault allegations against Katy Perry",
-      "fonte": "Reuters Connect",
-      "url": "https://www.reutersconnect.com/item/uncaptioned-police-close-investigation-into-ruby-roses-sexual-assault-allegations-against-katy-perry/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTQzNzI"
-     },
-     {
-      "titulo": "#TSRUpdatez: #RubyRose is pushing back against reports that the investigation into her sexual assault allegations against #KatyPerry has been closed. _____________________________________ Rose says she spoke with Victoria Police and was told th",
-      "fonte": "Instagram",
-      "url": "https://www.instagram.com/p/DgqRWfiATFY/"
-     }
-    ]
    }
   ],
   "PA": [
    {
     "termo": "clima para amanhã",
-    "trafego": "10000+",
-    "volume": 10000,
+    "trafego": "20000+",
+    "volume": 20000,
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
@@ -2660,8 +2660,8 @@
    },
    {
     "termo": "benefício",
-    "trafego": "200+",
-    "volume": 200,
+    "trafego": "500+",
+    "volume": 500,
     "quando": "2026-12-07T23:30:00+00:00",
     "noticias": [
      {
@@ -2920,9 +2920,9 @@
     "quando": "2026-12-07T19:30:00+00:00",
     "noticias": [
      {
-      "titulo": "'Acelerei e rodou', diz Roberto Carlos após susto com calhambeque antes de embarcar em navio; VÍDEO",
+      "titulo": "Roberto Carlos perde controle de carro e quase causa acidente em Santos; assista",
       "fonte": "G1",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/07/acelerei-e-rodou-diz-roberto-carlos-apos-susto-com-calhambeque-antes-de-navio-video.ghtml"
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/07/roberto-carlos-derrapa-calhambeque-cruzeiro-santos.ghtml"
      },
      {
       "titulo": "Roberto Carlos derrapa com calhambeque azul ao chegar a cruzeiro em Santos",
@@ -3106,11 +3106,6 @@
     "quando": "2026-12-08T00:30:00+00:00",
     "noticias": [
      {
-      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
-     },
-     {
       "titulo": "Condição de ATENÇÃO para chuva, granizo e vento que devem atuar ao longo da madrugada",
       "fonte": "Defesa Civil do Rio Grande do Sul",
       "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-chuva-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b14dd00b8320"
@@ -3119,29 +3114,34 @@
       "titulo": "Calorão e temporal: ciclone no Uruguai afasta abafamento e traz chuva de volta ao RS nesta semana; veja previsão",
       "fonte": "G1",
       "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/07/calorao-e-temporal-ciclone-no-uruguai-afasta-abafamento-e-traz-chuva-de-volta-ao-rs-nesta-semana-veja-previsao.ghtml"
+     },
+     {
+      "titulo": "Chuva forte atinge Porto Alegre; acompanhe ao vivo",
+      "fonte": "GZH",
+      "url": "https://gauchazh.clicrbs.com.br/porto-alegre/noticia/2026/12/chuva-forte-atinge-porto-alegre-acompanhe-ao-vivo-cmxdvjhdn00ba016533bommv9.html"
      }
     ]
    },
    {
     "termo": "benefício",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
-      "titulo": "INSS: segurado que solicita benefício por incapacidade passa a ter segunda chance de conseguir o benefício",
-      "fonte": "Extra online",
-      "url": "https://extra.globo.com/blogs/aposenta-ai/post/2026/12/inss-segurado-que-solicita-beneficio-por-incapacidade-passa-a-ter-segunda-chance-de-conseguir-o-beneficio.ghtml"
+      "titulo": "Regra de transição: Idosos podem ter direito à aposentadoria com menos de 15 anos de contribuição ao INSS",
+      "fonte": "Rota Jurídica",
+      "url": "https://www.rotajuridica.com.br/regra-de-transicao-idosos-podem-ter-direito-a-aposentadoria-com-menos-de-15-anos-de-contribuicao-ao-inss/"
      },
      {
-      "titulo": "INSS permite reanálise de benefício por incapacidade negado",
-      "fonte": "Portal Contabeis",
-      "url": "https://www.contabeis.com.br/noticias/81519/inss-permite-reanalise-de-beneficio-por-incapacidade-negado/"
+      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição; veja quem tem direito",
+      "fonte": "Jornal Correio",
+      "url": "https://www.correio24horas.com.br/brasil/brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-veja-quem-tem-direito-1226"
      },
      {
-      "titulo": "Auxílio-doença negado? INSS permite pedir revisão com outro perito em até 10 dias corridos",
-      "fonte": "NSC Total",
-      "url": "https://www.nsctotal.com.br/economia/inss-revisao-auxilio-doenca-nova-pericia-prazo"
+      "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
+      "fonte": "DOL",
+      "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
      }
     ]
    },
@@ -3208,9 +3208,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
-      "fonte": "Jornal de Brasília",
-      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
+      "titulo": "Quanto custa o perfil de Fiuk na Privacy? Cantor prepara produção com Andressa Urach",
+      "fonte": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/07/quanto-custa-o-perfil-de-fiuk-na-privacy-cantor-prepara-producao-com-andressa-urach/"
      }
     ]
    },
@@ -3239,8 +3239,8 @@
    },
    {
     "termo": "luciano hang",
-    "trafego": "200+",
-    "volume": 200,
+    "trafego": "500+",
+    "volume": 500,
     "quando": "2026-12-07T22:40:00+00:00",
     "noticias": [
      {
@@ -3295,14 +3295,14 @@
       "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/aviao-palmeiras-como-e.ghtm"
      },
      {
-      "titulo": "De roupa nova, Palmeiras inicia viagem para Doha e vai treinar no avião; veja a programação",
+      "titulo": "\"Acho que sou bom nisso\": como Abel planeja a estratégia do Palmeiras para o Intercontinental",
       "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/07/de-roupa-nova-palmeiras-inicia-viagem-para-doha-e-vai-treinar-no-aviao-veja-a-programacao.ghtml"
+      "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/07/acho-que-sou-bom-nisso-como-abel-planeja-a-estrategia-do-palmeiras-para-o-intercontinental.ghtml"
      },
      {
-      "titulo": "Abel teme preparação antecipada do Toluca, mas defende ‘fundamental’ Copa do Brasil",
-      "fonte": "Estadão",
-      "url": "https://www.estadao.com.br/esportes/futebol/abel-ferreira-palmeiras-copa-intercontinental-preparacao-toluca-pres/"
+      "titulo": "Boeing 777 que leva Palmeiras ao Catar vira voo mais rastreado do mundo",
+      "fonte": "Panrotas",
+      "url": "https://www.panrotas.com.br/aviacao/eventos/2026/12/boeing-777-que-leva-palmeiras-ao-catar-vira-voo-mais-rastreado-do-mundo_234296.html"
      }
     ]
    },
@@ -3333,8 +3333,8 @@
   "PE": [
    {
     "termo": "clima para amanhã",
-    "trafego": "10000+",
-    "volume": 10000,
+    "trafego": "20000+",
+    "volume": 20000,
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
@@ -3564,6 +3564,29 @@
   ],
   "PI": [
    {
+    "termo": "benefício",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T23:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Regra de transição: Idosos podem ter direito à aposentadoria com menos de 15 anos de contribuição ao INSS",
+      "fonte": "Rota Jurídica",
+      "url": "https://www.rotajuridica.com.br/regra-de-transicao-idosos-podem-ter-direito-a-aposentadoria-com-menos-de-15-anos-de-contribuicao-ao-inss/"
+     },
+     {
+      "titulo": "Brasileiros podem se aposentar com menos de 15 anos de contribuição; veja quem tem direito",
+      "fonte": "Jornal Correio",
+      "url": "https://www.correio24horas.com.br/brasil/brasileiros-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao-veja-quem-tem-direito-1226"
+     },
+     {
+      "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
+      "fonte": "DOL",
+      "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
+     }
+    ]
+   },
+   {
     "termo": "2027",
     "trafego": "200+",
     "volume": 200,
@@ -3681,6 +3704,29 @@
   ],
   "RJ": [
    {
+    "termo": "pelicans x warriors",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-08T00:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "NBA tem Warriors x Pelicans e mais três jogos nesta segunda; veja onde assistir",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/sports/basquete/nba/2026/12/7/nba-tem-warriors-x-pelicans-e-mais-tres-jogos-nesta-segunda-veja-onde-assistir"
+     },
+     {
+      "titulo": "Golden State Warriors x New Orleans Pelicans: onde assistir ao vivo e horário do jogo da NBA",
+      "fonte": "Revista Oeste",
+      "url": "https://revistaoeste.com/esporte/golden-state-warriors-new-orleans-pelicans-onde-assistir-nba-07-12-2026/"
+     },
+     {
+      "titulo": "New Orleans Pelicans x Golden State Warriors: onde assistir, horário e campanha na NBA",
+      "fonte": "شبكة تواصل الإخبارية",
+      "url": "https://twaslnews1.twaslnews.com/9073240/"
+     }
+    ]
+   },
+   {
     "termo": "filipe luís",
     "trafego": "100+",
     "volume": 100,
@@ -3692,14 +3738,14 @@
       "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/monaco-de-filipe-luis-vence-a-terceira-seguida-e-espanta-a-instabilidade-veja-os-gols.ghtml"
      },
      {
+      "titulo": "Transmissão ao vivo de Monaco x Angers pelo Francês: veja onde assistir",
+      "fonte": "UOL",
+      "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/05/transmissao-ao-vivo-de-monaco-x-angers-pelo-frances-veja-onde-assistir.ghtm"
+     },
+     {
       "titulo": "Monaco - Angers 0 - 1 | CHUTE - Amine Sbaï",
       "fonte": "GZH",
       "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/monaco-angers-0-1-chute-amine-sbai-cmxav906h023r0164y0q8yuq4.html"
-     },
-     {
-      "titulo": "Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês",
-      "fonte": "Gazeta Esportiva",
-      "url": "https://www.gazetaesportiva.com/times/monaco/monaco-vence-o-angers-de-virada-e-volta-ao-g3-do-campeonato-frances/"
      }
     ]
    },
@@ -3720,9 +3766,9 @@
       "url": "https://www.gazetaweb.com/noticias/esportes/internacional/transmissao-ao-vivo-onde-assistir-indiana-pacers-x-miami-heat-hoje-953349"
      },
      {
-      "titulo": "Pacers x Heat hoje na NBA: horário e situação das equipes",
-      "fonte": "SpaceMoney",
-      "url": "https://www.spacemoney.com.br/esportes/pacers-x-heat-nba-horario-campanhas/"
+      "titulo": "Miami Heat x Indiana Pacers: onde assistir ao vivo e horário do jogo da NBA",
+      "fonte": "Revista Oeste",
+      "url": "https://revistaoeste.com/esporte/miami-heat-indiana-pacers-onde-assistir-nba-07-12-2026/"
      }
     ]
    },
@@ -3761,9 +3807,9 @@
       "url": "https://www.cnnbrasil.com.br/internacional/franca-e-paises-balticos-exigem-cessar-fogo-imediato-da-russia/"
      },
      {
-      "titulo": "França e bálticos pedem cessar-fogo imediato da Rússia na guerra com a Ucrânia",
+      "titulo": "Eisenkot anuncia ao presidente de Israel que está em posição de formar governo",
       "fonte": "UOL Notícias",
-      "url": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/06/franca-e-paises-balticos-pedem-cessar-fogo-imediato-a-russia-na-guerra-com-a-ucrania.htm"
+      "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/06/eisenkot-anuncia-ao-presidente-de-israel-que-esta-em-posicao-de-formar-governo.htm"
      },
      {
       "titulo": "União Europeia cede na segurança para atrair Rússia à mesa de negociações de paz",
@@ -3774,8 +3820,8 @@
    },
    {
     "termo": "benefício",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
@@ -3886,36 +3932,13 @@
       "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
      }
     ]
-   },
-   {
-    "termo": "canhão",
-    "trafego": "200+",
-    "volume": 200,
-    "quando": "2026-12-07T22:20:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Governo Trump condena China por disparar canhão de água contra navio de patrulha das Filipinas",
-      "fonte": "G1",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/07/china-usa-canhao-de-agua-contra-navio-filipino-eua-e-filipinas-condenam-acao.ghtml"
-     },
-     {
-      "titulo": "EUA e Filipinas condenam ataque com canhão de água da China",
-      "fonte": "UOL Notícias",
-      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/07/eua-e-filipinas-condenam-ataque-com-canhao-de-agua-da-china.ghtm"
-     },
-     {
-      "titulo": "Guarda Costeira da China dispara canhão de água em navio filipino",
-      "fonte": "O Cafezinho",
-      "url": "https://www.ocafezinho.com/2026-12-06/guarda-costeira-da-china-dispara-canhao-de-agua-em-navio-filipino/"
-     }
-    ]
    }
   ],
   "RN": [
    {
     "termo": "2027",
-    "trafego": "100+",
-    "volume": 100,
+    "trafego": "200+",
+    "volume": 200,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
@@ -3942,9 +3965,9 @@
     "quando": "2026-12-07T22:20:00+00:00",
     "noticias": [
      {
-      "titulo": "'Acelerei e rodou', diz Roberto Carlos após susto com calhambeque antes de embarcar em navio; VÍDEO",
+      "titulo": "Roberto Carlos perde controle de carro e quase causa acidente em Santos; assista",
       "fonte": "G1",
-      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/07/acelerei-e-rodou-diz-roberto-carlos-apos-susto-com-calhambeque-antes-de-navio-video.ghtml"
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/07/roberto-carlos-derrapa-calhambeque-cruzeiro-santos.ghtml"
      },
      {
       "titulo": "Roberto Carlos derrapa com calhambeque azul ao chegar a cruzeiro em Santos",
@@ -4077,8 +4100,8 @@
   "RS": [
    {
     "termo": "benefício",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-07T23:50:00+00:00",
     "noticias": [
      {
@@ -4122,9 +4145,9 @@
       "url": "https://revistaquem.globo.com/noticias/noticia/2026/12/andressa-urach-grava-conteudo-com-fiuk-foi-maravilhoso.ghtml"
      },
      {
-      "titulo": "Fiuk se rende ao Privacy com assinatura de R$ 200 e já estreia com Andressa Urach",
-      "fonte": "Jornal de Brasília",
-      "url": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/fiuk-se-rende-ao-privacy-com-assinatura-de-r-200-e-ja-estreia-com-andressa-urach/"
+      "titulo": "Quanto custa o perfil de Fiuk na Privacy? Cantor prepara produção com Andressa Urach",
+      "fonte": "Alô Alô Bahia",
+      "url": "https://aloalobahia.com/noticias/2026/12/07/quanto-custa-o-perfil-de-fiuk-na-privacy-cantor-prepara-producao-com-andressa-urach/"
      }
     ]
    },
@@ -4221,29 +4244,6 @@
     ]
    },
    {
-    "termo": "câncer",
-    "trafego": "200+",
-    "volume": 200,
-    "quando": "2026-12-07T22:50:00+00:00",
-    "noticias": [
-     {
-      "titulo": "'Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'",
-      "fonte": "G1",
-      "url": "https://g1.globo.com/saude/noticia/2026/12/07/tenho-cancer-de-intestino-incuravel-aos-21-anos-voce-nunca-e-jovem-demais.ghtml"
-     },
-     {
-      "titulo": "Mulher é diagnosticada com câncer de intestino aos 21 anos: \"Você nunca é jovem demais\"",
-      "fonte": "GZH",
-      "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/mulher-e-diagnosticada-com-cancer-de-intestino-aos-21-anos-voce-nunca-e-jovem-demais-cmxdouy44008n0165ks2pf25k.html"
-     },
-     {
-      "titulo": "Após cólicas e inchaço, jovem descobre câncer de intestino aos 21 anos",
-      "fonte": "Metrópoles",
-      "url": "https://www.metropoles.com/saude/apos-colicas-e-inchaco-jovem-descobre-cancer-de-intestino-aos-21-anos"
-     }
-    ]
-   },
-   {
     "termo": "previsão do tempo porto alegre",
     "trafego": "1000+",
     "volume": 1000,
@@ -4273,24 +4273,70 @@
     "quando": "2026-12-07T22:20:00+00:00",
     "noticias": [
      {
-      "titulo": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+      "titulo": "INSS divulga calendário de pagamentos a aposentados e demais beneficiários em 2027; confira as datas",
+      "fonte": "Extra online",
+      "url": "https://extra.globo.com/economia/noticia/2026/12/inss-divulga-calendario-de-pagamentos-a-aposentados-e-pensionistas-em-2027-confira-as-datas.ghtml"
+     },
+     {
+      "titulo": "INSS finaliza hoje pagamentos de novembro",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/inss-finaliza-pagamentos-de-novembro"
+     },
+     {
+      "titulo": "BPC pago em janeiro ainda será de R$1.621; veja quando começa o reajuste",
+      "fonte": "Costa Norte",
+      "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
+     }
+    ]
+   },
+   {
+    "termo": "imposto sobre operações financeiras",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-07T21:00:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
       "fonte": "G1",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml"
+      "url": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml"
      },
      {
-      "titulo": "Com taxação de bancos e big techs, Lula cumpre compromisso de preservar salário mínimo e saúde, avalia cientista político",
-      "fonte": "Brasil de Fato",
-      "url": "https://www.brasildefato.com.br/2026/12/07/com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-minimo-e-saude-avalia-cientista-politico/"
+      "titulo": "Governo confirma IOF sobre títulos isentos de Imposto de Renda, como LCI e LCA",
+      "fonte": "InfoMoney",
+      "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/"
      },
      {
-      "titulo": "Entenda as principais medidas do novo pacote de ajuste fiscal",
-      "fonte": "UOL Economia",
-      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/07/entenda-as-principais-medidas-do-novo-pacote-de-ajuste-fiscal.htm"
+      "titulo": "Agro reage à pacote fiscal: \"inoportuno\" e prejudicial ao crédito no campo",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/agro/agro-reage-a-pacote-fiscal-inoportuno-e-prejudicial-ao-credito-no-campo/"
      }
     ]
    }
   ],
   "RO": [
+   {
+    "termo": "2027",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-08T00:20:00+00:00",
+    "noticias": [
+     {
+      "titulo": "INSS divulga calendário de pagamentos a aposentados e demais beneficiários em 2027; confira as datas",
+      "fonte": "Extra online",
+      "url": "https://extra.globo.com/economia/noticia/2026/12/inss-divulga-calendario-de-pagamentos-a-aposentados-e-pensionistas-em-2027-confira-as-datas.ghtml"
+     },
+     {
+      "titulo": "INSS finaliza hoje pagamentos de novembro",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/inss-finaliza-pagamentos-de-novembro"
+     },
+     {
+      "titulo": "BPC pago em janeiro ainda será de R$1.621; veja quando começa o reajuste",
+      "fonte": "Costa Norte",
+      "url": "https://costanorte.com.br/brasil/bpc-pago-em-janeiro-ainda-sera-de-r-1621-veja-quando-comeca-o-reajuste.html"
+     }
+    ]
+   },
    {
     "termo": "benefício",
     "trafego": "100+",
@@ -4321,19 +4367,19 @@
     "quando": "2026-12-07T14:20:00+00:00",
     "noticias": [
      {
-      "titulo": "Brasil x Itália pelo Mundial Sub-17: onde assistir ao vivo, horário e escalações",
+      "titulo": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os lances",
       "fonte": "ge",
-      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/brasil-x-italia-pelo-mundial-sub-17-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"
-     },
-     {
-      "titulo": "Brasil para em paredão nos pênaltis e cai para Itália na Copa sub-17",
-      "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/brasil-x-italia-como-foi-o-jogo-quartas-de-final-copa-sub-17.ghtm"
+      "url": "https://ge.globo.com/pr/futebol/noticia/2026/12/07/goleiro-do-flamengo-pega-tres-penaltis-mas-brasil-e-eliminado-no-mundial-sub-17-veja-os-lances.ghtml"
      },
      {
       "titulo": "Patetuci lamenta eliminação na Copa do Mundo Sub-17, mas destaca campanha e enaltece geração",
       "fonte": "CBF",
       "url": "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/patetuci-lamenta-eliminacao-na-copa-do-mundo-sub-17-mas-destaca-campanha-e-enaltece-geracao"
+     },
+     {
+      "titulo": "Brasil x Itália: onde assistir ao vivo, horário e escalações do jogo pelas quartas do Mundial sub-17",
+      "fonte": "Gazeta Esportiva",
+      "url": "https://www.gazetaesportiva.com/times/brasil/brasil-x-italia-onde-assistir-ao-vivo-horario-e-escalacoes-do-jogo-pelas-quartas-do-mundial-sub-17/"
      }
     ]
    },
@@ -4435,8 +4481,8 @@
    },
    {
     "termo": "benefício",
-    "trafego": "200+",
-    "volume": 200,
+    "trafego": "500+",
+    "volume": 500,
     "quando": "2026-12-07T23:40:00+00:00",
     "noticias": [
      {
@@ -4643,25 +4689,117 @@
   ],
   "SP": [
    {
+    "termo": "miami heat",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-08T00:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Heat rule Antetokounmpo out vs. Pacers with toe soreness",
+      "fonte": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+     },
+     {
+      "titulo": "Injury Notes: Giannis, Curry, Grizzlies, Barrett, Giddey",
+      "fonte": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html"
+     },
+     {
+      "titulo": "GAME THREAD: Miami Heat (14-7) seek fifth straight win, visit Indiana Pacers (8-14) without Giannis Antetokounmpo",
+      "fonte": "Hot Hot Hoops",
+      "url": "https://hothothoops.com/2026/12/07/game-thread-miami-heat-14-7-seek-fifth-straight-win-visit-indiana-pacers-8-14-without-giannis-antetokounmpo/"
+     }
+    ]
+   },
+   {
+    "termo": "superliga masculina",
+    "trafego": "100+",
+    "volume": 100,
+    "quando": "2026-12-08T00:50:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Praia Clube bate Cruzeiro no tie-break e vence segunda seguida na Superliga Masculina",
+      "fonte": "ge",
+      "url": "https://ge.globo.com/mg/triangulo-mineiro/volei/noticia/2026/12/07/praia-clube-bate-cruzeiro-no-tie-break-e-vence-segunda-seguida-na-superliga-masculina.ghtml"
+     },
+     {
+      "titulo": "Fora de casa, Praia Clube vence o Cruzeiro na Superliga masculina",
+      "fonte": "LANCE!",
+      "url": "https://www.lance.com.br/volei/ao-vivo-acompanhe-cruzeiro-x-praia-clube-pela-superliga-masculina.html"
+     },
+     {
+      "titulo": "Recuperado, Wallace reforça o Sada Cruzeiro no clássico contra o Praia Clube",
+      "fonte": "O Tempo",
+      "url": "https://www.otempo.com.br/sports/volei/2026/12/7/recuperado-wallace-reforca-o-sada-cruzeiro-no-classico-contra-o-praia-clube"
+     }
+    ]
+   },
+   {
+    "termo": "bulls x nets",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-08T00:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Chicago Bulls x Brooklyn Nets: onde assistir, horário e campanha na NBA",
+      "fonte": "365Scores",
+      "url": "https://www.365scores.com/pt-br/news/magazine/chicago-bulls-x-brooklyn-nets-onde-assistir-horario-nba/"
+     },
+     {
+      "titulo": "Brooklyn Nets x Chicago Bulls: onde assistir ao vivo e horário do jogo da NBA",
+      "fonte": "Revista Oeste",
+      "url": "https://revistaoeste.com/esporte/brooklyn-nets-chicago-bulls-onde-assistir-nba-07-12-2026/"
+     },
+     {
+      "titulo": "Bulls, Nets each feeling confident after early-season struggles",
+      "fonte": "KNBR",
+      "url": "https://www.thesportsleader.com/2026/12/06/bulls-nets-each-feeling-confident-after-early-season-struggles/"
+     }
+    ]
+   },
+   {
+    "termo": "seahawks x cowboys",
+    "trafego": "200+",
+    "volume": 200,
+    "quando": "2026-12-08T00:40:00+00:00",
+    "noticias": [
+     {
+      "titulo": "Seahawks x Cowboys: 'Cornerback' de elite, Porter Jr. mira Smith-Njigba",
+      "fonte": "DAZN",
+      "url": "https://www.dazn.com/pt-BR/news/american-football/seahawks-x-cowboys-cornerback-de-elite-porter-jr-mira-smith-njigba/qt2gqp5ydhot1pwr0d1zqnjyg"
+     },
+     {
+      "titulo": "Seattle Seahawks x Dallas Cowboys: horário de início, palpite e como assistir ao vivo pelo DAZN",
+      "fonte": "DAZN",
+      "url": "https://www.dazn.com/pt-BR/news/american-football/seattle-seahawks-x-dallas-cowboys-horario-de-inicio-palpite-e-como-assistir-ao-vivo-pelo-dazn/gtvystcwtmny1r4fdxl69lrfi"
+     },
+     {
+      "titulo": "Cowboys vs. Seahawks: Porter Jr., o 'cornerback dominante', de olho em Smith-Njigba",
+      "fonte": "DAZN",
+      "url": "https://www.dazn.com/pt-PT/news/futebol-americano/cowboys-seahawks-porter-jr-vs-smith-njigba-mnf-semana-13/3vpsqurno29814pmp2vr429zn"
+     }
+    ]
+   },
+   {
     "termo": "raptors x hornets",
     "trafego": "200+",
     "volume": 200,
     "quando": "2026-12-08T00:30:00+00:00",
     "noticias": [
      {
-      "titulo": "Licensable picture: SPD Caucus Meeting",
+      "titulo": "Licensable picture: NBA: Charlotte Hornets at Toronto Raptors",
       "fonte": "Reuters Connect",
-      "url": "https://www.reutersconnect.com/item/spd-caucus-meeting/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBINUVZQUs"
+      "url": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzg5MjM"
      },
      {
-      "titulo": "Licensable picture: Hibernian v Rangers William Hill Premiership",
+      "titulo": "Licensable picture: NBA: Charlotte Hornets at Toronto Raptors",
       "fonte": "Reuters Connect",
-      "url": "https://www.reutersconnect.com/item/hibernian-v-rangers-william-hill-premiership/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwTU1JT1g"
+      "url": "https://www.reutersconnect.com/item/nba-charlotte-hornets-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzg5Mjg"
      },
      {
-      "titulo": "Licensable picture: Hibernian v Rangers William Hill Premiership",
+      "titulo": "NBA: Golden State Warriors at New Orleans Pelicans",
       "fonte": "Reuters Connect",
-      "url": "https://www.reutersconnect.com/item/hibernian-v-rangers-william-hill-premiership/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwTU1IWVc"
+      "url": "https://www.reutersconnect.com/item/nba-golden-state-warriors-at-new-orleans-pelicans/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Mzg4NjQ"
      }
     ]
    },
@@ -4677,21 +4815,21 @@
       "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/monaco-de-filipe-luis-vence-a-terceira-seguida-e-espanta-a-instabilidade-veja-os-gols.ghtml"
      },
      {
+      "titulo": "Transmissão ao vivo de Monaco x Angers pelo Francês: veja onde assistir",
+      "fonte": "UOL",
+      "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/05/transmissao-ao-vivo-de-monaco-x-angers-pelo-frances-veja-onde-assistir.ghtm"
+     },
+     {
       "titulo": "Monaco - Angers 0 - 1 | CHUTE - Amine Sbaï",
       "fonte": "GZH",
       "url": "https://gauchazh.clicrbs.com.br/esportes/noticia/2026/12/monaco-angers-0-1-chute-amine-sbai-cmxav906h023r0164y0q8yuq4.html"
-     },
-     {
-      "titulo": "Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês",
-      "fonte": "Gazeta Esportiva",
-      "url": "https://www.gazetaesportiva.com/times/monaco/monaco-vence-o-angers-de-virada-e-volta-ao-g3-do-campeonato-frances/"
      }
     ]
    },
    {
     "termo": "pelicans x warriors",
-    "trafego": "500+",
-    "volume": 500,
+    "trafego": "1000+",
+    "volume": 1000,
     "quando": "2026-12-08T00:10:00+00:00",
     "noticias": [
      {
@@ -4700,14 +4838,14 @@
       "url": "https://www.otempo.com.br/sports/basquete/nba/2026/12/7/nba-tem-warriors-x-pelicans-e-mais-tres-jogos-nesta-segunda-veja-onde-assistir"
      },
      {
-      "titulo": "Golden State Warriors x New Orleans Pelicans: onde assistir ao vivo e horário do jogo da NBA",
-      "fonte": "Revista Oeste",
-      "url": "https://revistaoeste.com/esporte/golden-state-warriors-new-orleans-pelicans-onde-assistir-nba-07-12-2026/"
-     },
-     {
       "titulo": "New Orleans Pelicans x Golden State Warriors: onde assistir, horário e campanha na NBA",
       "fonte": "شبكة تواصل الإخبارية",
       "url": "https://twaslnews1.twaslnews.com/9073240/"
+     },
+     {
+      "titulo": "Golden State Warriors x New Orleans Pelicans: onde assistir ao vivo e horário do jogo da NBA",
+      "fonte": "Revista Oeste",
+      "url": "https://revistaoeste.com/esporte/golden-state-warriors-new-orleans-pelicans-onde-assistir-nba-07-12-2026/"
      }
     ]
    },
@@ -4746,14 +4884,14 @@
       "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/dia-8-de-dezembro-e-feriado-veja-quais-capitais-terao-folga.ghtml"
      },
      {
-      "titulo": "Feriado homenageia Nossa Senhora da Conceição nesta terça-feira",
-      "fonte": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/feriado-homenageia-nossa-senhora-da-conceicao-nesta-terca-feira"
-     },
-     {
       "titulo": "Trânsito em BH terá interdições no feriado; veja ruas afetadas e desvios",
       "fonte": "SouBH",
       "url": "https://soubh.uai.com.br/noticias/transito/transito-em-bh-tera-interdicoes-no-feriado-veja-ruas-afetadas-e-desvios/"
+     },
+     {
+      "titulo": "Feriado homenageia Nossa Senhora da Conceição nesta terça-feira",
+      "fonte": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/feriado-homenageia-nossa-senhora-da-conceicao-nesta-terca-feira"
      }
     ]
    },
@@ -4777,98 +4915,6 @@
       "titulo": "INSS: idosos podem se aposentar com menos de 15 anos de contribuição",
       "fonte": "DOL",
       "url": "https://dol.com.br/noticias/brasil/970383/inss-idosos-podem-se-aposentar-com-menos-de-15-anos-de-contribuicao"
-     }
-    ]
-   },
-   {
-    "termo": "sophie charlotte",
-    "trafego": "500+",
-    "volume": 500,
-    "quando": "2026-12-07T23:50:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Quem é Patrick Pessoa, professor de filosofia que casou com Camila Pitanga",
-      "fonte": "VEJA RIO",
-      "url": "https://vejario.abril.com.br/beira-mar/patrick-pessoa-camila-pitanga/"
-     },
-     {
-      "titulo": "De Alexandre Herchcovitch à Matières Fécales: Os 3 looks de noiva de Camila Pitanga",
-      "fonte": "FFW",
-      "url": "https://ffw.com.br/noticias/moda/de-alexandre-herchcovitch-a-matieres-fecales-os-3-looks-de-noiva-de-camila-pitanga/"
-     },
-     {
-      "titulo": "Camila Pitanga se casa com Patrick Pessoa e recebe ex Igor Ângelkorte",
-      "fonte": "Gshow",
-      "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/ex-de-camila-pitanga-igor-angelkorte-vai-ao-casamento-da-atriz-com-atual-namorada.ghtml"
-     }
-    ]
-   },
-   {
-    "termo": "vanderlei luxemburgo",
-    "trafego": "500+",
-    "volume": 500,
-    "quando": "2026-12-07T23:40:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Vanderlei Luxemburgo aponta melhor técnico do Brasil: 'Ninguém fala'",
-      "fonte": "LANCE!",
-      "url": "https://www.lance.com.br/fora-de-campo/vanderlei-luxemburgo-aponta-melhor-tecnico-do-brasil-ninguem-fala.html"
-     },
-     {
-      "titulo": "Luxemburgo elege Renato Gaúcho o melhor técnico do Brasil",
-      "fonte": "SpaceMoney",
-      "url": "https://www.spacemoney.com.br/esportes/vanderlei-luxemburgo-elege-renato-gaucho-melhor-tecnico/"
-     },
-     {
-      "titulo": "Luxemburgo diz ter vontade de trabalhar em três clubes brasileiros e um deles é o Inter",
-      "fonte": "Zona Mista",
-      "url": "https://zonamista.com.br/luxemburgo-diz-ter-vontade-de-trabalhar-em-tres-clubes/"
-     }
-    ]
-   },
-   {
-    "termo": "mariana ximenes",
-    "trafego": "200+",
-    "volume": 200,
-    "quando": "2026-12-07T23:40:00+00:00",
-    "noticias": [
-     {
-      "titulo": "‘Quem ama cuida’: Pedro toma decisão após descobrir novo podre do pai",
-      "fonte": "O GLOBO",
-      "url": "https://oglobo.globo.com/play/novelas/noticia/2026/12/06/quem-ama-cuida-pedro-toma-decisao-apos-descobrir-novo-podre-do-pai.ghtml"
-     },
-     {
-      "titulo": "O que Fábia fará por Dora abrirá caminho para virada final em Quem Ama Cuida",
-      "fonte": "Notícias da TV",
-      "url": "https://noticiasdatv.uol.com.br/noticia/novelas/o-que-fabia-fara-por-dora-abrira-caminho-para-virada-final-em-quem-ama-cuida-160491"
-     },
-     {
-      "titulo": "Mariana Ximenes valoriza a autonomia de Dora, em 'Quem Ama Cuida'",
-      "fonte": "liberal.com.br",
-      "url": "https://liberal.com.br/cultura/cultura/mariana-ximenes-valoriza-a-autonomia-de-dora-em-quem-ama-cuida"
-     }
-    ]
-   },
-   {
-    "termo": "ricardinho",
-    "trafego": "2000+",
-    "volume": 2000,
-    "quando": "2026-12-07T23:30:00+00:00",
-    "noticias": [
-     {
-      "titulo": "Ricardinho é o novo executivo de futebol do Corinthians para 2027 | Ge",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/07/corinthians-contrata-ricardinho-para-ser-o-novo-executivo-de-futebol.ghtml"
-     },
-     {
-      "titulo": "Samir Carvalho: Corinthians negocia com Ricardinho e avalia dois executivos em 2027",
-      "fonte": "UOL",
-      "url": "https://www.uol.com.br/esporte/colunas/samir-carvalho/2026/12/07/corinthians-negocia-com-ricardinho-e-avalia-dois-executivos-em-2027.htm"
-     },
-     {
-      "titulo": "Ricardinho, novo executivo do Corinthians, envia mensagem à torcida: \"Aceitei com muito prazer\"",
-      "fonte": "ge",
-      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/07/ricardinho-novo-executivo-do-corinthians-envia-mensagem-a-torcida-aceitei-com-muito-prazer.ghtml"
      }
     ]
    }
@@ -5002,377 +5048,377 @@
  },
  "youtube": [
   {
-   "id": "93ZYshEXzak",
-   "titulo": "Simaria - Problema (Ao Vivo)",
-   "canal": "Simaria",
-   "views": 252837,
-   "publicado": "2026-12-07T14:00:23Z"
+   "id": "GMazzWfC26k",
+   "titulo": "Netto Brito, Luan Pereira - Mega Hair (Ao Vivo) [Letra]",
+   "canal": "Nós Cantamos",
+   "views": 11853,
+   "publicado": "2026-12-07T17:00:29Z"
   },
   {
    "id": "GBmLNRQM9xs",
    "titulo": "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
    "canal": "Sony Pictures Brasil",
-   "views": 548376,
+   "views": 567862,
    "publicado": "2026-12-07T15:08:23Z"
   },
   {
    "id": "1l7SEsXat2U",
    "titulo": "É HORA DE ENFRENTAR O PROTÓTIPO! Poppy Playtime #5",
    "canal": "Felipe Neto Joga",
-   "views": 687436,
+   "views": 719981,
    "publicado": "2026-12-07T15:00:31Z"
   },
   {
-   "id": "GMazzWfC26k",
-   "titulo": "Netto Brito, Luan Pereira - Mega Hair (Ao Vivo) [Letra]",
-   "canal": "Nós Cantamos",
-   "views": 10607,
-   "publicado": "2026-12-07T17:00:29Z"
+   "id": "93ZYshEXzak",
+   "titulo": "Simaria - Problema (Ao Vivo)",
+   "canal": "Simaria",
+   "views": 257925,
+   "publicado": "2026-12-07T14:00:23Z"
   },
   {
    "id": "OHL_fhyJGQk",
    "titulo": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
    "canal": "Warner Bros.",
-   "views": 824472,
+   "views": 857422,
    "publicado": "2026-12-07T18:00:20Z"
   },
   {
    "id": "q7fn-0QZ2OQ",
    "titulo": "Sobrevivi na Civilização do Morph no Minecraft!",
    "canal": "ProbIems",
-   "views": 531189,
+   "views": 543321,
    "publicado": "2026-12-07T13:00:16Z"
   },
   {
    "id": "AfpA5X9vwC8",
    "titulo": "100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 | Louvor e Adoração, Fé, Poder de Deus",
    "canal": "Hinos de Adoração",
-   "views": 89341,
+   "views": 89606,
    "publicado": "2026-12-07T20:27:25Z"
   },
   {
    "id": "_UAOqFFMjC8",
    "titulo": "VINGADORES DOOMSDAY COM TOBEY HOMEM-ARANHA EM NOVO TEASER",
    "canal": "Miguel Lokia",
-   "views": 10438,
+   "views": 18641,
    "publicado": "2026-12-07T22:15:03Z"
   },
   {
    "id": "jddHF6wpja8",
    "titulo": "Adoptado por FAMILIA SONIC REALISTA en Minecraft!",
    "canal": "Dagar",
-   "views": 837441,
+   "views": 895142,
    "publicado": "2026-12-07T19:04:42Z"
   },
   {
    "id": "0YUf_KhU1-U",
    "titulo": "Bruno Rosa - Primeiro De Abril / A Culpa É Sua (DVD Moda Que Não Sai De Moda)",
    "canal": "Bruno Rosa Oficial",
-   "views": 259386,
+   "views": 260302,
    "publicado": "2026-12-04T14:59:13Z"
   },
   {
    "id": "XMTacD4ggPg",
    "titulo": "[NOVAS IMAGENS] Steve, Thor, Coisa e Ciclope | Vingadores: Doomsday",
    "canal": "Minha Sessão | Filmes, Séries e Cultura Pop Nerd",
-   "views": 64927,
+   "views": 71652,
    "publicado": "2026-12-07T16:17:24Z"
   },
   {
    "id": "bQIdLb_jJFw",
    "titulo": "MENINOS VS MENINAS: QUEM SERÁ QUE GANHOU? 😱👗",
    "canal": "Mundo Torajo Jovem",
-   "views": 165895,
+   "views": 213205,
    "publicado": "2026-12-07T21:30:36Z"
   },
   {
    "id": "IL9Lc-pz8dI",
    "titulo": "JULLIANY SOUZA - DEUS TANTO NOS AMOU (AO VIVO)",
    "canal": "Julliany Souza",
-   "views": 79206,
+   "views": 82935,
    "publicado": "2026-12-07T15:00:08Z"
   },
   {
    "id": "Bnu44JxKfbw",
    "titulo": "Matador de Aluguel 2 | Teaser Oficial | Prime Video",
    "canal": "Prime Video Brasil",
-   "views": 76241,
+   "views": 79638,
    "publicado": "2026-12-07T14:00:08Z"
   },
   {
-   "id": "X6Z4O1tTuq8",
-   "titulo": "EU ABRI UM LOJA DE PLANTAS, MAS EU ACHO QUE ELAS QUEREM ME MATAR!",
-   "canal": "Jazzghost",
-   "views": 2454722,
-   "publicado": "2026-12-06T15:00:02Z"
+   "id": "QD3VoEsr2o4",
+   "titulo": "GTA 6 - Desci uma CACHOEIRA no MUNDO ABERTO!",
+   "canal": "LipaoGamer",
+   "views": 242616,
+   "publicado": "2026-12-07T14:00:25Z"
   },
   {
    "id": "0eEKka7Vx-U",
    "titulo": "♪ Enjin (Gachiakuta) - PASSA O RODO | AniRap e @ishidaoficial",
    "canal": "AniRap",
-   "views": 373206,
+   "views": 378315,
    "publicado": "2026-12-06T21:00:08Z"
   },
   {
    "id": "aOFKtvY62eE",
    "titulo": "MATADOR DE ALUGUEL 2 Trailer Dublado Oficial (2027) Jake Gyllenhaal",
    "canal": "Boxoffice Trailers em Português",
-   "views": 41244,
+   "views": 42853,
    "publicado": "2026-12-07T14:09:28Z"
   },
   {
-   "id": "QD3VoEsr2o4",
-   "titulo": "GTA 6 - Desci uma CACHOEIRA no MUNDO ABERTO!",
-   "canal": "LipaoGamer",
-   "views": 231249,
-   "publicado": "2026-12-07T14:00:25Z"
+   "id": "X6Z4O1tTuq8",
+   "titulo": "EU ABRI UM LOJA DE PLANTAS, MAS EU ACHO QUE ELAS QUEREM ME MATAR!",
+   "canal": "Jazzghost",
+   "views": 2476642,
+   "publicado": "2026-12-06T15:00:02Z"
   },
   {
-   "id": "MyNQKAH30N8",
-   "titulo": "Ferrugem - Sufoco (Legado: Ferrugem Canta Alcione)",
-   "canal": "Ferrugem",
-   "views": 7722,
-   "publicado": "2026-12-07T21:00:13Z"
+   "id": "zbX0rOT4swc",
+   "titulo": "Zé Felipe, @felipeamorim, @AcerteiProducõess - Aí Bebê (Clipe Oficial)",
+   "canal": "Zé Felipe",
+   "views": 11527,
+   "publicado": "2026-12-07T23:12:26Z"
   },
   {
    "id": "1Vm-_Ywu5gw",
    "titulo": "VOUGHT RISING: A verdadeira origem dos monstros de The Boys — Trailer 2 Explicado",
    "canal": "Gustavo Cunha",
-   "views": 25246,
+   "views": 27021,
    "publicado": "2026-12-07T17:40:53Z"
   },
   {
    "id": "YMZuyPV4nI8",
    "titulo": "JOGOS SINISTROS! - HANDS OVER COM OS AMIGOS",
    "canal": "alanzoka",
-   "views": 359070,
+   "views": 381277,
    "publicado": "2026-12-07T15:00:42Z"
   },
   {
-   "id": "zbX0rOT4swc",
-   "titulo": "Zé Felipe, @felipeamorim, @AcerteiProducõess - Aí Bebê (Clipe Oficial)",
-   "canal": "Zé Felipe",
-   "views": 9723,
-   "publicado": "2026-12-07T23:12:26Z"
+   "id": "MyNQKAH30N8",
+   "titulo": "Ferrugem - Sufoco (Legado: Ferrugem Canta Alcione)",
+   "canal": "Ferrugem",
+   "views": 9193,
+   "publicado": "2026-12-07T21:00:13Z"
   },
   {
    "id": "WJd4WJZ39gw",
    "titulo": "Season 6: Chasing Shadows Launch Trailer | Overwatch",
    "canal": "PlayOverwatch",
-   "views": 418583,
+   "views": 430826,
    "publicado": "2026-12-07T19:00:04Z"
   },
   {
-   "id": "U22wAjekqUM",
-   "titulo": "Minha CRUSH é FAMOSA em SEGREDO e DESCOBRI sua IDENTIDADE 😳💗 | Animação de Roblox",
-   "canal": "Custki",
-   "views": 86789,
-   "publicado": "2026-12-07T19:05:37Z"
+   "id": "yAQJT8TNwDo",
+   "titulo": "Escolinha no Gilla Vr (Eu sou o professor)",
+   "canal": "Bitgamer",
+   "views": 58467,
+   "publicado": "2026-12-07T22:17:13Z"
   },
   {
    "id": "wTHUgnLf4WY",
    "titulo": "Basara - Bakayaro, Konoyaro! | Killer Bee (Naruto Shippuden)",
    "canal": "Basara",
-   "views": 28865,
+   "views": 34499,
    "publicado": "2026-12-07T21:00:09Z"
   }
  ],
  "fontes": {
   "youtube": {
-   "em": "2026-12-08T00:44:37+00:00",
+   "em": "2026-12-08T01:07:57+00:00",
    "dados": [
     {
-     "id": "93ZYshEXzak",
-     "titulo": "Simaria - Problema (Ao Vivo)",
-     "canal": "Simaria",
-     "views": 252837,
-     "publicado": "2026-12-07T14:00:23Z"
+     "id": "GMazzWfC26k",
+     "titulo": "Netto Brito, Luan Pereira - Mega Hair (Ao Vivo) [Letra]",
+     "canal": "Nós Cantamos",
+     "views": 11853,
+     "publicado": "2026-12-07T17:00:29Z"
     },
     {
      "id": "GBmLNRQM9xs",
      "titulo": "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
      "canal": "Sony Pictures Brasil",
-     "views": 548376,
+     "views": 567862,
      "publicado": "2026-12-07T15:08:23Z"
     },
     {
      "id": "1l7SEsXat2U",
      "titulo": "É HORA DE ENFRENTAR O PROTÓTIPO! Poppy Playtime #5",
      "canal": "Felipe Neto Joga",
-     "views": 687436,
+     "views": 719981,
      "publicado": "2026-12-07T15:00:31Z"
     },
     {
-     "id": "GMazzWfC26k",
-     "titulo": "Netto Brito, Luan Pereira - Mega Hair (Ao Vivo) [Letra]",
-     "canal": "Nós Cantamos",
-     "views": 10607,
-     "publicado": "2026-12-07T17:00:29Z"
+     "id": "93ZYshEXzak",
+     "titulo": "Simaria - Problema (Ao Vivo)",
+     "canal": "Simaria",
+     "views": 257925,
+     "publicado": "2026-12-07T14:00:23Z"
     },
     {
      "id": "OHL_fhyJGQk",
      "titulo": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
      "canal": "Warner Bros.",
-     "views": 824472,
+     "views": 857422,
      "publicado": "2026-12-07T18:00:20Z"
     },
     {
      "id": "q7fn-0QZ2OQ",
      "titulo": "Sobrevivi na Civilização do Morph no Minecraft!",
      "canal": "ProbIems",
-     "views": 531189,
+     "views": 543321,
      "publicado": "2026-12-07T13:00:16Z"
     },
     {
      "id": "AfpA5X9vwC8",
      "titulo": "100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 | Louvor e Adoração, Fé, Poder de Deus",
      "canal": "Hinos de Adoração",
-     "views": 89341,
+     "views": 89606,
      "publicado": "2026-12-07T20:27:25Z"
     },
     {
      "id": "_UAOqFFMjC8",
      "titulo": "VINGADORES DOOMSDAY COM TOBEY HOMEM-ARANHA EM NOVO TEASER",
      "canal": "Miguel Lokia",
-     "views": 10438,
+     "views": 18641,
      "publicado": "2026-12-07T22:15:03Z"
     },
     {
      "id": "jddHF6wpja8",
      "titulo": "Adoptado por FAMILIA SONIC REALISTA en Minecraft!",
      "canal": "Dagar",
-     "views": 837441,
+     "views": 895142,
      "publicado": "2026-12-07T19:04:42Z"
     },
     {
      "id": "0YUf_KhU1-U",
      "titulo": "Bruno Rosa - Primeiro De Abril / A Culpa É Sua (DVD Moda Que Não Sai De Moda)",
      "canal": "Bruno Rosa Oficial",
-     "views": 259386,
+     "views": 260302,
      "publicado": "2026-12-04T14:59:13Z"
     },
     {
      "id": "XMTacD4ggPg",
      "titulo": "[NOVAS IMAGENS] Steve, Thor, Coisa e Ciclope | Vingadores: Doomsday",
      "canal": "Minha Sessão | Filmes, Séries e Cultura Pop Nerd",
-     "views": 64927,
+     "views": 71652,
      "publicado": "2026-12-07T16:17:24Z"
     },
     {
      "id": "bQIdLb_jJFw",
      "titulo": "MENINOS VS MENINAS: QUEM SERÁ QUE GANHOU? 😱👗",
      "canal": "Mundo Torajo Jovem",
-     "views": 165895,
+     "views": 213205,
      "publicado": "2026-12-07T21:30:36Z"
     },
     {
      "id": "IL9Lc-pz8dI",
      "titulo": "JULLIANY SOUZA - DEUS TANTO NOS AMOU (AO VIVO)",
      "canal": "Julliany Souza",
-     "views": 79206,
+     "views": 82935,
      "publicado": "2026-12-07T15:00:08Z"
     },
     {
      "id": "Bnu44JxKfbw",
      "titulo": "Matador de Aluguel 2 | Teaser Oficial | Prime Video",
      "canal": "Prime Video Brasil",
-     "views": 76241,
+     "views": 79638,
      "publicado": "2026-12-07T14:00:08Z"
     },
     {
-     "id": "X6Z4O1tTuq8",
-     "titulo": "EU ABRI UM LOJA DE PLANTAS, MAS EU ACHO QUE ELAS QUEREM ME MATAR!",
-     "canal": "Jazzghost",
-     "views": 2454722,
-     "publicado": "2026-12-06T15:00:02Z"
+     "id": "QD3VoEsr2o4",
+     "titulo": "GTA 6 - Desci uma CACHOEIRA no MUNDO ABERTO!",
+     "canal": "LipaoGamer",
+     "views": 242616,
+     "publicado": "2026-12-07T14:00:25Z"
     },
     {
      "id": "0eEKka7Vx-U",
      "titulo": "♪ Enjin (Gachiakuta) - PASSA O RODO | AniRap e @ishidaoficial",
      "canal": "AniRap",
-     "views": 373206,
+     "views": 378315,
      "publicado": "2026-12-06T21:00:08Z"
     },
     {
      "id": "aOFKtvY62eE",
      "titulo": "MATADOR DE ALUGUEL 2 Trailer Dublado Oficial (2027) Jake Gyllenhaal",
      "canal": "Boxoffice Trailers em Português",
-     "views": 41244,
+     "views": 42853,
      "publicado": "2026-12-07T14:09:28Z"
     },
     {
-     "id": "QD3VoEsr2o4",
-     "titulo": "GTA 6 - Desci uma CACHOEIRA no MUNDO ABERTO!",
-     "canal": "LipaoGamer",
-     "views": 231249,
-     "publicado": "2026-12-07T14:00:25Z"
+     "id": "X6Z4O1tTuq8",
+     "titulo": "EU ABRI UM LOJA DE PLANTAS, MAS EU ACHO QUE ELAS QUEREM ME MATAR!",
+     "canal": "Jazzghost",
+     "views": 2476642,
+     "publicado": "2026-12-06T15:00:02Z"
     },
     {
-     "id": "MyNQKAH30N8",
-     "titulo": "Ferrugem - Sufoco (Legado: Ferrugem Canta Alcione)",
-     "canal": "Ferrugem",
-     "views": 7722,
-     "publicado": "2026-12-07T21:00:13Z"
+     "id": "zbX0rOT4swc",
+     "titulo": "Zé Felipe, @felipeamorim, @AcerteiProducõess - Aí Bebê (Clipe Oficial)",
+     "canal": "Zé Felipe",
+     "views": 11527,
+     "publicado": "2026-12-07T23:12:26Z"
     },
     {
      "id": "1Vm-_Ywu5gw",
      "titulo": "VOUGHT RISING: A verdadeira origem dos monstros de The Boys — Trailer 2 Explicado",
      "canal": "Gustavo Cunha",
-     "views": 25246,
+     "views": 27021,
      "publicado": "2026-12-07T17:40:53Z"
     },
     {
      "id": "YMZuyPV4nI8",
      "titulo": "JOGOS SINISTROS! - HANDS OVER COM OS AMIGOS",
      "canal": "alanzoka",
-     "views": 359070,
+     "views": 381277,
      "publicado": "2026-12-07T15:00:42Z"
     },
     {
-     "id": "zbX0rOT4swc",
-     "titulo": "Zé Felipe, @felipeamorim, @AcerteiProducõess - Aí Bebê (Clipe Oficial)",
-     "canal": "Zé Felipe",
-     "views": 9723,
-     "publicado": "2026-12-07T23:12:26Z"
+     "id": "MyNQKAH30N8",
+     "titulo": "Ferrugem - Sufoco (Legado: Ferrugem Canta Alcione)",
+     "canal": "Ferrugem",
+     "views": 9193,
+     "publicado": "2026-12-07T21:00:13Z"
     },
     {
      "id": "WJd4WJZ39gw",
      "titulo": "Season 6: Chasing Shadows Launch Trailer | Overwatch",
      "canal": "PlayOverwatch",
-     "views": 418583,
+     "views": 430826,
      "publicado": "2026-12-07T19:00:04Z"
     },
     {
-     "id": "U22wAjekqUM",
-     "titulo": "Minha CRUSH é FAMOSA em SEGREDO e DESCOBRI sua IDENTIDADE 😳💗 | Animação de Roblox",
-     "canal": "Custki",
-     "views": 86789,
-     "publicado": "2026-12-07T19:05:37Z"
+     "id": "yAQJT8TNwDo",
+     "titulo": "Escolinha no Gilla Vr (Eu sou o professor)",
+     "canal": "Bitgamer",
+     "views": 58467,
+     "publicado": "2026-12-07T22:17:13Z"
     },
     {
      "id": "wTHUgnLf4WY",
      "titulo": "Basara - Bakayaro, Konoyaro! | Killer Bee (Naruto Shippuden)",
      "canal": "Basara",
-     "views": 28865,
+     "views": 34499,
      "publicado": "2026-12-07T21:00:09Z"
     }
    ]
   },
   "noticias": {
-   "em": "2026-12-08T00:44:37+00:00",
+   "em": "2026-12-08T01:07:57+00:00",
    "dados": {
     "destaques": [
      {
-      "titulo": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNmpJV2s2VFZnYmllZVdiM2hEMEpfdzFyVUJ6Mjc1WWZiZ2NJRjRQNnpQY1J4MUV5Z2lDdDBJbEpnVDVpb0czaEtCYlV0ekRTRG5XbmswRDZjekEtMzFETVJLQTRMZ3dLcVVuZ2s4cTNoMlRaaE9GQVlGdkhwY3FBdjdoMFZyeVZSN1YzakxsREFwR3V0V0c5UzV30gGoAUFVX3lxTE1GZGVNcTRtRTFNZXVHb0l3SUhxN0VHNXA3VE0yckNXeUhkZlhkVVdQUEZyb0d2UzVOamRXSnNHdjBaZ1RSM1FHaVFqRm1BNnN2THVBUlN4VEs0eEREQ2hyczNDYmEyUGRwbzRsYTRRdGNXWXVMQ3NXdTcyTWdUd3RITGhBaUpSdWxBTERNQkxJczJpRkd0STk4YW5uaVRNRHNRWkR6Nmp3NQ?oc=5",
-      "quando": "2026-12-07T20:44:42+00:00"
+      "titulo": "Ricardinho é o novo executivo de futebol do Corinthians para 2027 | Ge",
+      "fonte": "ge",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdDJRZGo0VmJhZnZaeVVqdkNZbHVsUjVta0Mwc1VXdDVCQ3VnRVdSRjBGTGZZSHotQWRXOFJDMEFRT3l3dHlKbXRrZ0pJS3BObWpQd3hBT1YzUy1UX2hWYXFWdjRzRGdUWE9xMGJYdEZUb1k1ZTV2R19HcWtfRW5faHlHY2VGRy1lTVF3dXBaRklQN1RkUXRmc3lZN2NZR1V3aWpBV1d1ald4REhjSkdZQ0tESml6cmpmZDNiWnRDTWJMUzhSdjNGMXdlMlp0dFlSODJkSmJ6Yw?oc=5",
+      "quando": "2026-12-07T23:09:01+00:00"
      },
      {
-      "titulo": "Não há crise fiscal estrita no Brasil, diz Felipe Salto, cotado para equipe de Trabuco na Fazenda",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGxuWVdCWTdzZWNPQm5kZFZ2RkFpekJ3YnN6TFZBRDNmRllMMWxRcFQ5MHpjbktnZEdFMER1UGd6TThkRE9qRGR2RmZoaW1VSkc3X05BczVUTGs3eWQtTDVnR1UtOUtwZ1E1RUpNVGp0cmR1OTVWSkR3RTRVS3VOQUEyRE92SnBqblJ3R0F3MmFPTHlVVGlZLXVqV0hHUHhhdkt4T3Fvc3UyOF9pOHVQcXNXcWE4a1pZZjRkRTZyamZkOV9TcGhvdWQybmd2eG5COXdYTmRfYWFtX09UOHFQdw?oc=5",
-      "quando": "2026-12-07T18:47:00+00:00"
+      "titulo": "Ajuste fiscal: Congresso não deve aceitar corte de 30% em emendas, diz relator do Orçamento",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTnNkbmEyWjBwQWZnbVNCekg0Z0xCeUxUMS03YS1GRWMxZG4zaGhBMVI0UkdMUnVpM1lhN2UtTkxkUzNINkQ3Y2JldHpLcHF3OW9BZThDU3pETVl1NWYxWUxPazhJWnVPTm1sV2o2b28yYmU0bjUwNk1femNRcUVGUnZseS03amxnYjJqaGNMNFBMenBvQ290UFduNzU2bTIxbjVXNnh6N2xFSFZzNmJkSjRHZjZPR1BhWFdJZU1LZnNxWEHSAcgBQVVfeXFMTm1UTUlod21XTG1KS3RUM1BaYlpJU1dBX0hybnFNcGlOOW5IVnJTUzNzNmJJdGdVUzhxdmxJMWRfWDRJN2wyNVFaMFYxNDd5MzFJN0xfN2wwc0lYQ3h6UnRnWkZJZFRsekNPWDM4NFZTNV85a0NPcUhHa1hjRnhMRFRxcHVGTlMteDZySFBXSVhmWmx2MjU3OVFCTVRxcjl5eV9FV1lxaURsbXEwNjFkOGJOYWhrcEVuLS05REg5ODJvdDg5QTcwWDc?oc=5",
+      "quando": "2026-12-07T21:19:28+00:00"
      },
      {
       "titulo": "Mulher no STF: 'Não acho que tenha de ser feito', diz Gilmar Mendes sobre indicação de Lula",
@@ -5387,16 +5433,16 @@
       "quando": "2026-12-07T09:04:35+00:00"
      },
      {
-      "titulo": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
-      "fonte": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0JBRTNndG4wMTNOZnJZS1lhSTJLVlNpXy1zRGRPSU1jZDhiSU9NWkloR1BhZ0ItdWxJUE43eElwUFJSRGFGa2p3WWhlM3JhMmdwckE4SjlCeURfUzhFQ2VJM0w4QlB1a3AzYjFvZ3pWRGx1V0FQOExCdkN3a0dkZVNWY1NBdHFhWEY1WVBDY29zOHdheThCVXpFcmRSbDhfN3VaVTNzQkg1Y2hVTWVtUHY5RXPSAboBQVVfeXFMUFhYclNDWlZRMlJKcjM5Sng4RHk3aDh5cFR1TE8zX3ctU3pGM3YwMTRPeFZqdmRWZlRlbGNUWXNtVC1Zdnlfdldaekwya3lzUk1ySDlGWjNkaEprTE5xLVFmem5DZEZFUUtHazFEZ0NOeDd3YUV6QjRDV3RMNlhYUGJTZDZPaHZmUHhlN2FHelFWdGc5TDBjZURGbENRd1RsYTlqeXBfelBpME9vSUxZeWVNYUNKRVUwRnZn?oc=5",
-      "quando": "2026-12-07T15:44:00+00:00"
+      "titulo": "Não há crise fiscal estrita no Brasil, diz Felipe Salto, cotado para equipe de Trabuco na Fazenda",
+      "fonte": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaGxuWVdCWTdzZWNPQm5kZFZ2RkFpekJ3YnN6TFZBRDNmRllMMWxRcFQ5MHpjbktnZEdFMER1UGd6TThkRE9qRGR2RmZoaW1VSkc3X05BczVUTGs3eWQtTDVnR1UtOUtwZ1E1RUpNVGp0cmR1OTVWSkR3RTRVS3VOQUEyRE92SnBqblJ3R0F3MmFPTHlVVGlZLXVqV0hHUHhhdkt4T3Fvc3UyOF9pOHVQcXNXcWE4a1pZZjRkRTZyamZkOV9TcGhvdWQybmd2eG5COXdYTmRfYWFtX09UOHFQdw?oc=5",
+      "quando": "2026-12-07T18:47:00+00:00"
      },
      {
-      "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjhfd3VOM2ZYUzdWTVZKN1VWckYzdHZlVEpwczNmSERYVGZmUEtDaVg4UDhMM2VrakZMMmNCRVhLTGRndEJlSmFGUEhyVXUtdTQydWo2T2JIVjhsSWt1SkRLSUx1dTRqQmwwcW1QRk0yVGRsSkxvT216ZUQyYWFhSVVIb3g2YmRycG01NkxFY1U1VjFsNG1IMVVJelVUTzZRX1RlM0dyMThucXcyM0xmMmFoUm9QbTM4Njd4bVFB?oc=5",
-      "quando": "2026-12-07T12:05:51+00:00"
+      "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1NTUGJYVmdRYVN0VHdkSlcyUGU5eGE3SEhBREp3VENnYzU0UGhJQUVaYlhlLXdJYWxPbFpTZlk3LUctQUVYTGUwalFEWGdGd2hJSHdiVzlSVE9FV2pzdUd0LVZONTNwZjRCSzVWbzNJc1RBY0ZGZUdmM2lWRElyU2lWQWFNemZQQThRbDRuSUdIRG1LNzl1NjFHZ0dBS2Y0Z2EyejlJOEZrdmpLZm1ZLTE2Z3hBSlZRWExVU05sOXNINmxtNllZUkpRMUFyYTBQU0JTVW9vRGE3TVJGVC1WZUJwbS00dFJCaXFNbDg3N1BBeVNaVHhrdUhjV1pTZlMx?oc=5",
+      "quando": "2026-12-07T14:36:09+00:00"
      },
      {
       "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
@@ -5405,10 +5451,16 @@
       "quando": "2026-12-07T20:58:14+00:00"
      },
      {
-      "titulo": "Senado vota projeto que pune bancos por discriminação contra políticos",
-      "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGZrc1NOOFFiX3o5T2hickExcFNNVzFyNlpCQ0ljM0JnTW5PWDU1cm5HdUozcFgtbnh3Q1hwRjNrZjI2REc5RTdWQ01aZXBUbEYzRlBNVjJTdnYtY2djcUVQVDNBMWFwenliRDJnMmhOLWc0TGx0NWVyVXhRMkVzNnNjR21lVnNkNUFaNzFIbE9ibWkwaVBuRkF2cURVdmZ6UkR3QVhCNHA2bU03RVHSAbMBQVVfeXFMUEhVV3hFUURnY2syRTI1bDhPV2tTWjVPX0w1WXNQX295c0hhMkxWQkdKOTB1MXNZdmpDTHAtb3NMcWoyTm15aDYzdHFOeTlFblJrTFhScnZFQUx3SU5fcGV2LThkSXRqZHFCdzdYX3ZDR193aGpnWHV5NE8xWWQ1VUdZZ2xmd1BYY2REbnQzMGxWYVRIbklsT3Z6WTIyTmN4QmZZaFE3WlVLaWhzOEh1cDZOYlU?oc=5",
-      "quando": "2026-12-07T17:56:17+00:00"
+      "titulo": "Homens atacam ocupação de mulheres e deixam pelo menos 10 feridas em SP",
+      "fonte": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVYySnZDbGNpUzJxME41ckZNNDJDdXQyYVhseE44b2ZyR2NUQy1yMXBHVGE0bmNqemt6bUdvNkFXcG1UVjVRMEhON3NPcVJCN3N1bmRDS2hVVndqSlhpRWdWSHViNHVLTGhLUHJoMUlqRFhmUnFoaXBWa0c2US1DTFdR?oc=5",
+      "quando": "2026-12-07T19:47:07+00:00"
+     },
+     {
+      "titulo": "Setor financeiro alerta que PL pode enfraquecer combate ao crime organizado",
+      "fonte": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeDRKNmhRTVVIczIxUTdHWGdPa2w0QktqZmZQbm1Cc1doNEFvQnFkYnd6by1HblZGMjY1SUFfdGhXRGhoVk1TQUU0LTQ1bDJmY0UtblZGUkY5X3Z2XzVFdjgwcWRCVkRhOXZBMVpiUnF1RGxWRkVPMWhtUWI5X3p6VXNlNVltTTZFUzQtT0xKR0hray1WQUZxSHRTZVZJX002U1R6VnlWRG5HU21sXy12YW12Q1c1ek5BcUlaN25YNHhkaVFvb1NzaWhteEtvdHc?oc=5",
+      "quando": "2026-12-07T21:25:50+00:00"
      },
      {
       "titulo": "Audiência termina sem acordo e greve dos rodoviários deve continuar na Grande Vitória; Justiça mantém multa diária de R$ 100 mil",
@@ -5417,22 +5469,16 @@
       "quando": "2026-12-07T17:40:28+00:00"
      },
      {
-      "titulo": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1MteDdSZ1M2NldpeHVLUU5MTUJ6b1A4UWdmUzREMHRGc1VpVF95UFRiZVRnczVNOS02Q1k5UlZQX3VXXzlfa1plZlVXMFdTTzFJVVE2SUhrSUplTlBYLVBaSlV5N3NBLWxhNmJDS3FnTTk5R0s3alNNT05wOW5waWxpTjE2RklKbHhzNUZ2VU9TeElhcTdWRTVsakRfS0VUeTdadVhDREZ1bk51UmJYaXVDZG9zRW9tUjNOTndDT0s3UjlYbDR3LUZKQXF1Tm1PUHlwOWxfSkVkYUhlZ2tNb3Vxek1HbUdiMEFZ0gH6AUFVX3lxTFA0SnNNanpZZWFfUTZiZ0JmM1VWUFFfcDlhTjBuejF4cnZQV1lQalhsVmZHSzVVRzJfRjlpZTRFUEIzQXJHbFhrY2FMQ3V1RTFFbDJVMzdHcFk1QTBKZmRraVhldThWWm5sSnE1dnktaUp6SUVhTjY2R0JrVFUzWUlZc0plaXhkNFZTazZJbUMxOXJqS05meG5vUWYwX0I3R2JiUDNJVlVsUHVLU0VDWXBOUHlwWDhyOVN4VkpPWE1uTDVET0wtaXN2Q2hGVWo5OE5RSFZwRGpRb2JOcDl3NE9rcDJ2eF91NnlvTWZ4aEtwWEdzVElkYXhqaWc?oc=5",
-      "quando": "2026-12-08T00:06:06+00:00"
-     },
-     {
       "titulo": "Israelenses expressam incertezas sobre governo proposto por Eisenkot",
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczEtci1vQm95bGtyNHVrdEpyd1gzQVM0bnFqTmotSEozcHE4WmtXREVnUFVVeHI3UDgwanNYelh5NnQ4YTY1ZUlTNnJvSXlkRTc3U1E5OHRUWW52QVJiQS1KX0RRQXhJLU05M2M4TGg3Q0tSYm1qSnM4N3QyUVJZLXh1aWcwcmF0RjFNZ2tTX1hJNG16NTNZMndNOFBYb2ZZMkg4Y1dPcDk3aHVtX2laM2JR?oc=5",
       "quando": "2026-12-07T18:45:47+00:00"
      },
      {
-      "titulo": "Extrema direita pode chegar ao poder em estado da Alemanha nesta terça (8)",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmp3V2FSbV9IQVFMel9GdXdqV0NPQ3d2b3JWc0oyZG44eGZrT2xNV3MyY2RBMklCWXpTNnN2M2UzTXpsZ2xWc1gwVFk5Z2RXUHVoaTNkNHJyX3QtU3FUVHI0R3BVWmZ2SWlmTThlcGNGd1NxNmhsN083ajNpTzMxYzZqRzZESlZvc2pRMkFSMGxJU3lfMXVReTVJVlVMaWRDNTVFUlpXTlRBZkF6TFRXclY2NzFRY1dqQmc?oc=5",
-      "quando": "2026-12-07T20:52:00+00:00"
+      "titulo": "EUA preparam corte de ajuda à Ucrânia e retirada de tropas da Europa",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1MteDdSZ1M2NldpeHVLUU5MTUJ6b1A4UWdmUzREMHRGc1VpVF95UFRiZVRnczVNOS02Q1k5UlZQX3VXXzlfa1plZlVXMFdTTzFJVVE2SUhrSUplTlBYLVBaSlV5N3NBLWxhNmJDS3FnTTk5R0s3alNNT05wOW5waWxpTjE2RklKbHhzNUZ2VU9TeElhcTdWRTVsakRfS0VUeTdadVhDREZ1bk51UmJYaXVDZG9zRW9tUjNOTndDT0s3UjlYbDR3LUZKQXF1Tm1PUHlwOWxfSkVkYUhlZ2tNb3Vxek1HbUdiMEFZ?oc=5",
+      "quando": "2026-12-08T00:06:06+00:00"
      }
     ],
     "esportes": [
@@ -5441,6 +5487,12 @@
       "fonte": "ge",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb0pvQzg1OWNQQV9GM1JLZndTbWFDVm9JUHdtLWJPMV9PTHRJaTR4TWQzdEJaV2xSeDhIbGpvbF9mcW95aDltZXQzWHFmOXl6cXRITU9XYUF4VUE2LU16UHNMMzdySGpJOFF5NFJqN1hEblM2TWR0c2xJTTZJUVl5ZG9wa2Fnb1BIV2JhZEpvU1ZuUXNEQ0daUC1Ccm81UUhLN0Znejd1aVhyVjhSOC1LXzdVOXowTGpkSV9zZllnRjZ5d2xucTY2WjRKa1RwVzdvZnAxVzZyMHE5bVRoVmNTOEZqTWpmYXQtNmlWeFpfR1IyNkl1WE9nbXJUd3VLWUEyUzdhMtIBkwJBVV95cUxPMHNib2cxd1dfeTJ5Nnc1QXVObDZNeDdsdWJ3UlAtVHpwUzRobUlHOHlSdnhGVTIzZzZPU2dGMWFyWndlVk15S1BPdDZlY1FldjlWVmM5OThGaDdRZnU5TlgzYURmVXU3YjRQcGdNbHh6Vi1YRW1GV3ZIZHUzWnNBZDNBVzRHTUFraGxRd3Bxb3UyZGN2UmgwMkFYZkVmcksyNXRyUEVyU040Z0IwVHUtN2NjSEM0ckNUOE5DYzNxaE0wTW9UNnEta0FDNzloY29yUmxSRlpTMlZYaHZoVUZwaGJZNklMcVEzVXhUWmxkaGtUR0JDNVZmdUo2V3ZGcnlheHprUFFxUmRJRUlwUzVGanZaWQ?oc=5",
       "quando": "2026-12-08T00:03:51+00:00"
+     },
+     {
+      "titulo": "Como funciona 'óculos do Arrascaeta' que ajuda jogadores do Palmeiras",
+      "fonte": "ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRjFTMnFuaWE4Z0MyVkt2S3BMcHpFY2swNkVLdmowSkRFS0tMR1FoZmlTM0lpVEp6MUtQM1ZhdVdXY05FY3RyZlBFcXIwenVDb1Nud0FOWUJhazNhS2htUEhuM1h5Ymx3OXN3Rld1eWN1bWo4SlpoWk9ETk5IU1ZEa3YybU1pLWlvZ0FhRFFuLUNHWjd3WWJGVURvZ1NkT3BtbW94ekdSLWpMWnVnSVRyT3hWeHlQbmZ6Z2hBd1pWQjNYYWgyeTJxa25qUjFobUtJNFpmdEl4Y29ZUHJyamMzSkVoMVdrN05PU1cyRXRQbjA?oc=5",
+      "quando": "2026-12-07T22:44:00+00:00"
      },
      {
       "titulo": "Ricardinho é o novo executivo de futebol do Corinthians para 2027 | Ge",
@@ -5453,12 +5505,6 @@
       "fonte": "UOL",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmJUUWRLZVRRM3lIaXBKbnJOS1dZdklEdk5NOWtrcWlzYllaRFg1dzZIY2lNOUpUMTczQ0RBR2laQ0w3UGwxcU1qOTI2RjBEUnRBaVdUT0JqOFdaaDhVUk5VekVRYTkzcXRuNjZmWmp3Nk9HV0FWMUgwT2VIVkpUUmRJdnVfQXlwbEZkMzhkbVhOT2VJMFlhcDBUTGFKWlRDb3lveHJuZmJITlNrQndUZGlsNk84MWw2OUVGeldPMkptUlBfZnBLQnRER1pGNVJKNC1B?oc=5",
       "quando": "2026-12-07T23:01:55+00:00"
-     },
-     {
-      "titulo": "Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental",
-      "fonte": "ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQczZqbzZhYmV5aU9MSEhjSmR5REJ0eHAwUUoyOFdzdUFKU01DOVhhYW9fcHZIWk1GUk0wbVpTOS1kZ0ZvMlhaYlByMGFyUTFzM2VJOEp5RERQOGpQRE1pRkJhdVhsTGpCUEx0YXBtN2RmSERfZmpDWjRTcG9LN3V6TTVIeVJnNWUzVTVrMVRjLVNTSWx1UDF6LVpNekhTbzlXNUIxcm1jM21HX05oVHd3eUVjUzNvNWRUZzBCRHpRZzdpX1E3T2dVYm1mbkwtYlBVbklaTGtJcVo5TE5yemNMZkd1Wm5yd0U?oc=5",
-      "quando": "2026-12-07T16:56:00+00:00"
      },
      {
       "titulo": "Rodrigo Caetano tem saída encaminhada da CBF; saiba detalhes",
@@ -5485,10 +5531,16 @@
       "quando": "2026-12-07T12:59:06+00:00"
      },
      {
-      "titulo": "Corinthians volta a atrasar salários e discute problema com nova gestão",
+      "titulo": "Corinthians não paga salários no prazo e chega a dois meses de atraso com elenco",
+      "fonte": "ge",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS28tdFl4TE1tWHFXdkxEdFRuS2phSFplaklGOGZJVXdNQVVueVNTY3VqVzllNEFTbHU1Q2RxRDcwZTZ1b0VFaUEtcW5YaFp6RlU3TlQzT3RtQ3MzbHJBV3MtbVc0WDlQY284NkI4Rjd4S29zOGNlS0R4WndpeDhfSk9kV0R2Z05VTlRSMWRyeW03YnQ2T3gzV2VmV2dfSWQ4M2tJSEhPX1k1eFFYa0kyQmZWNGZIb0dfdHBzd2ZSNS14cHdxeHB4dk5rZXBRSnpFdkt2VFB1a0IxY0VfeHdJYU5Cd1N4Y0XSAfYBQVVfeXFMT2dYd1E3czUtQ1pPN2NNam9ISkNDdGU4UEpWVVptODhsZ0ppaUpvWFlaTmhZMDNVaUNvcFFWOTd0ZjBhTXdtMDYtdzZDdEY0dWtGQWdhblhnZm0tTXl3TzJfOTBDMmhkTWR5eVNkajJDckJQWUZtRXk5UjlUVDNhVGVYeTZubmUyYkF5QUNMUndZNjI3NjdUd2lwTk50WFZfUGcxdFJITFl1My04TnI3RFJPUVF5dXRFOGk5N0p1NkRqdlFSUkpzTmJiWFBIci1jclRvck8wbzR0MV9PdExncXY0U1U0SGExVEYxQlZFMm9kZEZJcVpR?oc=5",
+      "quando": "2026-12-07T19:38:46+00:00"
+     },
+     {
+      "titulo": "Jardim vai ao Ninho, se despede do Flamengo e agradece aos funcionários",
       "fonte": "UOL",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWGVVV0RxeEw4WEhoMUZtdmF2TFRmYjZyWV83bWVqMXdISkFzSVA5WlBXenZXamV2MndKYnJlNGtwQ051TmVXcERnVkNDS0lOOUx1N1I4NWYxR1BZNktFcS1JR2hFNTJzdXctMDJFNmswYkFqenM1M2RtZkZUTktvYzRjM2c0LUVFSU8zODRQcFpJLUhuRVpxZ1FHTDExZEk5OFlNZVJuMFBJYnc3TkJ4dl9pcVh1czh0UC0xNlBTMnpEdEFzM0trcW9MajRnNll6OUZRQ19oSnpmNWdUUEE?oc=5",
-      "quando": "2026-12-07T15:49:36+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcWNZTVhBdmN6RXMtZGFLRWRDY3JfbjcxTnQ2aHVZNW5ZdjgtbWRua0NhZU43SFJTX2VYa2xUSThSa1RLTUh5VUpOMVJVSGsxX0lQQWE4aENjRmYzQVpMbXZzTW8yNU5NZVN6b21sMFRGUXA3NzFhRTBMdmQ5bG5LWGFUaTRsWFZHYWg4TVYzaVFtek51d0RyYkpTVmtrMjJrWHNRZEF3cHBlY1Q2NWxLaHZnWk5VWDVKQVFvR1kxYUI0WGJPaDFZRF85bnFjVnlGT0t3Yw?oc=5",
+      "quando": "2026-12-07T17:24:17+00:00"
      },
      {
       "titulo": "Mercado: Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf",
@@ -5501,12 +5553,6 @@
       "fonte": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGZZWXhMX1hCQ200M0NLUTJ4T1BSQjZiNGlka1Q3RGU0Tl8wTnB5VmJCa3VNNG1uU0pxZnU2bjFieWJPckN0OGoydmQzUk80X2lrNzN2OU82MVNjZU5kekRuSnVhSmNjTjJPbnpwWEFGZ1ZVcERhZ3g3NXlmMEp1S0FuMjRkQ1J6Z2FoOEN5ODhoQ0o3LUctcWRFbzdOeFJfbnozaE5TUjNIQTc1eENhR2hGVGJ6eFpfQnFlVllHRG5MbmhBa1prNno5VDl3ZzFmbWc?oc=5",
       "quando": "2026-12-07T16:14:32+00:00"
-     },
-     {
-      "titulo": "Leonardo Jardim vai ao Ninho do Urubu e se despede do Flamengo: \"Meu muito obrigado\" | Ge",
-      "fonte": "ge",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN0h2SmVWalJTbzVGbFUyUU1oRlpaLXZKT1NLXzVGWVBqNlVpQ0NKU1kxOF9HQU82NXE2bjJBVmFHWnNJMzlCeEZ2VWR4SjFXcjZlQzg4enpVZGwtVEJzdHhnV0M4TXNtSVVXeHViNER1QTVXMTRGY0xzQVkwNElNN3hobzlUSmpGclBEeW5rZ0tRdGlnVEtxQVNuTzFfaFBMcmg5bzVmT2d5WGlRUkluVUZTSVpCakNlTDc5QnN6a0tJNHZYcXpyMWhwMHczVUVZd2xPNUVWekN3RDM2ODVrdHVtN3o?oc=5",
-      "quando": "2026-12-07T16:47:39+00:00"
      }
     ],
     "entretenimento": [
@@ -5523,16 +5569,22 @@
       "quando": "2026-12-07T17:35:50+00:00"
      },
      {
+      "titulo": "Peões são alertados sobre os cuidados no trato com o pavão de A Fazenda",
+      "fonte": "R7",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWFZDdms4U0xWOWFMU3QzSUtKTFRySFA5ams2RHdhbUdPQzRpdXJteEM1ZHRMWVRrWG80S0ZlX21UNHc3SUIzVDVGVU1RdDFmdEs4ajRoaDVacUVVc0xBUEh6bnVjSE85RE1kY0VTTTJoX3FIbUxOZGFIWUVwa2VDaVlDMnB1Y09YRDhYdHRvMUhOTE5pT2xnNDJIQ2FFN29TR1J4dUl1Rzd6OU1tY1dYckhmR0pTUjlFbDM0ZmUxcWNNZEVtVHNHM2J5RHJFUjlLT2c?oc=5",
+      "quando": "2026-12-06T19:50:04+00:00"
+     },
+     {
+      "titulo": "Claudia Abreu volta a namorar o ex-marido, quatro anos após separação",
+      "fonte": "UOL",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXJmYzFnTm9OMFlkLWFMZHdZSEFVWTgwSTkxLUJmV3BuR3g4UUdscUdKTmJ1U1RPLVl1ME5EOENQeUNHQXd6c04zZ0N0YlZ6WFdPSVc1c3RBM2NzSjVSeHhmbTN5c292TElZYmtSTS12YVRaMGRqVURmTFB3bmZnYmxUd0hMd1drZGpReFhTN2pCQ0d0ZEZJdUZFUkFYaTl5VEhXYnRmUTlVRFY5OEczelkzeWIxeHRHRzBRcnFmUFY?oc=5",
+      "quando": "2026-12-07T14:14:33+00:00"
+     },
+     {
       "titulo": "Andressa Urach grava pornô com Fiuk e compara a 'Malhação'",
       "fonte": "UOL",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0lnakFQb255THRSR0J4OW5RZGNzS0pVQ0RFRnhTWTk1ZlczZXVuSDFzRVV5ck56ck9vek5FTl9pTkE4SjdMTzA4UzZscUFzbjVYNTZYMHAyQ0ZFS3VNSzdUM1VDN1hzZTBJV3VZSUcyVU9pS053NHJMQ3daa19jb0NYdnRRWmlLbVhRNkhxWjQ4dEIxTUN6NHNKdWtTNzFDd1MzVTJoVlJTUQ?oc=5",
       "quando": "2026-12-07T21:08:27+00:00"
-     },
-     {
-      "titulo": "Isabela Garcia posta montagem no colo do vocalista da The Strokes após não conseguir foto com o músico",
-      "fonte": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMFp5Y1pVNDk5Ym9HY3RyYWozN0wyeDFhZEMzVFNnN1RYLUlpTEJXWFVRMHhONWllYllpREJWaFNacE9FRW16WFphTU1fZnVmQVdOU2dNeHBjdTd1ZUhHYzBqdHcyWmNXR0pUTjZvS3doNmQwNW83MERtYzNQVmlmYjU3dHM4SGJjNHlIYURVN1RYUWh0ai1tZkl0U3FzUUh5eDFBbXRnLXc0RXUzLTlXTE13cnpwZlJpemQwbkZYRGxpU1JFdHJSRmZOS1lMTnJTS3E1YUdFd084Rk13d3NtUXI5SDZaWEY2Y3hBRThJNExxdWdzRHdPX0dJa9IBigJBVV95cUxNWlJHaGVnbjd3MHp5T1VnUUM4Q3FLWWh4R3ljMWJkX3dPTm9tbW5MTDlLY0dqWE5rdFJxMzdEV25oVktVUXMzZl83Q3gyaC1HTVNCUkdEUVpVV0RwY3czcTNjRXlMRkIyRllEZDhxa1NaLUd4NDZ0MnVfcFJvTzJ1czYtUWVWczhMdzEwZEtYYlZGM0doVm16RUQ5RmVzbElKZG5XZV9ELVFFMnlsNmRDeXRfRHQzcUxjLTk2c2JDQUk4NzZORzdLRl82bVltR3ZfYmVCdkU5dkEzRC1ZemhOUjA3VmlwM0xaTS03d3hoSGpuMVZZVTduZG9fU3JiR1Z1VzFmMEFIS21YUQ?oc=5",
-      "quando": "2026-12-07T20:46:44+00:00"
      },
      {
       "titulo": "CCXP 26: “Avenida Brasil 2” começará com luto e novo vilão na trama central",
@@ -5541,10 +5593,10 @@
       "quando": "2026-12-06T19:36:36+00:00"
      },
      {
-      "titulo": "Mãe de Virginia aprova Cesar Ramos após conhecer novo affair da filha: 'Sem frescura e gato'",
+      "titulo": "Cesar Ramos bate 1 milhão de seguidores um mês após engatar romance com Virginia",
       "fonte": "Gshow",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdG9GejJ1LUFzU05hU1dIWkI5YldNdDlFOVpkdGk4VFYwUzVnRTRVanliX05Oa1NvZUhzcWYwUWctXy0xZmE3LWxad0xLX1d0ckJJREtVRVBKV3g1WmpUMnk0TjlwdU9kLVlXY21vdWc2cDlkRU01TkN2aE5ldWQ0dXY5cEw1eU9mUGdDTkE3c2VvVng2V2VUYTRiMzlhU1BfV09HOEdtemhyb0RBRGxlNi1Ga2pBV09zR1hJWHlGNTVNQkIxbHRaU0ZPa045eUNtM1M4alVHTXhHc0lqbF92TNIB7wFBVV95cUxOOXFtcnJyM3FHZEdINzY2MFZIM1FZUGJHa0d6TzNwaDliM0FTWWNzcGpBVXZVYmxES3RiUGZFa21za1prdzdyVTNCZVk2SFV2Mm8yQ2h6UXdxTEpxQ1R1UW1vS3hBSEt6dXh1clpNSmRJUEgySjBWV3lYYWE4VkpXajlQN0tUcUpXQUowam9WUDVtYnAzV0t4WlBJRFJzeENORG9vRk1WV0dDdWJpeU1ER1ZRSi1vS241SlVnSXNWWlRLV3NSNjgzbng1UEFkSEN6SS1Cc1BrRnE4ZVV3SG90czQ1SWJVek9OcVk3LVVUaw?oc=5",
-      "quando": "2026-12-07T18:19:27+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWp3dTlNTkZVZW1fcllYTElGaEJ6UFhsQVdVWFM1ci01WnNvZ2Y4N2wwbXlRUXhIRGdOODBpZDdBcl9SRGE2S28zSTN3ZVRBcndYd2RVMjVETWNGRW9HM1BRLVZBSEpXa1RwRFBRYjNrcVQ5Q1RNdFRqSS00QlhOMm1WRlNWNGZiTnpuLWN0d0loNVR2ckE5RGRQVzFJUjdETHl1WUlmLUZPMGdka2dsSDNqdzRNTktteEpmdEVUUTVaOFE2ekxIZGRUUjdsZXNxOEpKbdIB4wFBVV95cUxORFpKdUU4MFp2bGRfNW5JcmNTV2Zia0djRFFqekZjZ2NIaGJ2V3F4Wm9GaXhSd0c1OGFaQ0ZMRHB0Z2paZVRncEs2aEFXMDJpN2lzZVlVd09wM1UxQ1M3QnBzV0dJRGhzQ0xPSjdMY1JxaWM4M2ZBTTF0Q1JPVDZnd0ExNnFJUk11WDIxblFkR21hVkg1WlQwR2g4WVVVRXp3bnlGWEhjQVg1OXllc19ZN3ZSalV1c1VIVXZ4MW9SMGszeVpKVFVVV1gyVDlnLWd0eEtPN3RXVm81NjZhdk9hS2NxSQ?oc=5",
+      "quando": "2026-12-07T21:25:42+00:00"
      },
      {
       "titulo": "Quem são os quatro filhos do cantor Leandro, que entraram na Justiça por receitas do pai",
@@ -5559,6 +5611,12 @@
       "quando": "2026-12-07T15:53:35+00:00"
      },
      {
+      "titulo": "Isabela Garcia posta montagem no colo do vocalista da The Strokes após não conseguir foto com o músico",
+      "fonte": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMFp5Y1pVNDk5Ym9HY3RyYWozN0wyeDFhZEMzVFNnN1RYLUlpTEJXWFVRMHhONWllYllpREJWaFNacE9FRW16WFphTU1fZnVmQVdOU2dNeHBjdTd1ZUhHYzBqdHcyWmNXR0pUTjZvS3doNmQwNW83MERtYzNQVmlmYjU3dHM4SGJjNHlIYURVN1RYUWh0ai1tZkl0U3FzUUh5eDFBbXRnLXc0RXUzLTlXTE13cnpwZlJpemQwbkZYRGxpU1JFdHJSRmZOS1lMTnJTS3E1YUdFd084Rk13d3NtUXI5SDZaWEY2Y3hBRThJNExxdWdzRHdPX0dJa9IBigJBVV95cUxNWlJHaGVnbjd3MHp5T1VnUUM4Q3FLWWh4R3ljMWJkX3dPTm9tbW5MTDlLY0dqWE5rdFJxMzdEV25oVktVUXMzZl83Q3gyaC1HTVNCUkdEUVpVV0RwY3czcTNjRXlMRkIyRllEZDhxa1NaLUd4NDZ0MnVfcFJvTzJ1czYtUWVWczhMdzEwZEtYYlZGM0doVm16RUQ5RmVzbElKZG5XZV9ELVFFMnlsNmRDeXRfRHQzcUxjLTk2c2JDQUk4NzZORzdLRl82bVltR3ZfYmVCdkU5dkEzRC1ZemhOUjA3VmlwM0xaTS03d3hoSGpuMVZZVTduZG9fU3JiR1Z1VzFmMEFIS21YUQ?oc=5",
+      "quando": "2026-12-07T20:46:44+00:00"
+     },
+     {
       "titulo": "No resumo da semana de Quem Ama Cuida de 14 a 19 de dezembro, Heitor descobre prova contra Ademir",
       "fonte": "Gshow",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjhBbFdzbHUxQXFucW9WZ3JjaVBvWnVVcnJ5ZVhZdDZNTmVqN3BaeU1IWWZwcWVNMG11Yi15dExEbHpKcVJHYWZnYnNjOVVXcVZXUnRGY25vLVdfeTA1bG9SbTJrNlctdVNjYzNhV2RlQlJaUE9EX2U4NVQ1R1J2QXA1TFdVd0hMRUJ4cVVHaEtuWFVOSHViRk1xa1pPSW1admFGS0pzNHhYTzA5WjdRdzBn0gHAAUFVX3lxTE5TaDZKODJ0THVNNU9GWUl0dUY3azc2c2NwUmI4NlluNlY0d2RwY3k2bjRoWDhBMVpZVjVCa3JZLXFobVNZZ25nOU9JTjE3NkZ6RlpKbXZyUzIzdEh3ZnJfV3JDM1I3X3FLYTNjMTdNWmpnemVCYUdxSzY0cHc0OXRiTGtSSi12eW14SmJzaXZNT0kwZzlfbDZQZE14R0c3WnJDVGQ4V0lLQUtXM1FlZ18yQlNsVFhMMklIeVhxMUdYLQ?oc=5",
@@ -5569,18 +5627,6 @@
       "fonte": "Gshow",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHVMTEJtSjBBRklMZXN6clJVMHcwMW1HMzZOS1QxNXZVQmx0U25GNzc0enRjOGl0T2FWdjNPME9lbW9aSkhEMTNHend3R09jYmFJMU41MDR0cmh3S2JDcDZ5eGlhS2dvMUFXVzFyam0zalYtVzlnRGRFX292VV9ES0wzaWd0NGNZTlBCQ0ViWlkxNG8zNDNIUEdNY2Z6VzNCTm9TbWV2MWVqVWhmR3J0aDRpQUotTF90dVNENUJMYzA0aVpoc2R5MFhIdWtzUdIB3AFBVV95cUxPOTJvVjJrT3ZGNzF4M1RWdVVjX3dtM2VGcVd6bnhZc3hiZVRLcnNyaGNhUXlFQW5ULXVianNpaTJCNGljb3RYcl9zRzBTS2EzNTJsZTZkbUdKUnY1UnpsQTRsbzQ1MFhSNUROamZXaVI3NXd1T2hkV1JCeG1jaUZhdFE4eWZ2Vmo3Vm5jaWpFVTk3b2p1Z2d2bzhaelpjT3FEdFZQMUtUQU9keGptdVBkVjE5U1BEa05CRm1SVXp3alhsUVRZdDJLNTJZanpEaEl6WUQ5YzlZMVhmY0tu?oc=5",
       "quando": "2026-12-07T21:11:25+00:00"
-     },
-     {
-      "titulo": "Justiça do Rio bloqueia repasses do Youtube e do TikTok a Antônia Fontenelle para garantir pagamento de indenização",
-      "fonte": "Tempo Real",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVlqS0lfZlNoRjJoN3NDUzlEQXBIb2VBSzkydVhTSEpiU21DcXJYeU0zN084TjlHaFYxZ3RJUFlRVkE4cHY3SXRnSldOX3lYTUs1OURTRm9VZlRYQ3hEUnh5N0llLVo2bm1hamFIYWxIMnhRaVFFenI1eFRyMFFDdQ?oc=5",
-      "quando": "2026-12-07T14:48:40+00:00"
-     },
-     {
-      "titulo": "Sophie Charlotte abusa do roxo no casamento de Camila Pitanga com vestido Cult Gaia de R$ 6 mil",
-      "fonte": "FFW",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2ZPMWRZYzBTbS1PdDN3VllSMEZkRVZBRUFKV3BtT3lpTVg3THMtQVc0RUhJTWdHSjdBMnFXRjktOEVZQ3hsV3ZlRXF0eF9YMW9nN2dteXhZSndWb1VCVXppa2QwVWFBc28wM0R0Qk45eU40VzJHdVVHdy0wQzVJYkhsQk44eVVGRVRjMTJPMnlmVTNwSW9lZnVJLTM4eHdqMHF2MjZQNnFYam9qMUYzTEVVT1BPMlpMWnZRSFU1WHpNUFdGMmZF?oc=5",
-      "quando": "2026-12-07T19:00:03+00:00"
      }
     ],
     "economia": [
@@ -5591,10 +5637,16 @@
       "quando": "2026-12-07T20:20:43+00:00"
      },
      {
-      "titulo": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
-      "fonte": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZGcxcDhnT2E3NDk5eHVjT3RKVWdJY2RUX1pBMEZoaFFHcTNmMk1zNVBDN1dvRml2Tl81MnpTWlpyOE1DZTdHWEI3X0ZrOTJWbU9NTzNvWi0xdjUtQjVyYVk4SDBxWGl3UlI2NXVrSVI3VkRGdlFSbTlMWWdkRktPZVQ4VHROLUVwY2NWdWdjS2hIQmdCTVNGSkNaVWJhWU9pWGxyZWs4UVhud0UzN1IyT1FjeHJmNnZVeUhQMGdMWWdlQWpzUDBpQ2dTN0V3MzMzbHlvUFB3cWPSAecBQVVfeXFMTktVQTRCT0NzRmdrdzlIbXJLZUVMQXg5U3ZWWTkydzNlUVlnV1Y1dDlYNE14d1B6RDJfYno0Q0FZdV9sdnhWcWt2dDF5SUdZSzZZR3JZZFBZRWhBd3ZWZTNmREFEb0RySkxWeDQyLUVoOE04WW9IYl9zcXFkZDJaZkw3R3F4Z2QxSWJwY3VNLXBtY3pwc3YzY01nX1hGbGFHNkhPUjNDdnEwamtkUVV3VkI5QklZNGFwd2QwQURhMzVIZzByZnFyLVA1Rm95OHNKbDJPWnl4MXNqOE1rLU9PNFpyX1hXNWxB?oc=5",
-      "quando": "2026-12-07T19:11:20+00:00"
+      "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnkyMFpWOU10SlZXVkthWFVjZ0RDMUl2N2RSdzFhdUdUUUlwMjI0U1NOZV9UTEZENEhxSS05MjVXVjFvTDlxQnBDLWUtU2JvY0tmdkNSRWtYVFRZWDRLUHlpaVB1ekJSN05VbVF6bktub2RzSmVEaVZMVDJqbHZfYjVrM0dyOXd0cFVzRTBSNV9mTkRPZmZoS0JDeHpqb0MtZUxyd09kVHVkb2JheXJBN0FuRi1ocnl4X0FSblZvaW1jZUtx?oc=5",
+      "quando": "2026-12-07T20:49:00+00:00"
+     },
+     {
+      "titulo": "Primeiro leilão de baterias do país deve trazer R$ 3 bilhões ao Ceará; veja empresas vencedoras",
+      "fonte": "Diário do Nordeste",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRmlGNnA1aXNtZDRPV3IxQ2tHMGNyZF8yM3dfc3NzVHNiVTB0bFo4UHd2aFpqWUFXQ3FuSXZCLXowTEpCRl8xb01LWmNZNmg3MTkyS1A4emtVSllubHd1SmZOajFoX2lVUFM1b3VrcnQ5cG5TM0tZdGROZXZaY2JNMWdjODBWWWpWemlwV1hhWGpxb0dCTWVqa1pSYUpGZXY1VS1CTXR0MEdsaXJ3QmZOQXRjLXkwdnctUDVfeUE4a2t3a0pFcFdHTllja083VFd3ZkUzcEE2ZXQxdFhUY2lYZVZadGxjeks4bXJxV0I2LUx5aFBTQWdqbmNMMHJmOTJVa3VqR3BFa2h5Ungx?oc=5",
+      "quando": "2026-12-07T21:11:33+00:00"
      },
      {
       "titulo": "BBDC4, ITUB4, BBSA3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda",
@@ -5609,28 +5661,16 @@
       "quando": "2026-12-07T20:28:10+00:00"
      },
      {
-      "titulo": "Liquidação da BMP trava operações de fundos e põe pagamentos em risco",
-      "fonte": "UOL Economia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlVQWmFmYlphTDFkQ0k4N21qb1F4YUNPRS1femttRFlwSHJobmotX2lnWWJXS2NzR09KNlNjNmotSWFoa2FPUjNLTWkzZVRNeTlMWWRqUzE0dzFWdFczd2ltTnV1XzNFTEVRQldma2t6bElwenYtb1M4ampURV9QRG5fSldNaFNoV2pWWC10TnhQUWZRUzNjV2J1OGszbHktWTlMNHlHX0l0Z3hsTE85N2NIaW9MZS11VXNzd0NjUW1tN0ZLck5Qaw?oc=5",
-      "quando": "2026-12-07T21:14:32+00:00"
-     },
-     {
       "titulo": "Aposta do Ceará leva prêmio da Mega-Sena",
       "fonte": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZnVOQ3dpYXNfcHEzUGFqczhDcG1aamdXZl9BZFJQMTdVTmwydTRVWUdPVkprdUJpZXp4Tm5Ea3pCbDVCTHZTTFVfQU80aXJzUEw1ZlNyNHFueUFjNF9sS21lMEtDOVdPTEE4Q0ZmNngwLWlxTTlPNU5nYmJQdDJoX1Z5Tkk3bWNSY2FZbXRQMnlDeWdmSmczTjVfbTN6Zw?oc=5",
       "quando": "2026-12-07T06:04:13+00:00"
      },
      {
-      "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
-      "fonte": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0tGQzYzd24tRTB6bGFIWTlCczh0THkzUE1FZW5tdmNUYnlPQmtJa0NXbGdpbGY4NkZBbGtlX2tUVWVmbUtJQTNQU2dMQVU5UXBKX2lXSEZwVlZQcUthLUlLWUE2bHd5ajNwVzRJVTFOVHdFVWwwMHktQ01HamRvRF9WSFV2RzNpYThVTVpGQUVjRmhUenVDMkw5cXFlWkdDbUtNNzMzUEExczdVb0E?oc=5",
-      "quando": "2026-12-07T13:08:00+00:00"
-     },
-     {
-      "titulo": "EMS recebe aval da Anvisa para Ozivy 1,7 e Ozivy 2,4 contra obesidade",
+      "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
       "fonte": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMktaSjhqMGVOREtmcThUcHdXM042TWN3SHlWaGYyNi1BWFNtdkVnSUFfSkRadWlNOEFOUU56T21BUW9RMDQ5cFMyd0RCV3BqTDYxaTVRTHpxbUR0aTlXMGIxam0wTUhGWl9QNzN4U2ZJbm9YT2Flb1h2Sl80bDEzelB0b2tWc3FGai0tZFlwOUNxdFpvWWl4c2ltUXE5cVpmN2FqVFd2RG_SAa4BQVVfeXFMUHRHaXF6UUJ6WlNEdTY3TkNHdUxoS3FFOEduSHRGdFdDTHVRa2k2dGpFbEhqVmJMcGRUQ3ZUTi1qTGJMUnFfRUhfY3FSSUk0Wld1TUFSQmpYODA4eEY1ejdyMmVSYXRXdE1YcFBmbjZVX01tby01LVJXdkZJc1A4N19BYnFMZU5DNWoyZXUxdU14dFVDMWNleXFJZ3JmX0FMR3F4VjM3Wk1SS2l2Vkp3?oc=5",
-      "quando": "2026-12-07T15:16:59+00:00"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmlYb1NzQkYtRTFPZVlpUWNReTJZV0MwQzd6dlVBVnBpZU9xRkhVZmVUQmpLOW91M1NJYnhTSlhveTJXZ0JIbUJmTEpveVBSQ2FXVy1IcTV5SWpWdG5jdUdCM0xQdHRiTHNoV2o5bHRtZzVZQk5FMGh4NHVGLU1STUZnWE91Q3F6Si05X1NtYnjSAZYBQVVfeXFMTkZXNXFDQTB4ODhtZXphQnNhYzJtS3p2aXUwUU5WUVJqNW9hVWFlRkhvWVQ4RU1Jb3UtZEwxU2dHdHBGVDdvbFM3RHZEZHFpcjJLeVNKbGZZdkVQeVdfMU1nQnFyY0lxVXpfWUxFU1pzcmt4b1plZUprN0EtZFNUanRDT0dqMTBYcHRlY3ExM19DLUJkUi1R?oc=5",
+      "quando": "2026-12-07T11:34:06+00:00"
      },
      {
       "titulo": "Lei dos Postes é publicada após anos de impasse entre Aneel e Anatel",
@@ -5639,22 +5679,28 @@
       "quando": "2026-12-07T15:36:15+00:00"
      },
      {
-      "titulo": "Tesla e SpaceX encerram negociações de fusão após impasse sobre valor",
-      "fonte": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZzZXTGdsQ2ZZM05Rc3Ewazc4Sk5DbmdQamI2SHQ3eG1zNll4Wjl6dkxYcEtQclc5WC1PTjZMdDJSVlhSUWVIWWdQZFpFVjA4RTR6UXctVk1CckNWWDF2WnhMSUc1QjFtazVsdGJDd1psdHRObEZkU0J0azJkOFFzZDdMVzY4Yzd1WHdNLTdSa2lBUkliR0VQaVVxS0txRTZaazJKdXpvZzEzcWxTbmVaZDhZakRIZU43M2ZfX0lCWUctQkRDYTRwYlRFOWZtMUp3a3c?oc=5",
-      "quando": "2026-12-07T14:13:42+00:00"
+      "titulo": "Liquidação da BMP trava operações de fundos e põe pagamentos em risco",
+      "fonte": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlVQWmFmYlphTDFkQ0k4N21qb1F4YUNPRS1femttRFlwSHJobmotX2lnWWJXS2NzR09KNlNjNmotSWFoa2FPUjNLTWkzZVRNeTlMWWRqUzE0dzFWdFczd2ltTnV1XzNFTEVRQldma2t6bElwenYtb1M4ampURV9QRG5fSldNaFNoV2pWWC10TnhQUWZRUzNjV2J1OGszbHktWTlMNHlHX0l0Z3hsTE85N2NIaW9MZS11VXNzd0NjUW1tN0ZLck5Qaw?oc=5",
+      "quando": "2026-12-07T21:14:32+00:00"
      },
      {
-      "titulo": "PL das baterias pode custar R$ 47 bilhões aos consumidores de energia",
-      "fonte": "Revista Oeste",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanFxM2VJRzJxR1ZLWld6eEgtVlhlemhIa3pUZnFrVmdFWWZfTV9RVFVDRy1HQWRGd0hONktRVkdyQk5vV1JLSWVMZ3AxNEdHWFhiQTF6S093OFNiaGNoaXk5NDRkSmJ3OThqSWFFRFpOVkY5RVQ4QnBaY21VVDRKQV9xUEdMYldBZ011dFBjV0dUSEFpNW9MZEQ2UnpBQi1zRDBJSnJn?oc=5",
-      "quando": "2026-12-07T13:04:48+00:00"
+      "titulo": "Anvisa aprova duas novas canetas emagrecedoras",
+      "fonte": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYURNSWZsTEV0WERPM2FZaFdyX1ZJVEJXSTVzSHltejI3bWptU2RrME82aThBcUZxZDNGcmlsY2R2Q1pIaGRQRUNHM09STnV6ZWVhdm5TZEo3ZmJFQ1d6dXVVQjFjTktfeDdCMGNFU0RTdEpkdWdIN3kzdWRpa3E0WHFHVnZncWFUVXlYdzRJMU5yb1lNaF9pS3hyN1lINzA5YTYw?oc=5",
+      "quando": "2026-12-07T12:38:00+00:00"
      },
      {
-      "titulo": "Contestação de Pix após golpe cresce; veja como fazer o pedido de devolução",
-      "fonte": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDlXMTFRSzhyNG1nOUZOZVlKb1g5a0JvTjNNQXhuU0Y1SWVFSllEYk93SHBxYlM3dXBBMjdOQVhhMWNiM3dMczVucDh5dVBIRDF4V1BYbVJ2WlFNT0FrTlUtVzA3eEs5RHNKRGhUS1FId1V1aDJSekEwUV9JU3hndm8ySUNZNk9nT0t0Tnd6OURXSHc1UXpNSmY0aERuREFXaUtYNDlheWlfOWN1WWFRd1dBdTJXelBNNkNyZVo3Wml5RUZk?oc=5",
-      "quando": "2026-12-07T07:00:00+00:00"
+      "titulo": "As duas brasileiras na lista das mulheres mais poderosas do mundo",
+      "fonte": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbk1iV1JaT1lNZnZ1Rjl5ZUNIV1p0eUZQOU1UblR0ZGFxSm1ZTFp6U1RmT2VZSXpsbkVTc00xUkNhSWhIcWtCX243NkVGRFd0SmJsYXlYNkFFYnAzdFMzQ0NtSDBxcTBxMGo1ZG15eTlJaXNtYXlLSHJzZlVkeEhtOUkzYnVuU1VuVnQzUFhzS3hDMk9hOWhVUkJKNHp0cG9zVFFxZ3pqR3l1ZTZ5d3hGbzhvQXB6a3R2Ti14b2ZWaDY3dGxjd3JjLVB1b2xzYTk2OEpIdWZheU50R2MzdlUwM3YtR0NJaFNUakFWNHJxOXJkbEx5SVhxR3pn?oc=5",
+      "quando": "2026-12-07T19:14:57+00:00"
+     },
+     {
+      "titulo": "Soja inicia semana em baixa em Chicago, pressionada pelas perdas de mais de 1,5% do óleo",
+      "fonte": "Notícias Agrícolas",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVTJUdUFmc3I2YlFxZDd3SzF5TGkyQVEtMDhKbHhmWGNobmt0cVFXRWpPZ0RwSU5acGVrdHIwZUZMZTJQNUg2bUc5ZWE4M0FqUXVDcWdlcXpvdVlxN09VT3NqbFRnNjZzdWZNaGs4YVEwenRmWm1sXzlaemtYTUtwNVZreVg3TnR4VVlBb2ZONUREdGZOcnNJWGEtOG82eTBELWl0ampPYWtoLXR5TFhnOFBXZVdJNGlfaFQzZTV4QVFjTllxZ3QwUkNQRHlVeUpNZFlMQjhxaWR6bnQ5RnU3WHF0VdIB6AFBVV95cUxQeWVEazgtYkowVzlDWGpHR2hVY3RKR05GSkZ4ZXQxVml3d0xzb1FQcTJfU3NEN1FnYkprLXBhaTZJUTgzRHFTcDIzR3lUYzgtaW94SDE2dE5PTE9fdkZwNDBqUzJOYVRyZUUyRGZjbTE5eEc4SVpaNmNrZDAyVUZjRnFfWHJjV2llTGE1bmNyZFVXS2Rfc3dXOGRrQzJXemlRcFMzVmdhQ1gycE1tU3c4ZWdxWUpNSVhZa2hEME5TZUpvZ2VOVzdWS2Z3YzMxTnFVMVdWbmlGWU1uTUdBcDZxWFVMREQtOGhY?oc=5",
+      "quando": "2026-12-07T10:42:11+00:00"
      }
     ],
     "tecnologia": [
@@ -5663,6 +5709,12 @@
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVUkzb09GdF95RTlvS1RNTzBuYW1zS3JmcEJ4WnZxRVFpd251dkxfR19pN2JYRTFFZF9Ka2pYUmhtenJRU1VGWkNFRk5ZRXVxcHJGTXFoOWg2alVJNWQwSkhxZ2NQSGM3Wk5xX21VQWJSMzBhMnI3aGhqT2JRVlBYUmVxbE1oVi1GaW5YOUhFUDRzb1YtZDQzMHdCRXV0YWtDVElnZ0FKYmZXa2VwREFIanRSSWhqRVg5VXdLQ0ZlcVhTeHpIOTg5ZTF6TjlBaUpZYkVwelNVRWRPS2xZYlNvMkNYQ0R5SjRNeVdrS3JjYnQ4alJCWXRtRGd4QUowbHJBQkhXTmg2WWpnQUlmemlYODlMaEY0ODlIaFRF0gGqAkFVX3lxTE9fcHNSNkJlelQtUDhEd1JnZWpSbUtjRUlIdWxieFNaQjR1Q21HaV9mWEV6cmpvYjNPbENJQTFZUlZiVkJIRWhmUGUyb0dBeThjdHI2OUZGSXRiUFRUajFQaFFWMkRQYmU0UG9fdmZLdS04MUpVX3UwSXBQd0FJa0RaeGR2eDU5RF9Wd3VjOXdPVU1iRXNYQkkxRjI2bm01dFBiVEd6UFlvUEdJSmN0dkhGWGNxdm14SXFfeFFkcUc5Y3FDMlJiVUZLY18xYXNKa080MURVcWo2ZzNUTkhmbjZ4N2p0eE9lRTZkNmcySE1QMTI3bE84V0ZlRm1HMDZuMXFjWTFqd280b25vbmhLNUdEVnhaQ1Iwa2pjSlJjUURnQmRNcEhOQkxVZGc?oc=5",
       "quando": "2026-12-06T21:33:35+00:00"
+     },
+     {
+      "titulo": "Galaxy S26 Ultra em oferta: top definitivo da Samsung ganha mega desconto com esse cupom",
+      "fonte": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm1lVGM0STVyQ2owU0lRY29Id05GSHl3WHFYZm9ITjNRcVRZZVctX0p2VmZjeUlpZUVSYjhTdUQ2em1VZnBNQ3BSc0tSU3JzWk8yMzZqZDliRG1rNy1EOE4yZEwzcGhVQXR4VUdqZkE2bVJoR1R5alFLLWtLY19wZUdhZ0hYcXVrbE85UjZEdVlsWERMTFQzamlLQThTOHRLQ3VfUA?oc=5",
+      "quando": "2026-12-07T13:17:18+00:00"
      },
      {
       "titulo": "Justiça dos EUA investiga ex-amante de CEO da Nvidia por suspeita de espionagem para China",
@@ -5675,12 +5727,6 @@
       "fonte": "G1",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRDNjSnVtallwT3U1YThrSTdKTjZGTGFQeVBPS0pOdG9odU1PcXBNcnBCSG43WTV4emRLU2FKckE3QkdoUmJna1V2Z0FfTDVXVU1yQ0p6Yjg0U2xmWmRYSGRIaGxvNlZnTEVrTGZDaFA3Q1hxcWpuTHNUakZFYU9oRUxLck45U3FiYnVHcE81emxXeWVTcUFEcExYaHJrcnBhaTlxZHhkXzIxWVFlNGJ2bUlfRHh6MnZUVVY1dUpVdzlicFlZ0gHTAUFVX3lxTE1WSTNUcTE2TnBxdkROWFg3YlV1NnptQ2syZktsWER3OUlhMktBZFNVOWtTdV90M1VhVkVWRGZ2OGJJVnBMRTBUc0FVd2NKVVprQVdRTEo4Q0tNVk1BRW9oenVrVVpORTQyazBpNHh2NVBnNE5YMmozSzhiSXJ0RjkyZExLYW1TNmMyVFhQOWRtZlVmcHk2U0dJaE8tWE00cFpDalhmcmVTNTFIWk96Z2FjMUo5OEpLRHBxdjdqTE1kREpabFExaksyX2pVbTktdXZ5bzQ?oc=5",
       "quando": "2026-12-07T06:39:01+00:00"
-     },
-     {
-      "titulo": "Galaxy S26 Ultra em oferta: top definitivo da Samsung ganha mega desconto com esse cupom",
-      "fonte": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm1lVGM0STVyQ2owU0lRY29Id05GSHl3WHFYZm9ITjNRcVRZZVctX0p2VmZjeUlpZUVSYjhTdUQ2em1VZnBNQ3BSc0tSU3JzWk8yMzZqZDliRG1rNy1EOE4yZEwzcGhVQXR4VUdqZkE2bVJoR1R5alFLLWtLY19wZUdhZ0hYcXVrbE85UjZEdVlsWERMTFQzamlLQThTOHRLQ3VfUA?oc=5",
-      "quando": "2026-12-07T13:17:18+00:00"
      },
      {
       "titulo": "Chefe da Anthropic defende pausa global no desenvolvimento da IA se China aderir",
@@ -5701,12 +5747,6 @@
       "quando": "2026-12-07T13:56:10+00:00"
      },
      {
-      "titulo": "'Como é que eu ia saber disso?', perguntou PM após troca de tiros com fogo amigo na Gardênia Azul",
-      "fonte": "Extra online",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNWFoLWtyYmtjQ2JnMU1MeGVlTXBPQnhHdFo2OW5zenZsLUxsVkhRMDlZU0Q0WVp4b1liTHh1elZXRTNNNHkycVF1Z09SNHM1VC1fRklHVnRkUkUwQnY3U2hnNlBVQWRRTldpTS03WmRucnowbHR4akp3ZjJWbFUtNU10SHhham5LSjJZeFFwdGVOVHZGSk1zaVpfWnlDdUJpb0Y2eUM1WHgwNE40dTZpekJtZ25UcnZFM3pPQ0RxbGVnakpRWnhRU3JhQmd3aUI5MDFPdnNjeVpSTUIxMnhJbEV2QkZsV0tSa2JsV1FLRkFPQdIBgAJBVV95cUxQa2xVQkFlSnVaa1VocVBIcUVqSkh1QjhpdUViUTlWclI1aV9hYUl0aW43MmRkSnktRzZLZmJTVlpLZlkxWlc3dF9ORVNlSGJ5SVRSVDQzTWYzTE44RVlieTRPN3JvN1ZYeEJkZDVGMkwyc3FubW1tVzM1VnpXZnBxdHFLNUsyMFFBLTQ2d1c0Q0RwZzlFQXBqZHJ1QU00ZWlKazJYejB4QkdsVUhCc2hyLWJwSUVsckhTOXNpYXVHWmMzSjM5R2FfUnZ4Mmo5R0tLY3JPN3JwQ1hYanlQUzBpcjlqQlk2WW1Wd2MzTU1OdlhmNEZhRVUtOTZPMWZNcEl2?oc=5",
-      "quando": "2026-12-07T06:00:00+00:00"
-     },
-     {
       "titulo": "Celular novo em 2027? IA e dólar devem manter preços elevados",
       "fonte": "UOL",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeWIyZkptVDlKSkV3RHo2TXJrcHBqOUt6QU0wd3hTQWhVYVNPcDZOdFhZV2JxX0tISnZYVWd6SWNJSUxadWdzMVpyQmZvOWhwOHVMdEhfOUphYWlNeENhXzhzRmt0dTBaZkJzYk1FSks1Y2gwSEd6OHhvcnRuQ3l2ZUNMbWtiUVNFMEd1X2YwcV9yYVJlU2Q0U2wycllhWWxMWTFyUkdzQm5mN1lvZjZtRU1ZU3dwa2V6bjdzN3pR?oc=5",
@@ -5717,6 +5757,12 @@
       "fonte": "TudoCelular.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdTBrRlBZUHZNakNGOWhoYktpcTE5bXRPdDVsOWJkTWI5ZllRSWJ5TGVZOXZBZk1sNUxORzhIU2xJRnJFNzRXWG9ZOUtBVVpQeTRtdUduaEprQWZqY1Y4WmNCSGszd3EyY196aGZPejU2aHlIekJIZUdtc04tR1BnQ3ozQlFnU083NFBjZ2FZOFd3MWxPbEt0NWZFTGFIM2s5elhjYndLUQ?oc=5",
       "quando": "2026-12-07T10:06:46+00:00"
+     },
+     {
+      "titulo": "'Como é que eu ia saber disso?', perguntou PM após troca de tiros com fogo amigo na Gardênia Azul",
+      "fonte": "Extra online",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNWFoLWtyYmtjQ2JnMU1MeGVlTXBPQnhHdFo2OW5zenZsLUxsVkhRMDlZU0Q0WVp4b1liTHh1elZXRTNNNHkycVF1Z09SNHM1VC1fRklHVnRkUkUwQnY3U2hnNlBVQWRRTldpTS03WmRucnowbHR4akp3ZjJWbFUtNU10SHhham5LSjJZeFFwdGVOVHZGSk1zaVpfWnlDdUJpb0Y2eUM1WHgwNE40dTZpekJtZ25UcnZFM3pPQ0RxbGVnakpRWnhRU3JhQmd3aUI5MDFPdnNjeVpSTUIxMnhJbEV2QkZsV0tSa2JsV1FLRkFPQdIBgAJBVV95cUxQa2xVQkFlSnVaa1VocVBIcUVqSkh1QjhpdUViUTlWclI1aV9hYUl0aW43MmRkSnktRzZLZmJTVlpLZlkxWlc3dF9ORVNlSGJ5SVRSVDQzTWYzTE44RVlieTRPN3JvN1ZYeEJkZDVGMkwyc3FubW1tVzM1VnpXZnBxdHFLNUsyMFFBLTQ2d1c0Q0RwZzlFQXBqZHJ1QU00ZWlKazJYejB4QkdsVUhCc2hyLWJwSUVsckhTOXNpYXVHWmMzSjM5R2FfUnZ4Mmo5R0tLY3JPN3JwQ1hYanlQUzBpcjlqQlk2WW1Wd2MzTU1OdlhmNEZhRVUtOTZPMWZNcEl2?oc=5",
+      "quando": "2026-12-07T06:00:00+00:00"
      },
      {
       "titulo": "MS começa por Campo Grande instalação de 400 câmeras com reconhecimento facial",
@@ -6433,8 +6479,1093 @@
    }
   },
   "twitch": {
-   "em": "2026-12-08T00:44:37+00:00",
+   "em": "2026-12-08T01:07:57+00:00",
    "dados": null
+  },
+  "clima": {
+   "em": "2026-12-08T01:07:57+00:00",
+   "dados": {
+    "AC": {
+     "cidade": "Rio Branco",
+     "atual": {
+      "time": "2026-12-07T20:00",
+      "interval": 900,
+      "temperature_2m": 25.5,
+      "apparent_temperature": 31.4,
+      "relative_humidity_2m": 97,
+      "wind_speed_10m": 5.8,
+      "weather_code": 51,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       55,
+       80,
+       81
+      ],
+      "temperature_2m_max": [
+       32.6,
+       32.6,
+       31.5
+      ],
+      "temperature_2m_min": [
+       23.6,
+       24.1,
+       23.4
+      ],
+      "precipitation_probability_max": [
+       98,
+       89,
+       94
+      ]
+     }
+    },
+    "AL": {
+     "cidade": "Maceió",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.4,
+      "apparent_temperature": 30.2,
+      "relative_humidity_2m": 74,
+      "wind_speed_10m": 16.7,
+      "weather_code": 0,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       80,
+       51,
+       51
+      ],
+      "temperature_2m_max": [
+       29.6,
+       29.2,
+       29.3
+      ],
+      "temperature_2m_min": [
+       23.9,
+       26.2,
+       25.8
+      ],
+      "precipitation_probability_max": [
+       100,
+       63,
+       23
+      ]
+     }
+    },
+    "AP": {
+     "cidade": "Macapá",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 28.6,
+      "apparent_temperature": 32.2,
+      "relative_humidity_2m": 75,
+      "wind_speed_10m": 16.0,
+      "weather_code": 2,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       51,
+       51,
+       51
+      ],
+      "temperature_2m_max": [
+       33.3,
+       32.3,
+       33.0
+      ],
+      "temperature_2m_min": [
+       26.4,
+       25.6,
+       25.7
+      ],
+      "precipitation_probability_max": [
+       82,
+       52,
+       56
+      ]
+     }
+    },
+    "AM": {
+     "cidade": "Manaus",
+     "atual": {
+      "time": "2026-12-07T21:00",
+      "interval": 900,
+      "temperature_2m": 26.4,
+      "apparent_temperature": 32.0,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 4.2,
+      "weather_code": 2,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       81,
+       81,
+       81
+      ],
+      "temperature_2m_max": [
+       27.9,
+       29.3,
+       30.3
+      ],
+      "temperature_2m_min": [
+       24.6,
+       25.6,
+       26.1
+      ],
+      "precipitation_probability_max": [
+       100,
+       74,
+       85
+      ]
+     }
+    },
+    "BA": {
+     "cidade": "Salvador",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.2,
+      "apparent_temperature": 29.7,
+      "relative_humidity_2m": 76,
+      "wind_speed_10m": 18.3,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       53,
+       2,
+       51
+      ],
+      "temperature_2m_max": [
+       30.4,
+       31.3,
+       30.2
+      ],
+      "temperature_2m_min": [
+       24.2,
+       25.7,
+       25.1
+      ],
+      "precipitation_probability_max": [
+       80,
+       18,
+       37
+      ]
+     }
+    },
+    "CE": {
+     "cidade": "Fortaleza",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.7,
+      "apparent_temperature": 31.0,
+      "relative_humidity_2m": 78,
+      "wind_speed_10m": 16.8,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       53,
+       2,
+       51
+      ],
+      "temperature_2m_max": [
+       31.7,
+       32.5,
+       32.0
+      ],
+      "temperature_2m_min": [
+       27.2,
+       26.5,
+       25.3
+      ],
+      "precipitation_probability_max": [
+       45,
+       14,
+       55
+      ]
+     }
+    },
+    "DF": {
+     "cidade": "Brasília",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 20.3,
+      "apparent_temperature": 23.4,
+      "relative_humidity_2m": 94,
+      "wind_speed_10m": 2.7,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       55,
+       80,
+       55
+      ],
+      "temperature_2m_max": [
+       27.9,
+       28.5,
+       29.0
+      ],
+      "temperature_2m_min": [
+       20.1,
+       20.0,
+       20.2
+      ],
+      "precipitation_probability_max": [
+       100,
+       93,
+       64
+      ]
+     }
+    },
+    "ES": {
+     "cidade": "Vitória",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 25.5,
+      "apparent_temperature": 28.1,
+      "relative_humidity_2m": 82,
+      "wind_speed_10m": 16.5,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       3,
+       95,
+       80
+      ],
+      "temperature_2m_max": [
+       32.1,
+       29.0,
+       27.9
+      ],
+      "temperature_2m_min": [
+       22.4,
+       24.1,
+       23.3
+      ],
+      "precipitation_probability_max": [
+       78,
+       94,
+       89
+      ]
+     }
+    },
+    "GO": {
+     "cidade": "Goiânia",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 21.7,
+      "apparent_temperature": 25.9,
+      "relative_humidity_2m": 96,
+      "wind_speed_10m": 0.5,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       96,
+       53,
+       80
+      ],
+      "temperature_2m_max": [
+       28.5,
+       29.3,
+       30.8
+      ],
+      "temperature_2m_min": [
+       20.4,
+       19.9,
+       20.8
+      ],
+      "precipitation_probability_max": [
+       100,
+       88,
+       84
+      ]
+     }
+    },
+    "MA": {
+     "cidade": "São Luís",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.2,
+      "apparent_temperature": 31.4,
+      "relative_humidity_2m": 83,
+      "wind_speed_10m": 13.6,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       80,
+       80,
+       80
+      ],
+      "temperature_2m_max": [
+       32.3,
+       33.5,
+       32.9
+      ],
+      "temperature_2m_min": [
+       26.2,
+       26.4,
+       26.2
+      ],
+      "precipitation_probability_max": [
+       25,
+       80,
+       76
+      ]
+     }
+    },
+    "MT": {
+     "cidade": "Cuiabá",
+     "atual": {
+      "time": "2026-12-07T21:00",
+      "interval": 900,
+      "temperature_2m": 25.6,
+      "apparent_temperature": 29.4,
+      "relative_humidity_2m": 85,
+      "wind_speed_10m": 10.7,
+      "weather_code": 2,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       53,
+       53,
+       96
+      ],
+      "temperature_2m_max": [
+       32.4,
+       33.1,
+       33.7
+      ],
+      "temperature_2m_min": [
+       25.0,
+       24.9,
+       25.4
+      ],
+      "precipitation_probability_max": [
+       94,
+       71,
+       75
+      ]
+     }
+    },
+    "MS": {
+     "cidade": "Campo Grande",
+     "atual": {
+      "time": "2026-12-07T21:00",
+      "interval": 900,
+      "temperature_2m": 23.1,
+      "apparent_temperature": 26.3,
+      "relative_humidity_2m": 92,
+      "wind_speed_10m": 10.3,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       81,
+       95,
+       95
+      ],
+      "temperature_2m_max": [
+       26.7,
+       27.4,
+       30.3
+      ],
+      "temperature_2m_min": [
+       20.3,
+       21.5,
+       21.9
+      ],
+      "precipitation_probability_max": [
+       100,
+       96,
+       84
+      ]
+     }
+    },
+    "MG": {
+     "cidade": "Belo Horizonte",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 20.2,
+      "apparent_temperature": 22.9,
+      "relative_humidity_2m": 95,
+      "wind_speed_10m": 5.4,
+      "weather_code": 55,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       80,
+       80,
+       95
+      ],
+      "temperature_2m_max": [
+       26.1,
+       27.1,
+       28.0
+      ],
+      "temperature_2m_min": [
+       18.3,
+       19.3,
+       18.9
+      ],
+      "precipitation_probability_max": [
+       98,
+       75,
+       98
+      ]
+     }
+    },
+    "PA": {
+     "cidade": "Belém",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.0,
+      "apparent_temperature": 31.3,
+      "relative_humidity_2m": 81,
+      "wind_speed_10m": 9.6,
+      "weather_code": 0,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       80,
+       55,
+       80
+      ],
+      "temperature_2m_max": [
+       34.4,
+       32.8,
+       33.5
+      ],
+      "temperature_2m_min": [
+       24.9,
+       24.8,
+       25.2
+      ],
+      "precipitation_probability_max": [
+       97,
+       98,
+       94
+      ]
+     }
+    },
+    "PB": {
+     "cidade": "João Pessoa",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.7,
+      "apparent_temperature": 30.1,
+      "relative_humidity_2m": 72,
+      "wind_speed_10m": 17.0,
+      "weather_code": 0,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       55,
+       55,
+       51
+      ],
+      "temperature_2m_max": [
+       30.2,
+       29.3,
+       30.4
+      ],
+      "temperature_2m_min": [
+       24.4,
+       25.5,
+       26.1
+      ],
+      "precipitation_probability_max": [
+       100,
+       99,
+       25
+      ]
+     }
+    },
+    "PR": {
+     "cidade": "Curitiba",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 19.2,
+      "apparent_temperature": 20.6,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 8.3,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       51,
+       53,
+       53
+      ],
+      "temperature_2m_max": [
+       26.5,
+       26.4,
+       24.8
+      ],
+      "temperature_2m_min": [
+       16.5,
+       15.9,
+       15.4
+      ],
+      "precipitation_probability_max": [
+       69,
+       72,
+       77
+      ]
+     }
+    },
+    "PE": {
+     "cidade": "Recife",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.3,
+      "apparent_temperature": 30.5,
+      "relative_humidity_2m": 74,
+      "wind_speed_10m": 13.6,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       80,
+       53,
+       51
+      ],
+      "temperature_2m_max": [
+       29.8,
+       29.3,
+       29.7
+      ],
+      "temperature_2m_min": [
+       23.9,
+       24.5,
+       25.4
+      ],
+      "precipitation_probability_max": [
+       100,
+       98,
+       26
+      ]
+     }
+    },
+    "PI": {
+     "cidade": "Teresina",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 32.0,
+      "apparent_temperature": 33.7,
+      "relative_humidity_2m": 47,
+      "wind_speed_10m": 12.1,
+      "weather_code": 0,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       3,
+       51,
+       51
+      ],
+      "temperature_2m_max": [
+       40.1,
+       38.1,
+       38.3
+      ],
+      "temperature_2m_min": [
+       25.7,
+       26.6,
+       26.0
+      ],
+      "precipitation_probability_max": [
+       2,
+       53,
+       45
+      ]
+     }
+    },
+    "RJ": {
+     "cidade": "Rio de Janeiro",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 23.0,
+      "apparent_temperature": 27.5,
+      "relative_humidity_2m": 97,
+      "wind_speed_10m": 4.7,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       81,
+       3,
+       53
+      ],
+      "temperature_2m_max": [
+       28.4,
+       27.5,
+       25.7
+      ],
+      "temperature_2m_min": [
+       21.2,
+       21.8,
+       21.8
+      ],
+      "precipitation_probability_max": [
+       100,
+       33,
+       55
+      ]
+     }
+    },
+    "RN": {
+     "cidade": "Natal",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.6,
+      "apparent_temperature": 29.7,
+      "relative_humidity_2m": 69,
+      "wind_speed_10m": 16.8,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       53,
+       51,
+       51
+      ],
+      "temperature_2m_max": [
+       30.7,
+       31.1,
+       30.7
+      ],
+      "temperature_2m_min": [
+       24.5,
+       26.2,
+       24.6
+      ],
+      "precipitation_probability_max": [
+       100,
+       49,
+       61
+      ]
+     }
+    },
+    "RS": {
+     "cidade": "Porto Alegre",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 23.1,
+      "apparent_temperature": 26.2,
+      "relative_humidity_2m": 85,
+      "wind_speed_10m": 6.1,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       95,
+       3,
+       95
+      ],
+      "temperature_2m_max": [
+       29.7,
+       28.2,
+       28.8
+      ],
+      "temperature_2m_min": [
+       19.7,
+       19.5,
+       19.5
+      ],
+      "precipitation_probability_max": [
+       100,
+       37,
+       92
+      ]
+     }
+    },
+    "RO": {
+     "cidade": "Porto Velho",
+     "atual": {
+      "time": "2026-12-07T21:00",
+      "interval": 900,
+      "temperature_2m": 26.3,
+      "apparent_temperature": 31.6,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 6.1,
+      "weather_code": 53,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       55,
+       95,
+       95
+      ],
+      "temperature_2m_max": [
+       32.2,
+       32.8,
+       33.0
+      ],
+      "temperature_2m_min": [
+       23.1,
+       24.5,
+       24.4
+      ],
+      "precipitation_probability_max": [
+       82,
+       76,
+       87
+      ]
+     }
+    },
+    "RR": {
+     "cidade": "Boa Vista",
+     "atual": {
+      "time": "2026-12-07T21:00",
+      "interval": 900,
+      "temperature_2m": 26.5,
+      "apparent_temperature": 32.9,
+      "relative_humidity_2m": 90,
+      "wind_speed_10m": 0.6,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       81,
+       55,
+       80
+      ],
+      "temperature_2m_max": [
+       32.7,
+       33.0,
+       33.0
+      ],
+      "temperature_2m_min": [
+       24.8,
+       24.3,
+       25.3
+      ],
+      "precipitation_probability_max": [
+       92,
+       73,
+       51
+      ]
+     }
+    },
+    "SC": {
+     "cidade": "Florianópolis",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 22.2,
+      "apparent_temperature": 25.7,
+      "relative_humidity_2m": 87,
+      "wind_speed_10m": 2.3,
+      "weather_code": 0,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       51,
+       51,
+       53
+      ],
+      "temperature_2m_max": [
+       28.4,
+       26.6,
+       26.2
+      ],
+      "temperature_2m_min": [
+       20.0,
+       19.2,
+       21.3
+      ],
+      "precipitation_probability_max": [
+       92,
+       45,
+       78
+      ]
+     }
+    },
+    "SP": {
+     "cidade": "São Paulo",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 20.7,
+      "apparent_temperature": 22.3,
+      "relative_humidity_2m": 83,
+      "wind_speed_10m": 7.8,
+      "weather_code": 0,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       81,
+       80,
+       95
+      ],
+      "temperature_2m_max": [
+       25.6,
+       27.5,
+       27.5
+      ],
+      "temperature_2m_min": [
+       18.6,
+       18.4,
+       17.9
+      ],
+      "precipitation_probability_max": [
+       100,
+       88,
+       100
+      ]
+     }
+    },
+    "SE": {
+     "cidade": "Aracaju",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 27.8,
+      "apparent_temperature": 30.1,
+      "relative_humidity_2m": 68,
+      "wind_speed_10m": 15.6,
+      "weather_code": 1,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       51,
+       51,
+       51
+      ],
+      "temperature_2m_max": [
+       30.3,
+       30.9,
+       30.1
+      ],
+      "temperature_2m_min": [
+       26.9,
+       26.8,
+       25.6
+      ],
+      "precipitation_probability_max": [
+       75,
+       10,
+       12
+      ]
+     }
+    },
+    "TO": {
+     "cidade": "Palmas",
+     "atual": {
+      "time": "2026-12-07T22:00",
+      "interval": 900,
+      "temperature_2m": 26.1,
+      "apparent_temperature": 32.0,
+      "relative_humidity_2m": 90,
+      "wind_speed_10m": 2.6,
+      "weather_code": 3,
+      "is_day": 0
+     },
+     "diario": {
+      "time": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "weather_code": [
+       95,
+       95,
+       95
+      ],
+      "temperature_2m_max": [
+       31.9,
+       30.7,
+       30.7
+      ],
+      "temperature_2m_min": [
+       24.1,
+       24.1,
+       25.2
+      ],
+      "precipitation_probability_max": [
+       100,
+       75,
+       84
+      ]
+     }
+    }
+   }
   }
  },
  "erros": []
