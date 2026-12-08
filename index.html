@@ -65,6 +65,17 @@ button{font:inherit;color:inherit}
 </header>
 
 <style>
+.menu{position:sticky;top:0;z-index:20;background:rgba(18,6,31,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.menu .scroll{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:none}
+.menu a{flex:none;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+.menu a:hover{border-color:var(--mag);color:#fff}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+</style>
+<nav class="menu" aria-label="Seções"><div class="scroll">
+  <a href="#estados">Estados</a><a href="#varios">Vários estados</a><a href="#manchetes">Manchetes</a><a href="#wikipedia">Wikipédia</a><a href="#youtube">YouTube</a><a href="#musica">Música</a><a href="#netflix">Netflix</a><a href="#mercadolivre">Mercado Livre</a><a href="#twitch">Twitch</a>
+</div></nav>
+
+<style>
 .main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(22px,4vw,52px);align-items:start}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .br{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;cursor:pointer;font-weight:600}
@@ -92,7 +103,7 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 .vazio-msg{padding:26px;color:var(--mute);display:block!important}
 @media(max-width:760px){.main{grid-template-columns:minmax(0,1fr)}.hex{max-width:none}}
 </style>
-<section class="band main">
+<section class="band main" id="estados">
   <div>
     <div class="chips"><button class="br" id="btnBR" aria-pressed="false">Brasil inteiro</button></div>
     <div class="hex" id="map" role="group" aria-label="Escolha um estado"></div>
@@ -125,13 +136,47 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
 .nav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:transparent;cursor:pointer;font-size:18px}
 .cab{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
 </style>
-<section class="band sec">
+<section class="band sec" id="varios">
   <h2>Bombando em vários estados</h2>
   <p class="mute">Assuntos que aparecem na lista de mais de um estado ao mesmo tempo.</p>
   <div class="nuvem" id="multi"></div>
 </section>
 
-<section class="band sec">
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;cursor:pointer;font-weight:600;font-size:14px}
+.tab[aria-selected=true]{background:var(--cya);color:#14061f;border-color:var(--cya)}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;list-style:none;margin:0;padding:0}
+.news li{padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--cya)}
+.news a{color:var(--ink);text-decoration:none;font-weight:600;line-height:1.35}
+.news a:hover{color:var(--cya)}
+.news .mute{margin-top:6px}
+</style>
+<section class="band sec" id="manchetes">
+  <h2>Manchetes do momento</h2>
+  <p class="mute">As notícias em destaque no Google Notícias Brasil.</p>
+  <div class="tabs" id="newsTabs" role="tablist"></div>
+  <ul class="news" id="news"></ul>
+</section>
+
+<style>
+.wk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;counter-reset:w}
+.wk li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.wk .r{font-family:Unbounded,sans-serif;font-weight:700;color:var(--tan)}
+.wk a{color:var(--ink);text-decoration:none;font-weight:600}
+.wk a:hover{color:var(--tan)}
+.wk .v{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--mute);font-size:14px}
+.wk .b{grid-column:2/4;height:4px;border-radius:2px;background:rgba(255,255,255,.08);overflow:hidden}
+.wk .b span{display:block;height:100%;background:linear-gradient(90deg,var(--tan),var(--lim))}
+@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="wikipedia">
+  <h2>O que o Brasil quis entender</h2>
+  <p class="mute" id="wikiSub">Artigos mais lidos da Wikipédia em português.</p>
+  <ol class="wk" id="wiki"></ol>
+</section>
+
+<section class="band sec" id="youtube">
   <div class="cab">
     <div><h2>Em alta no YouTube</h2><p class="mute" style="margin:6px 0 0">Os vídeos mais populares do Brasil agora. O YouTube não divulga ranking por estado.</p></div>
     <div class="nav"><button id="ytPrev" aria-label="Anteriores">←</button><button id="ytNext" aria-label="Próximos">→</button></div>
@@ -139,8 +184,71 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
   <ul class="yt" id="yt" style="margin-top:18px"></ul>
 </section>
 
+<style>
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.dois h3{font-family:Unbounded,sans-serif;font-size:18px;font-weight:700;margin:0 0 12px}
+.ap{list-style:none;margin:0;padding:0}
+.ap li{display:grid;grid-template-columns:1.8em 56px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.ap .r{font-family:Unbounded,sans-serif;font-weight:700;color:var(--mag);text-align:right}
+.ap img{width:56px;height:56px;border-radius:10px;object-fit:cover;background:#2a1445;display:block}
+.ap a{color:var(--ink);text-decoration:none;font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ap .mute{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:760px){.dois{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="musica">
+  <h2>Nos fones do Brasil</h2>
+  <p class="mute">Músicas mais tocadas e podcasts mais ouvidos no Apple Music e Apple Podcasts Brasil.</p>
+  <div class="dois">
+    <div><h3>Músicas</h3><ol class="ap" id="musicas"></ol></div>
+    <div><h3>Podcasts</h3><ol class="ap" id="pods"></ol></div>
+  </div>
+</section>
+
+<style>
+.nf{list-style:none;margin:0;padding:0}
+.nf li{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.nf .r{font-family:Unbounded,sans-serif;font-weight:900;font-size:40px;line-height:1;color:transparent;-webkit-text-stroke:1.5px #ff3b4e;text-align:center}
+.nf b{display:block;font-weight:600}
+</style>
+<section class="band sec" id="netflix">
+  <h2>Top 10 da Netflix no Brasil</h2>
+  <p class="mute" id="nfSub">Filmes e séries mais vistos na semana.</p>
+  <div class="dois">
+    <div><h3>Filmes</h3><ol class="nf" id="nfFilmes"></ol></div>
+    <div><h3>Séries</h3><ol class="nf" id="nfSeries"></ol></div>
+  </div>
+</section>
+
+<style>
+.ml{display:flex;flex-wrap:wrap;gap:10px}
+.ml a{display:inline-flex;gap:8px;align-items:baseline;padding:10px 16px;border-radius:999px;background:rgba(255,230,0,.1);border:1px solid rgba(255,230,0,.45);color:var(--ink);text-decoration:none;font-weight:600}
+.ml a small{color:#ffe600;font-family:Unbounded,sans-serif;font-size:12px}
+.falta{padding:18px 20px;border-radius:16px;border:1px dashed rgba(255,255,255,.25);color:var(--mute)}
+</style>
+<section class="band sec" id="mercadolivre">
+  <h2>O que o Brasil quer comprar</h2>
+  <p class="mute">Os termos mais buscados no Mercado Livre na semana.</p>
+  <div class="ml" id="ml"></div>
+</section>
+
+<style>
+.tw{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start}
+.jg{list-style:none;margin:0;padding:0}
+.jg li{padding:8px 0;border-bottom:1px solid var(--line)}
+.jg .l{display:flex;justify-content:space-between;gap:10px}
+.jg .l span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:#bf94ff;font-weight:600}
+.jg .b{height:5px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:6px;overflow:hidden}
+.jg .b span{display:block;height:100%;background:#9146ff}
+@media(max-width:760px){.tw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="twitch">
+  <h2>Ao vivo na Twitch</h2>
+  <p class="mute">Jogos e lives mais assistidos em português agora.</p>
+  <div id="tw"></div>
+</section>
+
 <footer class="band mute" style="border-top:1px solid var(--line)">
-  Fonte: Google Trends (“Em alta agora”, por estado) e YouTube Data API. O volume é aproximado (ex.: 2000+ buscas). Os dados se atualizam a cada hora, e a página recarrega sozinha a cada 10 minutos.
+  Fontes: Google Trends (“Em alta agora”, por estado), YouTube, Google Notícias, Wikipédia, Apple Music, Apple Podcasts, Netflix Top 10, Mercado Livre e Twitch. O volume é aproximado (ex.: 2000+ buscas). Os dados se atualizam a cada hora, e a página recarrega sozinha a cada 10 minutos.
 </footer>
 
 <script>
@@ -218,14 +326,70 @@ function multi(){
 
 function yt(){
   const v=D.youtube;
-  $('yt').innerHTML=v&&v.length?v.slice(0,15).map((x,i)=>{const id=encodeURIComponent(x.id);return`<li><div class="th"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg"><span class="rk">#${i+1}</span></div>
+  $('yt').innerHTML=v&&v.length?v.slice(0,15).map((x,i)=>{const id=encodeURIComponent(x.id);return`<li><div class="th"><img loading="lazy" alt="" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/${id}/mqdefault.jpg"><span class="rk">#${i+1}</span></div>
     <div class="tx"><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">${esc(x.titulo)}</a><div class="mute" style="margin-top:4px">${esc(x.canal)} · ${num(x.views)} views</div></div></li>`}).join('')
     :'<li class="vazio-msg">Para ativar, cadastre a chave YT_API_KEY no repositório (veja o README).</li>';
 }
 
+const F=n=>D.fontes?.[n]?.dados??null;
+const falta=t=>`<div class="falta">${t}</div>`;
+const dataBR=d=>{const[a,m,dd]=String(d).split('-');return dd?`${dd}/${m}/${a}`:esc(d)};
+const TEMAS={destaques:'Destaques',esportes:'Esportes',entretenimento:'Entretenimento',economia:'Economia',tecnologia:'Tecnologia'};
+let tema='destaques';
+try{tema=localStorage.getItem('tema')||tema}catch(e){}
+
+function manchetes(){
+  const n=F('noticias');
+  if(!n){$('newsTabs').innerHTML='';$('news').innerHTML=`<li>${falta('As manchetes chegam na próxima atualização.')}</li>`;return}
+  if(!n[tema])tema='destaques';
+  $('newsTabs').innerHTML=Object.keys(TEMAS).filter(k=>n[k]?.length).map(k=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${k===tema}">${TEMAS[k]}</button>`).join('');
+  $('news').innerHTML=(n[tema]||[]).map(x=>{const u=safe(x.url);
+    return`<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.titulo)}</a>`:`<b>${esc(x.titulo)}</b>`}<div class="mute">${esc(x.fonte)}${x.quando?` · ${atras(x.quando)}`:''}</div></li>`}).join('');
+}
+
+function wiki(){
+  const w=F('wikipedia');
+  if(!w||!w.artigos?.length){$('wiki').innerHTML=`<li style="display:block">${falta('Os artigos chegam na próxima atualização.')}</li>`;return}
+  $('wikiSub').textContent=`Artigos mais lidos da Wikipédia em português em ${dataBR(w.dia)}.`;
+  const mx=Math.max(1,...w.artigos.map(a=>a.views));
+  $('wiki').innerHTML=w.artigos.slice(0,16).map((a,i)=>{const u=safe(a.url);
+    return`<li><span class="r">${i+1}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a.titulo)}</a>`:esc(a.titulo)}<span class="v">${num(a.views)}</span><div class="b"><span style="width:${(100*a.views/mx).toFixed(1)}%"></span></div></li>`}).join('');
+}
+
+function apLista(id,lista,vazio){
+  $(id).innerHTML=lista&&lista.length?lista.slice(0,10).map((x,i)=>{const u=safe(x.url),c=safe(x.capa);
+    return`<li><span class="r">${i+1}</span>${c?`<img loading="lazy" alt="" onerror="this.style.visibility='hidden'" src="${esc(c)}">`:'<span></span>'}<div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.nome)}</a>`:`<b>${esc(x.nome)}</b>`}<div class="mute">${esc(x.artista)}</div></div></li>`}).join('')
+    :`<li style="display:block">${falta(vazio)}</li>`;
+}
+
+function temp(x){let t=(x.temporada||'').trim();if(!t||t==='N/A'||t===x.titulo)return'';if(t.startsWith(x.titulo+':'))t=t.slice(x.titulo.length+1).trim();t=t.replace(/^Season (\d+)$/i,'$1ª temporada').replace(/^Part (\d+)$/i,'Parte $1');return esc(t)+' · '}
+function netflix(){
+  const n=F('netflix');
+  const ls=a=>a&&a.length?a.map(x=>`<li><span class="r">${x.posicao}</span><div><b>${esc(x.titulo)}</b><div class="mute">${temp(x)}${x.semanas} ${x.semanas===1?'semana':'semanas'} no top 10</div></div></li>`).join('')
+    :`<li style="display:block">${falta('Chega na próxima atualização.')}</li>`;
+  if(n)$('nfSub').textContent=`Filmes e séries mais vistos no Brasil na semana encerrada em ${dataBR(n.semana)}. Títulos como a Netflix divulga.`;
+  $('nfFilmes').innerHTML=ls(n?.filmes);$('nfSeries').innerHTML=ls(n?.series);
+}
+
+function ml(){
+  const m=F('mercadolivre');
+  $('ml').innerHTML=m&&m.length?m.map((x,i)=>{const u=safe(x.url);return`<a href="${esc(u||'https://www.mercadolivre.com.br')}" target="_blank" rel="noopener"><small>${i+1}</small>${esc(x.termo)}</a>`}).join('')
+    :falta('Para ativar, cadastre as chaves ML_CLIENT_ID e ML_CLIENT_SECRET no repositório (veja o README).');
+}
+
+function tw(){
+  const t=F('twitch');
+  if(!t){$('tw').innerHTML=falta('Para ativar, cadastre as chaves TWITCH_CLIENT_ID e TWITCH_CLIENT_SECRET no repositório (veja o README).');return}
+  const mx=Math.max(1,...t.jogos.map(j=>j.espectadores));
+  $('tw').innerHTML=`<div class="tw"><div><h3 style="font-family:Unbounded,sans-serif;font-size:18px;margin:0 0 10px">Jogos</h3><ol class="jg">${t.jogos.map(j=>`<li><div class="l"><span>${esc(j.jogo)}</span><span>${num(j.espectadores)}</span></div><div class="b"><span style="width:${(100*j.espectadores/mx).toFixed(1)}%"></span></div></li>`).join('')}</ol></div>
+  <div><h3 style="font-family:Unbounded,sans-serif;font-size:18px;margin:0 0 10px">Lives</h3><ul class="yt">${t.lives.map(l=>{const c=safe(l.capa);return`<li><div class="th">${c?`<img loading="lazy" alt="" onerror="this.style.visibility='hidden'" src="${esc(c)}">`:''}<span class="rk" style="font-size:14px;background:#e91916;padding:2px 8px;border-radius:6px;text-shadow:none">AO VIVO · ${num(l.espectadores)}</span></div><div class="tx"><a href="https://www.twitch.tv/${encodeURIComponent(l.login)}" target="_blank" rel="noopener">${esc(l.titulo)}</a><div class="mute" style="margin-top:4px">${esc(l.canal)} · ${esc(l.jogo)}</div></div></li>`}).join('')}</ul></div></div>`;
+}
+
+function fontes(){manchetes();wiki();apLista('musicas',F('musica'),'As músicas chegam na próxima atualização.');apLista('pods',F('podcasts'),'Os podcasts chegam na próxima atualização.');netflix();ml();tw()}
+
 function tudo(){
   if(!sel||!D.estados[sel])sel=(D.estados.BR||[]).length?'BR':(Object.keys(LAYOUT).find(u=>(D.estados[u]||[]).length)||'BR');
-  topo();mapa();lista();multi();yt();
+  topo();mapa();lista();multi();yt();fontes();
   $('stamp').textContent=`ao vivo · atualizado ${atras(D.atualizado)}`;
   $('aviso').textContent=D.amostra?'Dados iniciais parciais. Os demais estados aparecem após a primeira atualização automática.':(D.erros?.length?`Alguns estados não atualizaram na última rodada: ${D.erros.map(e=>e.split(':')[0]).join(', ')}.`:'');
 }
@@ -234,6 +398,7 @@ function escolher(uf){sel=uf;try{localStorage.setItem('uf',uf)}catch(e){}mapa();
 $('map').addEventListener('click',e=>{const b=e.target.closest('.hx');if(b)escolher(b.dataset.uf)});
 $('btnBR').addEventListener('click',()=>escolher('BR'));
 $('filtro').addEventListener('input',lista);
+$('newsTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;tema=b.dataset.t;try{localStorage.setItem('tema',tema)}catch(x){}manchetes()});
 const passo=d=>$('yt').scrollBy({left:d*($('yt').clientWidth*.8),behavior:'smooth'});
 $('ytPrev').addEventListener('click',()=>passo(-1));
 $('ytNext').addEventListener('click',()=>passo(1));

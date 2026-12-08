@@ -1,6 +1,6 @@
 # Tendências do Brasil
 
-Painel com o que está em alta nas buscas do Google no Brasil e em cada um dos 27 estados, mais os vídeos em alta no YouTube. Um robô (GitHub Actions) atualiza os dados a cada hora e o painel fica publicado no GitHub Pages, sem custo.
+Painel com o que está em alta nas buscas do Google no Brasil e em cada um dos 27 estados, e também: vídeos em alta no YouTube, manchetes do Google Notícias, artigos mais lidos da Wikipédia, músicas e podcasts mais ouvidos (Apple), Top 10 da Netflix no Brasil, mais buscados no Mercado Livre e lives da Twitch em português. Um robô (GitHub Actions) atualiza os dados a cada hora e o painel fica publicado no GitHub Pages, sem custo.
 
 ## Como colocar no ar (uns 5 minutos, de preferência no computador)
 
@@ -21,10 +21,27 @@ Se o passo 4 der erro de permissão, vá em **Settings → Actions → General �
 
 O YouTube só divulga o ranking do país inteiro, não por estado.
 
+## Mercado Livre (opcional, gratuito)
+
+1. Entre em developers.mercadolivre.com.br com sua conta do Mercado Livre e vá em **Minhas aplicações → Criar aplicação**.
+2. Preencha nome e descrição. Em **URI de redirect**, use `https://lealleao.github.io/tendencias-brasil/`. Não precisa marcar nenhuma permissão especial.
+3. Depois de criada, copie o **ID do aplicativo** (Client ID) e a **Chave secreta** (Client Secret).
+4. No GitHub, cadastre dois segredos: `ML_CLIENT_ID` e `ML_CLIENT_SECRET`.
+
+## Twitch (opcional, gratuito)
+
+1. Ative a verificação em duas etapas na sua conta da Twitch (a Twitch exige isso para criar aplicativos).
+2. Entre em dev.twitch.tv/console e clique em **Registrar seu aplicativo**.
+3. Nome: `tendencias-brasil`. URL de redirecionamento OAuth: `http://localhost`. Categoria: **Website Integration**. Tipo de cliente: **Confidencial**.
+4. Clique em **Gerenciar**, copie o **ID do cliente** e gere um **Novo segredo**.
+5. No GitHub, cadastre dois segredos: `TWITCH_CLIENT_ID` e `TWITCH_CLIENT_SECRET`.
+
+Os segredos ficam em **Settings → Secrets and variables → Actions → New repository secret**.
+
 ## Arquivos
 
 - `index.html`: o painel.
-- `scripts/coletar.py`: busca o feed "Em alta agora" do Google Trends para o Brasil e para cada estado, e os vídeos populares do YouTube.
+- `scripts/coletar.py`: busca todas as fontes. Se uma falhar, o painel mantém o último dado bom dela.
 - `.github/workflows/atualizar.yml`: roda o coletor a cada hora e salva o resultado.
 - `data/trends.json`: os dados que o painel lê, regravados a cada hora.
 
