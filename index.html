@@ -287,6 +287,48 @@ ol.tr li:hover{transform:translateX(4px);border-color:rgba(255,46,136,.5)}
   Fontes: Google Trends (“Em alta agora”, por estado), YouTube, Google Notícias, Wikipédia, Apple Music, Apple Podcasts, Netflix Top 10, Mercado Livre, Twitch e Open-Meteo (clima). O volume é aproximado (ex.: 2000+ buscas). Os dados se atualizam a cada hora, e a página recarrega sozinha a cada 10 minutos.
 </footer>
 
+<style>
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:40;width:60px;height:60px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--mag),var(--tan));box-shadow:0 10px 30px -6px rgba(255,46,136,.7);display:grid;place-items:center;transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:28px;height:28px}
+.bal{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 74px);z-index:40;width:min(400px,calc(100vw - 36px));max-height:min(70vh,560px);overflow:auto;padding:18px;border-radius:22px;background:rgba(29,11,51,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px -10px rgba(0,0,0,.7);transform-origin:bottom right;animation:abre .18s ease-out}
+.bal[hidden]{display:none}
+@keyframes abre{from{opacity:0;transform:scale(.9) translateY(10px)}}
+.bal h3{font-family:Unbounded,sans-serif;font-size:16px;margin:0 0 10px}
+.bal form{display:flex;gap:8px}
+.bal input{flex:1;min-height:46px;font:16px Inter,sans-serif;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:var(--ink)}
+.bal input::placeholder{color:var(--mute)}
+.bal .ir{min-width:46px;min-height:46px;border-radius:50%;border:0;background:var(--lim);color:#14061f;font-weight:900;font-size:18px;cursor:pointer}
+.ond{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
+.ond button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;cursor:pointer;font-size:13px;font-weight:600}
+.ond button[aria-pressed=true]{background:var(--cya);color:#14061f;border-color:var(--cya)}
+.achou{margin-top:12px;font-size:14px}
+.achou:empty{display:none}
+.achou b{color:var(--lim)}
+.achou ul{list-style:none;margin:6px 0 0;padding:0}
+.achou li{padding:6px 0;border-bottom:1px solid var(--line)}
+.sug{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.sug button{padding:6px 12px;border-radius:999px;border:1px dashed rgba(255,255,255,.25);background:transparent;cursor:pointer;font-size:13px;color:var(--mute)}
+.sug button:hover{color:var(--ink);border-color:var(--mag)}
+.hist{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.hist[hidden]{display:none}
+.hist button{background:none;border:0;color:var(--mute);cursor:pointer;font-size:12px;text-decoration:underline}
+@media(max-width:600px){footer.band{padding-bottom:100px}}
+</style>
+<button class="fab" id="fab" aria-label="Abrir balão de pesquisa" aria-expanded="false" aria-controls="bal">
+  <svg viewBox="0 0 24 24" fill="none" stroke="#14061f" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/></svg>
+</button>
+<div class="bal" id="bal" hidden role="dialog" aria-label="Pesquisar">
+  <h3>Pesquisar</h3>
+  <form id="balForm"><input id="balQ" type="search" placeholder="Digite o que quer pesquisar…" autocomplete="off" enterkeyhint="search"><button class="ir" aria-label="Pesquisar">→</button></form>
+  <div class="ond" id="ond" role="group" aria-label="Onde pesquisar"></div>
+  <div class="achou" id="achou"></div>
+  <div class="hist" id="histCab" hidden><span class="mute" style="font-size:13px">Pesquisas recentes</span><button id="limpar">limpar</button></div>
+  <div class="sug" id="hist"></div>
+  <div class="mute" style="font-size:13px;margin-top:14px">Em alta agora</div>
+  <div class="sug" id="sug"></div>
+</div>
+
 <script>
 {
 const LAYOUT={RR:[2,0],AP:[3,0],AM:[1,1],PA:[2,1],MA:[3,1],CE:[4,1],RN:[5,1],AC:[0,2],RO:[1,2],TO:[2,2],PI:[3,2],PE:[4,2],PB:[5,2],MT:[1,3],DF:[2,3],BA:[3,3],SE:[4,3],AL:[5,3],MS:[1,4],GO:[2,4],MG:[3,4],ES:[4,4],PR:[1,5],SP:[2,5],RJ:[3,5],SC:[1,6],RS:[1,7]};
@@ -490,6 +532,28 @@ function capitais(){
 
 function trocarModo(m){modo=m;try{localStorage.setItem('modo',m)}catch(e){}mapa()}
 
+const ONDE={google:['Google','https://www.google.com/search?q='],youtube:['YouTube','https://www.youtube.com/results?search_query='],ml:['Mercado Livre','https://lista.mercadolivre.com.br/'],wiki:['Wikipédia','https://pt.wikipedia.org/w/index.php?search='],news:['Notícias','https://news.google.com/search?hl=pt-BR&gl=BR&ceid=BR:pt-419&q=']};
+let onde='google',hist=[];
+try{onde=localStorage.getItem('onde')||onde;hist=JSON.parse(localStorage.getItem('hist')||'[]')}catch(e){}
+function urlBusca(q){return onde==='ml'?ONDE.ml[1]+encodeURIComponent(q.trim().replace(/\s+/g,'-')):ONDE[onde][1]+encodeURIComponent(q)}
+function balOnde(){$('ond').innerHTML=Object.keys(ONDE).map(k=>`<button type="button" data-o="${k}" aria-pressed="${k===onde}">${ONDE[k][0]}</button>`).join('')}
+function balHist(){$('histCab').hidden=!hist.length;$('hist').innerHTML=hist.map(h=>`<button type="button" data-q="${esc(h)}">${esc(h)}</button>`).join('')}
+function balSug(){if(!D)return;$('sug').innerHTML=itens('BR').slice(0,8).map(t=>`<button type="button" data-q="${esc(t.termo)}">${esc(t.termo)}</button>`).join('')||'<span class="mute" style="font-size:13px">—</span>'}
+function balAchou(){
+  const q=norm($('balQ').value);if(!D||q.length<3){$('achou').innerHTML='';return}
+  const hits=[];
+  for(const uf of Object.keys(D.estados))for(const t of D.estados[uf]||[])if(norm(t.termo).includes(q))hits.push([uf,t]);
+  const ufs=[...new Set(hits.map(h=>h[0]))];
+  $('achou').innerHTML=ufs.length?`Em alta no painel em <b>${ufs.length} ${ufs.length===1?'lugar':'lugares'}</b>: ${ufs.map(u=>`<a href="#estados" data-uf="${u}">${u==='BR'?'Brasil':u}</a>`).join(', ')}`:'<span class="mute">Esse termo não está entre as tendências do painel agora.</span>';
+}
+function balAbrir(v){const b=$('bal');b.hidden=v===undefined?!b.hidden:!v;$('fab').setAttribute('aria-expanded',!b.hidden);if(!b.hidden){balOnde();balHist();balSug();balAchou();setTimeout(()=>$('balQ').focus(),50)}}
+function balIr(q){
+  q=(q||'').trim();if(!q)return;
+  hist=[q,...hist.filter(h=>h!==q)].slice(0,6);try{localStorage.setItem('hist',JSON.stringify(hist))}catch(e){}
+  balHist();
+  const a=document.createElement('a');a.href=urlBusca(q);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+}
+
 function tudo(){
   if(!sel||!D.estados[sel])sel=(D.estados.BR||[]).length?'BR':(Object.keys(LAYOUT).find(u=>(D.estados[u]||[]).length)||'BR');
   if(!CLIMA&&F('clima'))CLIMA=F('clima');topo();mapa();lista();multi();yt();fontes();tempo();capitais();
@@ -500,6 +564,14 @@ function tudo(){
 function escolher(uf){sel=uf;try{localStorage.setItem('uf',uf)}catch(e){}mapa();lista();tempo()}
 $('map').addEventListener('click',e=>{const b=e.target.closest('.hx');if(b)escolher(b.dataset.uf)});
 $('btnBR').addEventListener('click',()=>escolher('BR'));
+$('fab').addEventListener('click',()=>balAbrir());
+$('balForm').addEventListener('submit',e=>{e.preventDefault();balIr($('balQ').value)});
+$('balQ').addEventListener('input',balAchou);
+$('ond').addEventListener('click',e=>{const b=e.target.closest('button[data-o]');if(!b)return;onde=b.dataset.o;try{localStorage.setItem('onde',onde)}catch(x){}balOnde();$('balQ').focus()});
+$('bal').addEventListener('click',e=>{const q=e.target.closest('button[data-q]');if(q){$('balQ').value=q.dataset.q;balAchou();balIr(q.dataset.q);return}const u=e.target.closest('a[data-uf]');if(u){e.preventDefault();escolher(u.dataset.uf);balAbrir(false);$('estados').scrollIntoView({behavior:'smooth'})}});
+$('limpar').addEventListener('click',()=>{hist=[];try{localStorage.removeItem('hist')}catch(e){}balHist()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('bal').hidden){balAbrir(false);$('fab').focus()}});
+document.addEventListener('click',e=>{if(!$('bal').hidden&&!e.target.closest('#bal,#fab'))balAbrir(false)});
 $('mBusca').addEventListener('click',()=>trocarModo('busca'));
 $('mTemp').addEventListener('click',()=>trocarModo('temp'));
 $('cap').addEventListener('click',e=>{const b=e.target.closest('button[data-uf]');if(!b)return;escolher(b.dataset.uf);document.getElementById('estados').scrollIntoView({behavior:'smooth'})});
